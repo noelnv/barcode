@@ -1,10 +1,10 @@
 package com.barcodesinc.barcodes.fragment;
 
 
-import android.app.Fragment;
+
 import android.content.Intent;
 import android.os.Bundle;
-import android.util.Log;
+import android.support.v4.app.Fragment;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -12,7 +12,7 @@ import android.widget.Button;
 
 import com.barcodesinc.barcodes.R;
 import com.barcodesinc.barcodes.activity.MainActivity;
-import com.barcodesinc.barcodes.service.ScanProcessingService;
+import com.barcodesinc.barcodes.service.DatabaseService;
 
 import butterknife.BindView;
 import butterknife.ButterKnife;
@@ -51,8 +51,8 @@ public class ScanLabelFragment extends Fragment {
     }
 
     private void invokeService() {
-        Intent processIntent = new Intent(getActivity(), ScanProcessingService.class);
-        processIntent.setAction(ScanProcessingService.ACTION_PROCESS);
+        Intent processIntent = new Intent(getActivity(), DatabaseService.class);
+        processIntent.setAction(DatabaseService.ACTION_PROCESS);
         getActivity().startService(processIntent);
     }
 

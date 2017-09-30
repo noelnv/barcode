@@ -1,15 +1,15 @@
 package com.barcodesinc.barcodes.activity;
 
-import android.app.Activity;
-import android.app.Fragment;
-import android.os.Bundle;
 
+
+import android.os.Bundle;
+import android.support.v4.app.Fragment;
+import android.support.v4.app.FragmentActivity;
 
 import com.barcodesinc.barcodes.R;
 import com.barcodesinc.barcodes.fragment.MainActivityFragment;
-import com.barcodesinc.barcodes.fragment.SettingsFragment;
 
-public class MainActivity extends Activity {
+public class MainActivity extends FragmentActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,7 +22,7 @@ public class MainActivity extends Activity {
             }
             Fragment firstFragment = new MainActivityFragment();
             firstFragment.setArguments(getIntent().getExtras());
-            getFragmentManager().beginTransaction()
+            getSupportFragmentManager().beginTransaction()
                     .add(R.id.fragment_container, firstFragment)
                     .commit();
         }
@@ -30,7 +30,7 @@ public class MainActivity extends Activity {
 
     public void swapFragment(Fragment fragment, String transactionName){
         if (findViewById(R.id.fragment_container) != null) {
-            getFragmentManager().beginTransaction()
+            getSupportFragmentManager().beginTransaction()
                     .replace(R.id.fragment_container, fragment)
                     .addToBackStack(transactionName)
                     .commit();

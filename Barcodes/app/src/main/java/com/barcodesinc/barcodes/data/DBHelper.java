@@ -6,6 +6,7 @@ package com.barcodesinc.barcodes.data;
 
 public interface DBHelper {
 
+    String testConnection();
     void insertTransaction(String transactionType,
                            String pn,
                            int qty,
@@ -14,4 +15,6 @@ public interface DBHelper {
 
     String insertTrasactionStatement = "INSERT INTO `transactions` (`transaction_type`, `pn`, `qty`, `sn`, `device_id`, `time_stamp`) VALUES " +
             "( ?, ?, ?, ?, ?, CURRENT_TIMESTAMP() )";
+
+    String testQuery = "SELECT version()";
 }
