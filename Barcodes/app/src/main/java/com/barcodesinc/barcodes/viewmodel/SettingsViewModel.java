@@ -26,7 +26,6 @@ public class SettingsViewModel extends ViewModel {
 
     private DeviceRepository deviceRepo;
 
-
     @Inject
     public SettingsViewModel(DeviceRepository deviceRepo) {
         this.deviceRepo = deviceRepo;

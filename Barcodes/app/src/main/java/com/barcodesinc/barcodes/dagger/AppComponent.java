@@ -2,6 +2,7 @@ package com.barcodesinc.barcodes.dagger;
 
 import com.barcodesinc.barcodes.data.DBHelper;
 import com.barcodesinc.barcodes.viewmodel.factory.MainViewModelFactory;
+import com.barcodesinc.barcodes.viewmodel.factory.ScanLabelViewModelFactory;
 import com.barcodesinc.barcodes.viewmodel.factory.SettingsViewModelFactory;
 
 import javax.inject.Singleton;
@@ -16,5 +17,6 @@ import dagger.Component;
 public interface AppComponent {
     MainViewModelFactory getMainViewModelFactory();
     SettingsViewModelFactory getSettingsViewModelFactory();
+    ScanLabelViewModelFactory getScanLabelViewModelFactory();
     DBHelper getDBHelper();
 }

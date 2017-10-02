@@ -3,6 +3,8 @@ package com.barcodesinc.barcodes.data;
 import android.support.annotation.NonNull;
 import android.util.Log;
 
+import com.barcodesinc.barcodes.model.TransactionRecord;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
@@ -65,8 +67,7 @@ public class MySQLDBHelper implements DBHelper {
         }
     }
 
-    @Override
-    public void insertTransaction(String transactionType, String pn, int qty, String sn, String deviceId) {
+    public boolean insertTransaction(String transactionType, String pn, int qty, String sn, String deviceId) {
         Connection con = null;
         try {
             con = getConnection();
@@ -82,9 +83,10 @@ public class MySQLDBHelper implements DBHelper {
 
             Log.d(TAG, "Executing statement");
             preparedStatement.execute();
-
+            return true;
         } catch (Exception e) {
             Log.e(TAG, "Error doing SQL stuff: ", e);
+            return false;
         }finally {
             try {
                 Log.d(TAG, "Closing");
@@ -94,6 +96,11 @@ public class MySQLDBHelper implements DBHelper {
                 Log.e(TAG, "Error closing connection: ", e);
             }
         }
+    }
+
+    @Override
+    public boolean insertTransaction(TransactionRecord record) {
+        return insertTransaction(record.getTransactionType(), record.getPn(), record.getQty(), record.getSn(), record.getDeviceId());
     }
 
     private String buildURL(){

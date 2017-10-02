@@ -7,11 +7,14 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.SharedPreferences;
+import android.provider.ContactsContract;
 import android.provider.Settings;
 import android.support.v4.content.LocalBroadcastManager;
 import android.util.Log;
 
 import com.barcodesinc.barcodes.R;
+import com.barcodesinc.barcodes.model.ScanForm;
+import com.barcodesinc.barcodes.model.TransactionRecord;
 import com.barcodesinc.barcodes.service.DatabaseService;
 
 /**
@@ -27,6 +30,9 @@ public class AndroidDeviceRepository implements DeviceRepository {
     private MutableLiveData<Boolean> connectionTestingInProgress;
     private MutableLiveData<String> testResultMessage;
 
+    private MutableLiveData<Boolean> transactionSaveInProgress;
+    private MutableLiveData<String> transactionResultMessage;
+
 
     private BroadcastReceiver testResultReceiver = new BroadcastReceiver() {
         @Override
@@ -35,6 +41,20 @@ public class AndroidDeviceRepository implements DeviceRepository {
             String msg = intent.getStringExtra(DatabaseService.RESULT_TEST_EXTRA_MSG);
             testResultMessage.setValue(msg);
             LocalBroadcastManager.getInstance(context).unregisterReceiver(testResultReceiver);
+        }
+    };
+
+    private BroadcastReceiver saveResultReceiver = new BroadcastReceiver() {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            transactionSaveInProgress.setValue(false);
+            boolean success = intent.getBooleanExtra(DatabaseService.RESULT_SAVE_EXTRA_SUCCESS, false);
+            if(success){
+                transactionResultMessage.setValue("Save Succeeded.");
+            }else{
+                transactionResultMessage.setValue("Save Failed.");
+            }
+            LocalBroadcastManager.getInstance(context).unregisterReceiver(saveResultReceiver);
         }
     };
 
@@ -166,5 +186,40 @@ public class AndroidDeviceRepository implements DeviceRepository {
             Log.d(TAG, "service could not be stopped");
         }
         LocalBroadcastManager.getInstance(context).unregisterReceiver(testResultReceiver);
+    }
+
+    @Override
+    public void saveTransaction(ScanForm scanForm) {
+        TransactionRecord record = new TransactionRecord(context.getString(scanForm.getTransactionTypeStringId()), scanForm.getConvertedPn(), scanForm.getConvertedQty(), scanForm.getSn(), scanForm.getDeviceId());
+
+        IntentFilter intentFilter = new IntentFilter(DatabaseService.RESULT_SAVE);
+        LocalBroadcastManager.getInstance(context).registerReceiver(saveResultReceiver, intentFilter);
+
+        transactionSaveInProgress.setValue(true);
+        Intent saveIntent = new Intent(context, DatabaseService.class);
+        saveIntent.setAction(DatabaseService.ACTION_SAVE);
+        saveIntent.putExtra(DatabaseService.ACTION_SAVE_EXTRA_RECORD, record);
+
+        context.startService(saveIntent);
+
+    }
+
+    @Override
+    public LiveData<Boolean> getObservableTransactionSaveInProgress() {
+        transactionSaveInProgress = new MutableLiveData<>();
+        transactionSaveInProgress.setValue(false);
+        return transactionSaveInProgress;
+    }
+
+    @Override
+    public LiveData<String> getObservableTransactionResultMessage() {
+        transactionResultMessage = new MutableLiveData<>();
+        transactionResultMessage.setValue("");
+        return transactionResultMessage;
+    }
+
+    @Override
+    public void confirmSaveResult() {
+        transactionResultMessage.setValue("");
     }
 }

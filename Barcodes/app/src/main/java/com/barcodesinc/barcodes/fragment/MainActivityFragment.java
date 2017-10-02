@@ -17,6 +17,7 @@ import android.widget.TextView;
 import com.barcodesinc.barcodes.R;
 import com.barcodesinc.barcodes.activity.MainActivity;
 import com.barcodesinc.barcodes.application.BarcodeApplication;
+import com.barcodesinc.barcodes.model.TransactionType;
 import com.barcodesinc.barcodes.viewmodel.MainViewModel;
 
 import butterknife.BindView;
@@ -75,17 +76,20 @@ public class MainActivityFragment extends Fragment {
 
     @OnClick(R.id.button_receiving)
     public void receivingButtonTapped(View view){
-        swapScanFragment();
+        swapScanFragment(TransactionType.RECEIVING);
     }
 
     @OnClick(R.id.button_shipping)
     public void shippingButtonTapped(View view){
-        swapScanFragment();
+        swapScanFragment(TransactionType.SHIPPING);
     }
 
-    private void swapScanFragment(){
+    private void swapScanFragment(TransactionType transactionType){
         MainActivity mainActivity = (MainActivity) getActivity();
         Fragment scanFragment = new ScanLabelFragment();
+        Bundle args = new Bundle();
+        args.putInt(ScanLabelFragment.ARG_TRANSACTION_TYPE_KEY, transactionType.getId());
+        scanFragment.setArguments(args);
         mainActivity.swapFragment(scanFragment, "scan");
     }
 }
