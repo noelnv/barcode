@@ -1,0 +1,27 @@
+<wap-semanticsdoc version="0.1" >
+
+     <prompt name="msr_input_enabled" lang="en" value="Enable:" />
+
+     <help name="msr_input_enabled" lang="en" value="Enables or disables MSR-Input plug-in." />
+
+     <list name="msr_input_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+
+     <encode code="10" name="msr_input_enabled" codesize="1" method="string" />
+
+     <characteristic type="MSR" doc="MSR Input" >
+
+          <parm name="msr_input_enabled"
+                promptref="msr_input_enabled"
+                value="[.code]"
+                encoderef="msr_input_enabled"
+                listref="msr_input_enabled"
+                doc="Supported selections are:"
+			/>
+
+     </characteristic>
+
+</wap-semanticsdoc>

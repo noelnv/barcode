@@ -1,0 +1,199 @@
+<wap-semanticsdoc version="0.3" >
+
+     <prompt name="ip_output_enabled" lang="en" value="Enable:" />
+     <prompt name="ip_output_ip_wedge_enabled" lang="en" value="Remote Wedge:" />
+     <prompt name="ip_output_protocol" lang="en" value="Protocol:" />
+     <prompt name="ip_output_address" lang="en" value="IP address:" />
+     <prompt name="ip_output_port" lang="en" value="Port No:" />
+     <!--prompt name="Advanced data formatting" lang="en" value="Advanced data formatting" /-->
+     <prompt name="bdf_enabled" lang="en" value="Basic data formatting enabled:" />
+     <prompt name="bdf_prefix" lang="en" value="Prefix to data:" />
+     <prompt name="bdf_suffix" lang="en" value="Suffix to data:" />
+     <prompt name="bdf_send_data" lang="en" value="Send data:" />
+     <prompt name="bdf_send_hex" lang="en" value="Send as hex:" />
+     <prompt name="bdf_send_tab" lang="en" value="Send TAB key:" />
+     <prompt name="bdf_send_enter" lang="en" value="Send ENTER key:" />
+
+
+     <help name="ip_output_enabled" lang="en" value="Enables/disable output via IP" />
+     <help name="ip_output_ip_wedge_enabled" lang="en" value="Enable/disable Remote Wedge option" />
+     <help name="ip_output_protocol" lang="en" value="Protocol" />
+     <help name="ip_output_address" lang="en" value="Must be a valid IPV4 address, example: 191.168.0.1" />
+     <help name="ip_output_port" lang="en" value="Port number of the receiving application" />
+     <!--help name="Advanced data formatting" lang="en" value="Advanced data formatting" /-->
+     <help name="bdf_enabled" lang="en" value="Enable/Disable Basic data formatting" />
+     <help name="bdf_prefix" lang="en" value="Prefix to data" />
+     <help name="bdf_suffix" lang="en" value="Suffix to data" />
+     <help name="bdf_send_data" lang="en" value="Send data" />
+     <help name="bdf_send_hex" lang="en" value="Send as hex" />
+     <help name="bdf_send_tab" lang="en" value="Send TAB key" />
+     <help name="bdf_send_enter" lang="en" value="Send ENTER key" />
+
+     
+     <encode code="10" name="ip_output_enabled" codesize="1" method="string" />
+     <encode code="11" name="ip_output_ip_wedge_enabled" codesize="1" method="index" datasize="1" />
+     <encode code="12" name="ip_output_protocol" codesize="1" method="string"/>
+     <encode code="13" name="ip_output_address" codesize="1" method="ipv4" />
+     <encode code="14" name="ip_output_port" codesize="1" method="integer" datasize="5"/>
+     <!--encode code="12" name="Advanceddataformatting" codesize="1" method="boolean" /-->
+     <encode code="50" name="bdf_enabled" codesize="1" method="string" />
+     <encode code="51" name="bdf_prefix" codesize="1" method="string" />
+     <encode code="52" name="bdf_suffix" codesize="1" method="string" />
+     <encode code="53" name="bdf_send_data" codesize="1" method="string" />
+     <encode code="54" name="bdf_send_hex" codesize="1" method="string" />
+     <encode code="55" name="bdf_send_tab" codesize="1" method="string" />
+     <encode code="56" name="bdf_send_enter" codesize="1" method="string" />
+
+     <list name="ip_output_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="ip_output_ip_wedge_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="ip_output_protocol" >
+          <item code="Default" text="Default" />
+          <item code="0" text="TCP" />
+          <item code="1" text="UDP" />
+     </list>
+     <list name="bdf_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_data" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_hex" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_tab" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_enter" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+
+     <characteristic type="IP" doc="IP Output" >
+
+          <parm name="ip_output_enabled"
+                datatype="String"
+                helpref="ip_output_enabled"
+                promptref="ip_output_enabled"
+                encoderef="ip_output_enabled"
+                listref="ip_output_enabled"
+                doc="Supported selections are:"
+			/>
+          <parm name="ip_output_ip_wedge_enabled"
+                datatype="String"
+                helpref="ip_output_ip_wedge_enabled"
+                promptref="ip_output_ip_wedge_enabled"
+                encoderef="ip_output_ip_wedge_enabled"
+                listref="ip_output_ip_wedge_enabled"
+                doc="ip_output_ip_wedge_enabled"
+			/>
+          <parm name="ip_output_protocol"
+                promptref="ip_output_protocol"
+                value="[.code]"
+                helpref="ip_output_protocol"
+                listref="ip_output_protocol"
+                encoderef="ip_output_protocol"
+                doc="Select Protocol:"
+			/>
+          <parm name="ip_output_address"
+                datatype="IPV4"
+                default="[.text]='0.0.0.0'"
+                encoderef="ip_output_address"
+                promptref="ip_output_address"
+                helpref="ip_output_address"
+                doc="ip_output_address"
+			/>
+          <parm name="ip_output_port"
+                datatype="Integer"
+                mininteger ="0"
+                maxinteger ="65535"
+                default="[.text]='58627'"
+                promptref="ip_output_port"
+                helpref="ip_output_port"
+                encoderef="ip_output_port"
+                doc="ip_output_port"
+			/>
+          <!--parm name="Advanceddataformatting"
+                datatype="Boolean"
+                promptref="Advanced data formatting"
+                encoderef="Advanced data formatting"
+                listref="Advanced data formatting"
+                doc="Supported selections are:"
+	    	     /-->
+
+          <characteristic type="BasicDataFormatting" doc="Basic data formatting" >
+
+               <parm name="bdf_enabled"
+                     promptref="bdf_enabled"
+                     value="[.code]"
+                     helpref="bdf_enabled"
+                     listref ="bdf_enabled"
+                     encoderef="bdf_enabled"
+                     doc="bdf_enabled"
+			/>
+               <parm name="bdf_prefix"
+                     datatype="String"
+                     promptref="bdf_prefix"
+                     helpref="bdf_prefix"
+                     encoderef="bdf_prefix"
+                     doc="Prefix to data"
+			/>    
+               <parm name="bdf_suffix"
+                     datatype="String"
+                     promptref="bdf_suffix"
+                     helpref="bdf_suffix"
+                     encoderef="bdf_suffix"
+                     doc="Suffix to data"
+			/>    
+               <parm name="bdf_send_data"
+                     promptref="bdf_send_data"
+                     value="[.code]"
+                     encoderef="bdf_send_data"
+                     listref ="bdf_send_data"
+                     helpref="bdf_send_data"
+                     doc="Send data"
+			/>
+               <parm name="bdf_send_hex"
+                     promptref="bdf_send_hex"
+                     value="[.code]"
+                     encoderef="bdf_send_hex"
+                     listref ="bdf_send_hex"
+                     helpref="bdf_send_hex"
+                     doc="Send as hex"
+			/>
+               <parm name="bdf_send_tab"
+                     promptref="bdf_send_tab"
+                     value="[.code]"
+                     encoderef="bdf_send_tab"
+                     listref = "bdf_send_tab"
+                     helpref="bdf_send_tab"
+                     doc="Send TAB key"
+			/>
+               <parm  name="bdf_send_enter"
+                     promptref="bdf_send_enter"
+                     value="[.code]"
+                     encoderef="bdf_send_enter"
+                     listref ="bdf_send_enter"
+                     helpref="bdf_send_enter"
+                     doc="Send ENTER key"
+			/>
+          </characteristic>
+
+     </characteristic>
+</wap-semanticsdoc>

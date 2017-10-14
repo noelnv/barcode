@@ -1,0 +1,40 @@
+<wap-semanticsdoc version="4.3" revision="1">
+
+<prompt name="TimeoutInterval" lang="en" value="Set the Screen Off Timeout Interval:" />
+
+<help name="TimeoutInterval" lang="en" value="Select the Timeout Interval after which the Screen turns off" />
+
+<encode code ="1" name="TimeoutInterval" codesize="1" method="integer" datasize="2"/>
+
+
+<list name="TimeoutInterval" >
+           <item code="0"    text="Do not change" />
+           <item code="15"   text="15 seconds" />
+           <item code="30"   text="30 seconds" />
+           <item code="60"   text="1 minute" />
+           <item code="120"  text="2 minutes" />
+           <item code="300"  text="5 minutes" />
+           <item code="600"  text="10 minutes" />
+           <item code="1800" text="30 minutes" />
+     </list>
+
+	<characteristic  type="DisplayMgr"
+		doc="Sets the Screen turn-off Timeout Interval"
+	>
+
+                <parm name="TimeoutInterval"
+                datatype="integer"
+                promptref="TimeoutInterval"
+                default="[.code]=0"
+                helpref="TimeoutInterval"
+                encoderef="TimeoutInterval"
+                listref="TimeoutInterval"
+                skipif="[.code] in (0)"
+                doc="Supported intervals are:"
+                />   
+
+
+	</characteristic>
+
+</wap-semanticsdoc>
+

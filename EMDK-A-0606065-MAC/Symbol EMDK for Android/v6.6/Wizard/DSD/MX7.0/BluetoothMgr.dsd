@@ -1,0 +1,112 @@
+<wap-semanticsdoc version="7.0" doc="BluetoothMgr DSD">
+
+    <encode code="1" name="AllowPairing" codesize="1" method="string"/>
+    <encode code="2" name="AllowDiscoverability" codesize="1" method="string"/>
+    <encode code="3" name="AllowSilentPairing" codesize="1" method="string"/>
+    <encode code="4" name="SilentPairingAction" codesize="1" method="integer" datasize="1" />
+    <encode code="5" name="SilentPairingName" codesize="1" method="string"/>
+    <encode code="6" name="SilentPairingCoD" codesize="1" method="string"/>
+    <encode code="7" name="SilentPairingUAP" codesize="1" method="string" />
+
+    <prompt name="Version" lang="en" value="Version:" />
+    <prompt name="AllowPairing" lang="en" value="Allow New Pairing:" />
+    <prompt name="AllowDiscoverability" lang="en" value="Allow Discoverability:" />
+    <prompt name="AllowSilentPairing" lang="en" value="Allow Silent Pairing"/>
+    <prompt name="SilentPairingAction" lang="en" value="Silent Pairing Action"/>
+    <prompt name="SilentPairingName" lang="en" value="Device Name"/>
+    <prompt name="SilentPairingCoD" lang="en" value="Class of Device"/>
+    <prompt name="SilentPairingUAP" lang="en" value="Upper Address Part of Bluetooth Address"/>
+
+
+    <help name="Version" lang="en" value="Version of the CSP" />
+    <help name="AllowPairing" lang="en" value="Specify whether to allow new pairing" />
+    <help name="AllowDiscoverability" lang="en" value="Specify whether to allow Discoverability so the device can be set in discoverable mode" />
+    <help name="AllowSilentPairing" lang="en" value="Specify whether to allow silent pairing of certain configured remote Bluetooth devices" />
+    <help name="SilentPairingAction" lang="en" value="Silent pairing action to take" />
+    <help name="SilentPairingName" lang="en" value="Bluetooth Device Name, Provide Name along with CoD/UAP for adding a new rule" />
+    <help name="SilentPairingCoD" lang="en" value="Class of Device of Silent Pairing device. Bluetooth settings lists CoD for each available device"/>
+    <help name="SilentPairingUAP" lang="en" value="Upper Address Part - First 3 bytes of Bluetooth MAC Address, of Silent pairing device. Bluetooth settings lists UAP for each available device"/>
+
+    <list name="Usage">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Enable"/>
+        <item code="2" text="Disable"/>
+    </list>
+    <list name="SilentPairingAction" >
+        <item code="0" text="Do not Change" />
+        <item code="1" text="Add Silent Pairing Rule" />
+        <item code="2" text="Remove Silent Pairing Rule" />
+        <item code="3" text="Remove all Silent Pairing Rules" />
+    </list>
+
+    <characteristic type="BluetoothMgr"
+        doc="Bluetooth Management"
+        roles="Administrator,Developer"
+        friendlyname="Bluetooth"
+        indent="1">
+        <parm name="Version"
+            set="0"
+            query="1"
+            promptref="Version"
+            helpref="Version"
+            datatype="string"/>
+        <parm name="AllowPairing"
+            promptref="AllowPairing"
+            encoderef="AllowPairing"
+            listref="Usage"
+            helpref="AllowPairing"
+            doc="Supported Actions are:"
+            skipif="[.code] in (0)"
+            query="1"/>
+        <parm name="AllowDiscoverability"
+            promptref="AllowDiscoverability"
+            encoderef="Allowdiscoverability"
+            listref="Usage"
+            helpref="AllowDiscoverability"
+            doc="Supported Actions are:"
+            skipif="[.code] in (0)"
+            query="1"/>
+        <parm name="AllowSilentPairing"
+            promptref="AllowSilentPairing"
+            encoderef="AllowSilentPairing"
+            listref="Usage"
+            helpref="AllowSilentPairing"
+            doc="Supported actions are:"
+            presentif="[AllowPairing.code] in (1)"
+            skipif="[.code] in (0)"
+            query="1"/>
+        <parm name="SilentPairingAction"
+            promptref="SilentPairingAction"
+            default="[.code]='1'"
+            helpref="SilentPairingAction"
+            listref="SilentPairingAction"
+            encoderef="SilentPairingAction"
+            presentif="[AllowPairing.code] in (1) and [AllowSilentPairing.code] in (1)"
+            doc="Supported actions are:"/>
+        <characteristic type="SilentPairingDeviceDetails"
+            doc="Silent pairing device details"
+            presentif="[AllowPairing.code] in (1) and [AllowSilentPairing.code] in (1) and [SilentPairingAction.code] in (1,2)"
+            indent="1"
+            query="1">
+            <parm name="SilentPairingName"
+                encoderef="SilentPairingName"
+                promptref="SilentPairingName"
+                helpref="SilentPairingName"
+                minsize="1"
+                maxsize="255"
+                datatype="string"/>
+            <parm name="SilentPairingCoD"
+                encoderef="SilentPairingCoD"
+                promptref="SilentPairingCoD"
+                helpref="SilentPairingCoD"
+                datatype="string"
+                skipif="[.text]==''"/>
+            <parm name="SilentPairingUAP"
+                encoderef="SilentPairingUAP"
+                promptref="SilentPairingUAP"
+                helpref="SilentPairingUAP"
+                skipif="[.text]==''"
+                datatype="string"/>
+            </characteristic>
+        </characteristic>
+</wap-semanticsdoc>

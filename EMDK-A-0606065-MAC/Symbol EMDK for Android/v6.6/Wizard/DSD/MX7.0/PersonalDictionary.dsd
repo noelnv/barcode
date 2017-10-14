@@ -1,0 +1,67 @@
+<wap-semanticsdoc version="6.3" revision="1">
+    <prompt name="Action" lang="en" value="Action:"/>
+    <help name="Action" lang="en" value="Select the action to perform"/>
+    <encode code="1" name="Action" codesize="1" method="integer" datasize="1"/>
+    <list name="Action">
+        <item code="1" text="Add a word"/>
+        <item code="2" text="Delete a word"/>
+        <item code="3" text="Delete all words"/>
+        <item code="4" text="Add words from file"/>
+        <item code="5" text="Delete words from file"/>
+        <item code="6" text="Export words to file"/>
+    </list>
+
+    <prompt name="AddWord" lang="en" value="The word to be added:"/>
+    <help name="AddWord" lang="en" value="Enter a word that will be added"/>
+    <encode code="10" name="AddWord" codesize="1" method="string"/>
+
+    <prompt name="AddWordsFromFile" lang="en" value="Words to be added from the file:"/>
+    <help name="AddWordsFromFile" lang="en" value="Enter file location from where words will be added"/>
+    <encode code="31" name="AddWordsFromFile" codesize="1" method="string"/>
+
+    <prompt name="DeleteWord" lang="en" value="The word to be deleted:"/>
+    <help name="DeleteWord" lang="en" value="Enter a word that will be deleted"/>
+    <encode code="11" name="DeleteWord" codesize="1" method="string"/>
+
+    <prompt name="DeleteWordsFromFile" lang="en" value="Words to be deleted from the file:"/>
+    <help name="DeleteWordsFromFile" lang="en" value="Enter file location from where words will be deleted"/>
+    <encode code="32" name="DeleteWordsFromFile" codesize="1" method="string"/>
+
+    <prompt name="ExportWordsToFile" lang="en" value="Export personal dictionary words to a file:"/>
+    <help name="ExportWordsToFile" lang="en" value="Enter file location  where words will be exported"/>
+    <encode code="33" name="ExportWordsToFile" codesize="1" method="string"/>
+
+    <prompt name="Shortcut" lang="en" value="Shortcut of the word:"/>
+    <help name="Shortcut" lang="en" value="Enter a shortcut of the word"/>
+    <encode code="12" name="Shortcut" codesize="1" method="string"/>
+
+    <prompt name="UseCurrentLocale" lang="en" value="Use current locale:"/>
+    <help name="UseCurrentLocale" lang="en" value="Uncheck to specify a specific locale"/>
+    <encode code="20" name="UseCurrentLocale" codesize="1" method="boolean"/>
+    
+    <prompt name="Duplicate" lang="en" value="Allow duplicate in personal dictionary"/>
+    <help name="Duplicate" lang="en" value="Uncheck to avoid duplicate into dictionary"/>
+    <encode code="22" name="Duplicate" codesize="1" method="boolean"/>
+
+    <prompt name="Locale" lang="en" value="Locale of the word(s):"/>
+    <help name="Locale" lang="en" value="Specify the locale of the word(s) in the format LANG or LANG_REGION (en or en_IN)"/>
+    <encode code="21" name="Locale" codesize="1" method="string"/>
+
+    <characteristic type="PersonalDictionary" doc="Manage personal dictionary" roles="Administrator" >
+
+        <parm name="Action" promptref="Action" encoderef="Action" listref="Action" helpref="Action" doc="Supported Actions are:"/>
+
+        <parm name="UseCurrentLocale" promptref="UseCurrentLocale" encoderef="UseCurrentLocale" helpref="UseCurrentLocale" datatype="boolean" default="[.code]='1'"/>
+        <parm name="Locale" promptref="Locale" encoderef="Locale" helpref="Locale" datatype="string" minsize="2" maxsize="10" presentif="[UseCurrentLocale.code]==0"/>
+        <parm name="Duplicate" promptref="Duplicate" encoderef="Duplicate" helpref="Duplicate" datatype="boolean" default="[.code]='1'" presentif="[Action.code]==4"/>
+
+        <parm name="AddWord" promptref="AddWord" encoderef="AddWord" helpref="AddWord" datatype="string" minsize="1" maxsize="64" presentif="[Action.code]==1"/>
+        <parm name="DeleteWord" promptref="DeleteWord" encoderef="DeleteWord" helpref="DeleteWord" datatype="string" minsize="1" maxsize="64" presentif="[Action.code]==2"/>
+        <parm name="Shortcut" promptref="Shortcut" encoderef="Shortcut" helpref="Shortcut" datatype="string" minsize="0" maxsize="64" presentif="[Action.code] in (1,2)" skipif="[.text]==''"/>
+
+        <parm name="AddWordsFromFile" promptref="AddWordsFromFile" encoderef="AddWordsFromFile" helpref="AddWordsFromFile" datatype="string" minsize="12" maxsize="256" presentif="[Action.code]==4"/>
+        <parm name="DeleteWordsFromFile" promptref="DeleteWordsFromFile" encoderef="DeleteWordsFromFile" helpref="DeleteWordsFromFile" datatype="string" minsize="12" maxsize="256" presentif="[Action.code]==5"/>
+        <parm name="ExportWordsToFile" promptref="ExportWordsToFile" encoderef="ExportWordsToFile" helpref="ExportWordsToFile" datatype="string" minsize="12" maxsize="256" presentif="[Action.code]==6"/>
+
+    </characteristic>
+</wap-semanticsdoc>

@@ -1,0 +1,114 @@
+<wap-semanticsdoc version="6.3" >
+
+     <prompt name="ssb_show" lang="en" value="Enable:" />
+	 <prompt name="swipeassist_admin_dock" lang="en" value="Dock button on:" />
+	 <prompt name="swipeassist_admin_mode" lang="en" value="Start in:" />
+	 <prompt name="swipeassist_admin_y_min" lang="en" value="Button highest position:" />
+	 <prompt name="swipeassist_admin_y_max" lang="en" value="Button lowest position:" />
+	 <prompt name="swipeassist_drag_detect_time" lang="en" value="Drag detect time:" />
+	 
+     <help name="ssb_show" lang="en" value="Enable or disable Data Capture Plus." />
+     <help name="swipeassist_admin_dock" lang="en" value="Sets the initial docking location of the floating Data Capture Plus button." />
+	 <help name="swipeassist_admin_mode" lang="en" value="Sets the mode that Data Capture Plus will start up with." />
+     <help name="swipeassist_admin_y_min" lang="en" value="Sets a ceiling for button position expressed as a percentage of screen height." />
+     <help name="swipeassist_admin_y_max" lang="en" value="Sets a floor for button position expressed as a percentage of screen height." />
+     <help name="swipeassist_drag_detect_time" lang="en" value="The wait time (in milliseconds) that Data Capture Plus should wait after a screen tap before triggering a scanner action. Possible values are from 0 to 1000 both inclusive." />
+	 
+     <list name="common_list_default" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+	 
+	 <list name="swipeassist_admin_dock" >
+         <item code="Default" text="Default" />
+         <item code="1" text="Left or right" />
+         <item code="2" text="Left only" />
+         <item code="3" text="Right only" />
+     </list>
+
+     <list name="swipeassist_admin_mode" >
+         <item code="Default" text="Default" />
+         <item code="201" text="Fullscreen mode" />
+         <item code="202" text="Button mode" />
+         <item code="203" text="Button only mode" />
+     </list>
+	 
+	 <encode code="11" name="ssb_show" codesize="1" method="string" />
+	 <encode code="12" name="swipeassist_admin_dock" codesize="1" method="string" />
+	 <encode code="13" name="swipeassist_admin_mode" codesize="1" method="string" />
+	 <encode code="14" name="swipeassist_admin_y_min" codesize="1" method="integer" datasize="1" />
+	 <encode code="15" name="swipeassist_admin_y_max" codesize="1" method="integer" datasize="1" />
+	 <encode code="16" name="swipeassist_drag_detect_time" codesize="1" method="integer" datasize="1" />
+	 
+     <characteristic type="DWDcp" doc="Data Capture Plus" >
+	
+			  <parm name="ssb_show"
+                datatype="String"
+                promptref="ssb_show"
+                value="[.code]"
+                helpref="ssb_show"
+                listref="common_list_default"
+                encoderef="ssb_show"
+                doc="Supported selections are:"
+	/>
+	
+	          <parm name="swipeassist_admin_dock"
+				datatype="String"
+                promptref="swipeassist_admin_dock"
+				value="[.code]"
+                helpref="swipeassist_admin_dock"
+                listref="swipeassist_admin_dock"
+                encoderef="swipeassist_admin_dock"
+                doc="Dock button on:"
+	/>
+	
+	          <parm name="swipeassist_admin_mode"
+				datatype="String"
+                promptref="swipeassist_admin_mode"
+				value="[.code]"
+                helpref="swipeassist_admin_mode"
+                listref="swipeassist_admin_mode"
+                encoderef="swipeassist_admin_mode"
+                doc="Set button mode:"
+	/>
+	
+	          <parm name="swipeassist_admin_y_min"
+				datatype="Integer"
+				default="[.text]='0'"
+				mininteger="0"
+				maxinteger="100"
+                promptref="swipeassist_admin_y_min"
+                helpref="swipeassist_admin_y_min"
+                identref="swipeassist_admin_y_min"
+                encoderef="swipeassist_admin_y_min"
+                doc="Set button highest position:"
+	/>
+	
+	          <parm name="swipeassist_admin_y_max"
+				datatype="Integer"
+				default="[.text]='100'"
+				mininteger="0"
+				maxinteger="100"
+                promptref="swipeassist_admin_y_max"
+                helpref="swipeassist_admin_y_max"
+                identref="swipeassist_admin_y_max"
+                encoderef="swipeassist_admin_y_max"
+                doc="Set button lowest position:"
+	/>
+	
+	          <parm name="swipeassist_drag_detect_time"
+				datatype="Integer"
+				default="[.text]='100'"
+				mininteger="0"
+				maxinteger="1000"
+                promptref="swipeassist_drag_detect_time"
+                helpref="swipeassist_drag_detect_time"
+                identref="swipeassist_drag_detect_time"
+                encoderef="swipeassist_drag_detect_time"
+                doc="Set drag detect time:"
+	/>
+	
+     </characteristic>
+
+</wap-semanticsdoc>

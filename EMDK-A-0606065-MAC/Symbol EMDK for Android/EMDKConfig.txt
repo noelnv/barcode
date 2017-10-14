@@ -1,0 +1,4 @@
+#major="6"
+#minor="6"
+#display_name="Symbol EMDK for Android v6.6"
+#install_folder="/Users/Shared/Symbol EMDK for Android/"

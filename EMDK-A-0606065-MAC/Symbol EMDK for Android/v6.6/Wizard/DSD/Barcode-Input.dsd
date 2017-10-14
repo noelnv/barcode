@@ -1,0 +1,2546 @@
+<wap-semanticsdoc version="6.6">
+     
+     <!-- Compatible with scan params xml version=6.00 -->
+
+     <prompt name="scanner_input_enabled" lang="en" value="Enable:" />
+     <prompt name="ScannerSelection" lang="en" value="Scanner:" />
+	 <prompt name="use_auto" lang="en" value="Use auto when not supported:" />
+     <prompt name="trigger-wakeup" lang="en" value="Keep enabled on suspend:" />
+  
+     <!-- Decoders -->
+     <prompt name="decoder_upca" lang="en" value="UPCA:" />
+     <prompt name="decoder_upce0" lang="en" value="UPCE0:" />
+     <prompt name="decoder_ean13" lang="en" value="EAN13:" />
+     <prompt name="decoder_ean8" lang="en" value="EAN8:" />
+     <prompt name="decoder_code128" lang="en" value="Code128:" />
+     <prompt name="decoder_code39" lang="en" value="Code39:" />
+     <prompt name="decoder_i2of5" lang="en" value="Interleaved 2of5:" />
+     <prompt name="decoder_gs1_databar" lang="en" value="GS1 Databar:" />
+     <prompt name="decoder_gs1_databar_lim" lang="en" value="GS1 Databar Limited:" />
+     <prompt name="decoder_gs1_databar_exp" lang="en" value="GS1 Databar Expanded:" />
+     <prompt name="decoder_datamatrix" lang="en" value="Datamatrix:" />
+     <prompt name="decoder_qrcode" lang="en" value="QRCode:" />
+     <prompt name="decoder_pdf417" lang="en" value="PDF417:" />
+     <prompt name="decoder_composite_ab" lang="en" value="Composite AB:" />
+     <prompt name="decoder_composite_c" lang="en" value="Composite C:" />
+     <prompt name="decoder_microqr" lang="en" value="MicroQR:" />
+     <prompt name="decoder_aztec" lang="en" value="Aztec:" />
+     <prompt name="decoder_maxicode" lang="en" value="Maxicode:" />
+     <prompt name="decoder_micropdf" lang="en" value="MicroPDF:" />
+     <prompt name="decoder_uspostnet" lang="en" value="US Postnet:" />
+     <prompt name="decoder_usplanet" lang="en" value="US Planet:" />
+     <prompt name="decoder_uk_postal" lang="en" value="UK Postal:" />
+     <prompt name="decoder_japanese_postal" lang="en" value="Japanese Postal:" />
+     <prompt name="decoder_australian_postal" lang="en" value="Australian Postal:" />
+     <prompt name="decoder_canadian_postal" lang="en" value="Canadian Postal:" />
+     <prompt name="decoder_dutch_postal" lang="en" value="Dutch Postal:" />
+     <prompt name="decoder_us4state" lang="en" value="US4state:" />
+     <prompt name="decoder_us4state_fics" lang="en" value="US4state FICS:" />
+     <prompt name="decoder_codabar" lang="en" value="Codabar:" />
+     <prompt name="decoder_msi" lang="en" value="MSI:" />
+     <prompt name="decoder_code93" lang="en" value="Code93:" />
+     <prompt name="decoder_trioptic39" lang="en" value="Trioptic39:" />
+     <prompt name="decoder_d2of5" lang="en" value="Discrete 2of5:" />
+     <prompt name="decoder_chinese_2of5" lang="en" value="Chinese 2of5:" />
+     <prompt name="decoder_korean_3of5" lang="en" value="Korean 3of5:" />
+     <prompt name="decoder_code11" lang="en" value="Code11:" />
+     <prompt name="decoder_tlc39" lang="en" value="TLC39:" />
+     <prompt name="decoder_mailmark" lang="en" value="MAIL MARK:" />
+     <prompt name="decoder_hanxin" lang="en" value="HAN XIN:" />
+     <prompt name="decoder_signature" lang="en" value="Signature:" />
+     <prompt name="decoder_webcode" lang="en" value="Webcode:" />
+     <prompt name="decoder_matrix_2of5" lang="en" value="Matrix 2of5:" />
+     <prompt name="decoder_upce1" lang="en" value="UPCE1:" />
+     <!-- Decoder params -->
+     <prompt name="decoder_upca_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_upca_preamble" lang="en" value="Preamble:" />
+     <prompt name="decoder_upce0_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_upce0_preamble" lang="en" value="Preamble:" />
+     <prompt name="decoder_upce0_convert_to_upca" lang="en" value="Convert UPCE0 To UPCA:" />
+     <prompt name="decoder_ean8_convert_to_ean13" lang="en" value="Convert EAN8 To EAN13:" />
+     <prompt name="decoder_code128_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_code128_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_code128_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_code128_enable_plain" lang="en" value="Enable Plain Code128:" />
+     <prompt name="decoder_code128_enable_ean128" lang="en" value="Enable GS1-128:" />
+     <prompt name="decoder_code128_enable_isbt128" lang="en" value="Enable ISBT128:" />
+     <prompt name="decoder_code128_isbt128_concat_mode" lang="en" value="ISBT128 Concatenation Mode:" />
+     <prompt name="decoder_code128_check_isbt_table" lang="en" value="Check ISBT Table:" />
+     <prompt name="decoder_code128_security_level" lang="en" value="Security Level:" />
+     <prompt name="code128_enable_marginless_decode" lang="en" value="Code128 Reduced Quiet Zone:" />
+     <prompt name="code128_ignore_fnc4" lang="en" value="Ignore Code128 FNC4:" />
+     <prompt name="decoder_code39_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_code39_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_code39_verify_check_digit" lang="en" value="Verify Check Digit:" />
+     <prompt name="decoder_code39_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_code39_full_ascii" lang="en" value="Full ASCII:" />
+     <prompt name="decoder_code39_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_code39_convert_to_code32" lang="en" value="Convert Code39 To Code32:" />
+     <prompt name="decoder_code39_report_code32_prefix" lang="en" value="Report Code32 Prefix:" />
+     <prompt name="decoder_code39_security_level" lang="en" value="Security Level:" />
+     <prompt name="code39_enable_marginless_decode" lang="en" value="Code39 Reduced Quiet Zone:" />
+     <prompt name="decoder_i2of5_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_i2of5_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_i2of5_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_i2of5_check_digit" lang="en" value="Check Digit:" />
+     <prompt name="decoder_i2of5_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_itf14_convert_to_ean13" lang="en" value="Convert ITF-14 To EAN13:" />
+     <prompt name="decoder_i2of5_security_level" lang="en" value="Security Level:" />
+     <prompt name="i20f5_enable_marginless_decode" lang="en" value="I2of5 Reduced Quiet Zone:" />
+     <prompt name="decoder_gs1_lim_security_level" lang="en" value="Security Level:" />
+     <prompt name="decoder_composite_ab_ucc_link_mode" lang="en" value="UCC Link Mode:" />
+     <prompt name="decoder_uspostnet_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_usplanet_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_uk_postal_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_codabar_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_codabar_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_codabar_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_codabar_clsi_editing" lang="en" value="CLSI Editing:" />
+     <prompt name="decoder_codabar_notis_editing" lang="en" value="NOTIS Editing:" />
+     <prompt name="decoder_msi_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_msi_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_msi_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_msi_check_digit" lang="en" value="Check Digit:" />
+     <prompt name="decoder_msi_check_digit_scheme" lang="en" value="Check Digit Scheme:" />
+     <prompt name="decoder_msi_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_code93_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_code93_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_code93_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_trioptic39_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_d2of5_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_d2of5_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_d2of5_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_code11_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_code11_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_code11_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_code11_verify_check_digit" lang="en" value="Verify Check Digit:" />
+     <prompt name="decoder_code11_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_hanxin_inverse" lang="en" value="HAN XIN Inverse:" />
+     <prompt name="decoder_matrix_2of5_length1" lang="en" value="Length1:" />
+     <prompt name="decoder_matrix_2of5_length2" lang="en" value="Length2:" />
+     <prompt name="decoder_matrix_2of5_redundancy" lang="en" value="Redundancy:" />
+     <prompt name="decoder_matrix_2of5_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_matrix_2of5_verify_check_digit" lang="en" value="Verify Check Digit:" />
+     <prompt name="decoder_upce1_report_check_digit" lang="en" value="Report Check Digit:" />
+     <prompt name="decoder_upce1_preamble" lang="en" value="Preamble:" />
+     <prompt name="decoder_upce1_convert_to_upca" lang="en" value="Convert UPCE1 To UPCA:" />
+     <!-- UPC-EAN -->
+     <prompt name="upcean_security_level" lang="en" value="Security Level:" />
+     <prompt name="upcean_supplemental2" lang="en" value="Supplemental2:" />
+     <prompt name="upcean_supplemental5" lang="en" value="Supplemental5:" />
+     <prompt name="upcean_supplemental_mode" lang="en" value="Supplemental Mode:" />
+     <prompt name="upcean_retry_count" lang="en" value="Retry Count:" />
+     <prompt name="upcean_random_weight_check_digit" lang="en" value="Random Weight Check Digit" />
+     <prompt name="upcean_linear_decode" lang="en" value="Linear Decode" />
+     <prompt name="upcean_bookland" lang="en" value="Bookland:" />
+     <prompt name="upcean_coupon" lang="en" value="Coupon:" />
+     <prompt name="upcean_coupon_report" lang="en" value="Coupon Report Mode:" />
+     <prompt name="upcean_ean_zero_extend" lang="en" value="Ean Zero Extend:" />
+     <prompt name="upcean_bookland_format" lang="en" value="Bookland Format:" />
+     <prompt name="databar_to_upc_ean" lang="en" value="Convert DataBar To UPC EAN:" />
+     <prompt name="upc_enable_marginless_decode" lang="en" value="UPC Reduced Quiet Zone:" />
+     <!-- Reader params -->
+     <prompt name="aim_mode" lang="en" value="Aim mode:" />
+     <prompt name="beam_timer" lang="en" value="Beam Timer:" />
+     <prompt name="Adaptive_Scanning" lang="en" value="Adaptive Scanning:" />
+     <prompt name="Beam_Width" lang="en" value="Beam Width:" />
+     <prompt name="power_mode" lang="en" value="Power Mode:" />
+     <prompt name="mpd_mode" lang="en" value="Mobile Phone Display Mode:" />
+     <prompt name="reader_mode" lang="en" value="Reader Mode:" />
+     <prompt name="linear_security_level" lang="en" value="Linear Security Level:" />
+     <prompt name="picklist" lang="en" value="Picklist:" />
+     <prompt name="aim_type" lang="en" value="Aim Type:" />
+     <prompt name="aim_timer" lang="en" value="Aim Timer:" />
+     <prompt name="same_barcode_timeout" lang="en" value="Same Symbol Timeout:" />
+     <prompt name="different_barcode_timeout" lang="en" value="Different Symbol Timeout:" />
+     <prompt name="illumination_mode" lang="en" value="Illumination mode:" />
+	 <prompt name="keep_pairing_info_after_reboot" lang="en" value="Keep Pairing Info After Reboot:" />
+     <prompt name="lcd_mode" lang="en" value="LCD Mode:" />
+     <prompt name="low_power_timeout" lang="en" value="HW Engine Low Power Timeout:" />
+     <prompt name="delay_to_low_power_mode" lang="en" value="Time Delay to Low Power:" />
+     <prompt name="illumination_brightness" lang="en" value="Illumination Brightness Value:" />
+     <prompt name="inverse_1d_mode" lang="en" value="Inverse 1D Mode:" />
+     <prompt name="viewfinder_size" lang="en" value="Viewfinder Size:" />
+     <prompt name="viewfinder_posx" lang="en" value="Viewfinder X Offset:" />
+     <prompt name="viewfinder_posy" lang="en" value="Viewfinder Y Offset:" />
+     <prompt name="1d_marginless_decode_effort_level" lang="en" value="1D Quiet Zone Level:" />
+     <prompt name="poor_quality_bcdecode_effort_level" lang="en" value="Poor Quality Decode Effort:" />
+     <prompt name="charset_name" lang="en" value="Character Set Selection:" />
+     <prompt name="viewfinder_mode" lang="en" value="Viewfinder Mode:" />
+	 <prompt name="scanning_mode" lang="en" value="Scanning Mode:" />
+     <!-- Scan params -->
+     <prompt name="code_id_type" lang="en" value="Code Id Type:" />
+     <prompt name="volume_slider_type" lang="en" value="Beep Volume Channel:" />
+     <prompt name="decode_audio_feedback_uri" lang="en" value="Decode Audio Feedback:" />
+     <prompt name="decode_haptic_feedback" lang="en" value="Decode Haptic Feedback:" />
+     <prompt name="bt_disconnect_on_exit" lang="en" value="BT Disconnect On Exit:" />
+     <prompt name="connection_idle_time" lang="en" value="Connection Idle Time:" />
+     <prompt name="establish_connection_time" lang="en" value="Establish Connection Time:" />
+     <!--prompt name="remote_decode_haptic_feedback" lang="en" value="Remote Decode Haptic Feedback:" /-->
+     <prompt name="remote_scanner_audio_feedback_mode" lang="en" value="Audio FeedBack Mode:" />
+     <prompt name="remote_scanner_led_feedback_mode" lang="en" value="LED FeedBack Mode:" />
+     <prompt name="display_bt_address_barcode" lang="en" value="Display BT Address Barcode:" />
+     <prompt name="good_decode_led_timer" lang="en" value="Decode Feedback LED Timer:" />
+     <prompt name="decoding_led_feedback" lang="en" value="Decoding LED Notification:" />
+
+	 <!-- UDI params -->
+	 <prompt name="enable_udi_gs1" lang="en" value="Enable UDI-GS1:" />
+	 <prompt name="enable_udi_hibcc" lang="en" value="Enable UDI-HIBCC:" />
+	 <prompt name="enable_udi_iccbba" lang="en" value="Enable UDI-ICCBBA:" />
+	 
+	 
+     <help name="scanner_input_enabled" lang="en" value="Enables or disables this plug-in." />
+     <help name="ScannerSelection" lang="en" value="Configures which scanning device to use for data capture." />
+	 <help name="use_auto" lang="en" value="Use auto when the scanner type is not supported while importing the profile to a different device." />
+     <help name="trigger-wakeup" lang="en" value="To keep external scanner enabled after device suspend. Applicable to Bluetooth scanners and Pluggable scanners only." />
+     <!-- Decoders -->
+     <help name="decoder_upca" lang="en" value="Enables or disables the decoder UPCA" />
+     <help name="decoder_upce0" lang="en" value="Enables or disables the decoder UPCE0" />
+     <help name="decoder_ean13" lang="en" value="Enables or disables the decoder EAN13" />
+     <help name="decoder_ean8" lang="en" value="Enables or disables the decoder EAN8" />
+     <help name="decoder_code128" lang="en" value="Enables or disables the decoder Code128" />
+     <help name="decoder_code39" lang="en" value="Enables or disables the decoder Code39" />
+     <help name="decoder_i2of5" lang="en" value="Enables or disables the decoder Interleaved 2of5" />
+     <help name="decoder_gs1_databar" lang="en" value="Enables or disables the decoder GS1 Databar" />
+     <help name="decoder_gs1_databar_lim" lang="en" value="Enables or disables the decoder GS1 Databar Limited" />
+     <help name="decoder_gs1_databar_exp" lang="en" value="Enables or disables the decoder GS1 Databar Expanded" />
+     <help name="decoder_datamatrix" lang="en" value="Enables or disables the decoder Datamatrix" />
+     <help name="decoder_qrcode" lang="en" value="Enables or disables the decoder QRCode" />
+     <help name="decoder_pdf417" lang="en" value="Enables or disables the decoder PDF417" />
+     <help name="decoder_composite_ab" lang="en" value="Enables or disables the decoder Composite AB" />
+     <help name="decoder_composite_c" lang="en" value="Enables or disables the decoder Composite C" />
+     <help name="decoder_microqr" lang="en" value="Enables or disables the decoder MicroQR" />
+     <help name="decoder_aztec" lang="en" value="Enables or disables the decoder Aztec" />
+     <help name="decoder_maxicode" lang="en" value="Enables or disables the decoder Maxicode" />
+     <help name="decoder_micropdf" lang="en" value="Enables or disables the decoder MicroPDF" />
+     <help name="decoder_uspostnet" lang="en" value="Enables or disables the decoder US Postnet" />
+     <help name="decoder_usplanet" lang="en" value="Enables or disables the decoder US Planet" />
+     <help name="decoder_uk_postal" lang="en" value="Enables or disables the decoder UK Postal" />
+     <help name="decoder_japanese_postal" lang="en" value="Enables or disables the decoder Japanese Postal" />
+     <help name="decoder_australian_postal" lang="en" value="Enables or disables the decoder Australian Postal" />
+     <help name="decoder_canadian_postal" lang="en" value="Enables or disables the decoder Canadian Postal" />
+     <help name="decoder_dutch_postal" lang="en" value="Enables or disables the decoder Dutch Postal" />
+     <help name="decoder_us4state" lang="en" value="Enables or disables the decoder US4state" />
+     <help name="decoder_us4state_fics" lang="en" value="Enables or disables the decoder US4state FICS" />
+     <help name="decoder_codabar" lang="en" value="Enables or disables the decoder Codabar" />
+     <help name="decoder_msi" lang="en" value="Enables or disables the decoder MSI" />
+     <help name="decoder_code93" lang="en" value="Enables or disables the decoder Code93" />
+     <help name="decoder_trioptic39" lang="en" value="Enables or disables the decoder Trioptic39" />
+     <help name="decoder_d2of5" lang="en" value="Enables or disables the decoder Discrete 2of5" />
+     <help name="decoder_chinese_2of5" lang="en" value="Enables or disables the decoder Chinese 2of5" />
+     <help name="decoder_korean_3of5" lang="en" value="Enables or disables the decoder Korean 2of5" />
+     <help name="decoder_code11" lang="en" value="Enables or disables the decoder Code11" />
+     <help name="decoder_tlc39" lang="en" value="Enables or disables the decoder TLC39" />
+     <help name="decoder_mailmark" lang="en" value="Enables or disables the decoder MAIL MARK" />
+     <help name="decoder_hanxin" lang="en" value="Enables or disables the decoder HAN XIN" />
+     <help name="decoder_signature" lang="en" value="Enables or disables the decoder Signature" />
+     <help name="decoder_webcode" lang="en" value="Enables or disables the decoder Webcode" />
+     <help name="decoder_matrix_2of5" lang="en" value="Enables or disables the decoder Matrix 2of5" />
+     <help name="decoder_upce1" lang="en" value="Enables or disables the decoder UPCE1" />
+     <!-- Decoder params -->
+     <help name="decoder_upca_report_check_digit" lang="en" value="The check digit is the last character of the symbol used to verify the integrity of the data." />
+     <help name="decoder_upca_preamble" lang="en" value="Preamble characters are part of the UPC symbol consisting of Country Code and System Character." />
+     <help name="decoder_upce0_report_check_digit" lang="en" value="The check digit is the last character of the symbol used to verify the integrity of the data." />
+     <help name="decoder_upce0_preamble" lang="en" value="Preamble characters are part of the UPC symbol consisting of Country Code and System Character." />
+     <help name="decoder_upce0_convert_to_upca" lang="en" value="Enable conversion from UPCE0 to UPCA barcode. If this flag is set, the barcode is converted to UPCA, and UPCA parameters are used." />
+     <help name="decoder_ean8_convert_to_ean13" lang="en" value="Convert EAN8 data to EAN 13." />
+     <help name="decoder_code128_length1" lang="en" value="To decode a Code 128 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_code128_length2" lang="en" value="To decode a Code 128 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_code128_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_code128_enable_plain" lang="en" value="Enables other (non EAN or ISBT) Code 128 subtypes." />
+     <help name="decoder_code128_enable_ean128" lang="en" value="Sets the EAN128 subtype." />
+     <help name="decoder_code128_enable_isbt128" lang="en" value="Sets the ISBT128 subtype." />
+     <help name="decoder_code128_isbt128_concat_mode" lang="en" value="Selects an option for concatenating pairs of ISBT code types." />
+     <help name="decoder_code128_check_isbt_table" lang="en" value="The ISBT specification includes a table that lists several types of ISBT barcodes that are commonly used in pairs. If ISBT128 Concat Mode is set, enable Check ISBT Table to concatenate only those pairs found in this table. Other types of ISBT codes are not concatenated." />
+     <help name="decoder_code128_security_level" lang="en" value="The scanner offers four levels of decode security for Code 128 barcodes. Select increasing levels of security for decreasing levels of barcode quality." />
+     <help name="code128_enable_marginless_decode" lang="en" value="Decoding of marginless Code 128 barcodes" />
+     <help name="code128_ignore_fnc4" lang="en" value="When the feature is enabled, and a Code 128 barcode has an embedded FNC4 character, it will be stripped from the data and the following characters will not be changed.  When the feature is disabled, the FNC4 character will not be transmitted but the following character will have 128 added to it." />
+     <help name="decoder_code39_length1" lang="en" value="To decode a Code 39 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_code39_length2" lang="en" value="To decode a Code 39 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_code39_verify_check_digit" lang="en" value="Enable this feature to check the integrity of all Code 39 symbols to verify that the data complies with a specified check digit algorithm." />
+     <help name="decoder_code39_report_check_digit" lang="en" value="Transmits Code 39 data with or without the check digit." />
+     <help name="decoder_code39_full_ascii" lang="en" value="Code 39 Full ASCII is a variant of Code 39 that pairs characters to encode the full ASCII character set." />
+     <help name="decoder_code39_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_code39_convert_to_code32" lang="en" value="Enables or disables converting Code 39 to Code 32 " />
+     <help name="decoder_code39_report_code32_prefix" lang="en" value="Enables or disables adding the prefix character 'A' to all Code 32 barcodes" />
+     <help name="decoder_code39_security_level" lang="en" value="The scanner offers four levels of decode security. Select increasing levels of security for decreasing levels of barcode quality." />
+     <help name="code39_enable_marginless_decode" lang="en" value="Decoding of marginless Code 39 barcodes" />
+     <help name="decoder_i2of5_length1" lang="en" value="To decode an Interleaved 2 of 5 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_i2of5_length2" lang="en" value="To decode an Interleaved 2 of 5 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_i2of5_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_i2of5_check_digit" lang="en" value="Selects one of the options of check digit" />
+     <help name="decoder_i2of5_report_check_digit" lang="en" value="Transmits Interleaved 2 of 5 data with or without the check digit." />
+     <help name="decoder_itf14_convert_to_ean13" lang="en" value="Convert 14-character Interleaved 2 of 5 barcodes to EAN-13, and transmit as EAN-13. The Interleaved 2 of 5 barcode must be enabled and must have a leading zero and a valid EAN-13 check digit." />
+     <help name="decoder_i2of5_security_level" lang="en" value="The scanner offers four levels of decode security. Select increasing levels of security for decreasing levels of barcode quality." />
+     <help name="i20f5_enable_marginless_decode" lang="en" value="Decoding of marginless I2of5  barcodes" />
+     <help name="decoder_gs1_lim_security_level" lang="en" value="The scanner offers four levels of decode security. Select increasing levels of security for decreasing levels of barcode quality." />
+     <help name="decoder_composite_ab_ucc_link_mode" lang="en" value="Selects one of the options UCC link mode" />
+     <help name="decoder_uspostnet_report_check_digit" lang="en" value="Transmits USPostnet data with or without the check digit." />
+     <help name="decoder_usplanet_report_check_digit" lang="en" value="Transmits USPlanet data with or without the check digit." />
+     <help name="decoder_uk_postal_report_check_digit" lang="en" value="Transmits UK Postal data with or without the check digit." />
+     <help name="decoder_codabar_length1" lang="en" value="To decode a Codabar symbol with a specific length range set this value to the lower limit. " />
+     <help name="decoder_codabar_length2" lang="en" value="To decode a Codabar symbol with a specific length range set this value to the upper limit. " />
+     <help name="decoder_codabar_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_codabar_clsi_editing" lang="en" value="Enable this parameter to strip the start and stop characters and insert a space after the first, fifth, and tenth characters of a 14-character Codabar symbol." />
+     <help name="decoder_codabar_notis_editing" lang="en" value="Enable this parameter to strip the start and stop characters from a decoded Codabar symbol. " />
+     <help name="decoder_msi_length1" lang="en" value="To decode a MSI symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_msi_length2" lang="en" value="To decode a MSI symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_msi_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_msi_check_digit" lang="en" value="With MSI symbols, one check digit is mandatory and always verified by the reader. The second check digit is optional." />
+     <help name="decoder_msi_check_digit_scheme" lang="en" value="Selects the algorithm used to encode the check digit." />
+     <help name="decoder_msi_report_check_digit" lang="en" value="Transmits MSI data with or without the check digit." />
+     <help name="decoder_code93_length1" lang="en" value="To decode a Code 93 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_code93_length2" lang="en" value="To decode a Code 93 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_code93_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_trioptic39_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_d2of5_length1" lang="en" value="To decode a Discrete 2 of 5 symbol with a specific length range set this value to the lower limit. " />
+     <help name="decoder_d2of5_length2" lang="en" value="To decode a Discrete 2 of 5 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_d2of5_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_code11_length1" lang="en" value="To decode a Code 11 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_code11_length2" lang="en" value="To decode a Code 11 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_code11_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_code11_verify_check_digit" lang="en" value="Check the integrity of all Code 11 symbols to verify that the data complies with the specified check digit algorithm." />
+     <help name="decoder_code11_report_check_digit" lang="en" value="Transmit Code 11 data with or without the check digit." />
+     <help name="decoder_hanxin_inverse" lang="en" value="Inverse of Han Xin symbology" />
+     <help name="decoder_matrix_2of5_length1" lang="en" value="To decode a Matrix 2of5 symbol with a specific length range set this value to the lower limit." />
+     <help name="decoder_matrix_2of5_length2" lang="en" value="To decode a Matrix 2of5 symbol with a specific length range set this value to the upper limit." />
+     <help name="decoder_matrix_2of5_redundancy" lang="en" value="Sets the reader to read the barcode twice before accepting data." />
+     <help name="decoder_matrix_2of5_report_check_digit" lang="en" value="Check the integrity of all Matrix 2of5 symbols to verify that the data complies with the specified check digit algorithm." />" />
+     <help name="decoder_matrix_2of5_verify_check_digit" lang="en" value="Transmit Matrix 2of5 data with or without the check digit." />
+     <help name="decoder_upce1_report_check_digit" lang="en" value="The check digit is the last character of the symbol used to verify the integrity of the data. Enables or disables this option." />
+     <help name="decoder_upce1_preamble" lang="en" value="Preamble characters are part of the UPC symbol consisting of Country Code and System Character." />
+     <help name="decoder_upce1_convert_to_upca" lang="en" value="Enable this to convert UPCE1 decoded data to UPC-A format before transmission." />
+     <!-- UPC-EAN -->
+     <help name="upcean_security_level" lang="en" value="Security level for UPC EAN" />
+     <help name="upcean_supplemental2" lang="en" value="Enable length 2 supplementals" />
+     <help name="upcean_supplemental5" lang="en" value="Enable length 5 supplementals" />
+     <help name="upcean_supplemental_mode" lang="en" value="Set how supplementals should be handled" />
+     <help name="upcean_retry_count" lang="en" value="Retry count for auto-discriminating for supplementals. Possible values are from 2 to 20 both inclusive" />
+     <help name="upcean_random_weight_check_digit" lang="en" value="Enable random weight check digit verification" />
+     <help name="upcean_linear_decode" lang="en" value="Not in use.  Deprecated." />
+     <help name="upcean_bookland" lang="en" value="Any EAN which begins with the 978 prefix is called a Bookland EAN barcode and is used on books and book related products internationally." />
+     <help name="upcean_coupon" lang="en" value="Enables Coupon code decoding. Note that in order to successfully decode Coupon codes, all of the correct decoders must be enabled." />
+     <help name="upcean_coupon_report" lang="en" value="Enables one of the coupon report modes" />
+     <help name="upcean_ean_zero_extend" lang="en" value="Enable this parameter to add five leading zeros to decoded EAN-8 symbols to make them compatible in format to EAN-13 symbols. Disable this to transmit EAN-8 symbols as is." />
+     <help name="upcean_bookland_format" lang="en" value="If Bookland option is enabled, selects one of the formats for Bookland data" />
+     <help name="databar_to_upc_ean" lang="en" value="If this is set it converts GS1 barcodes to UPC/EAN format. For this setting to work UPC/EAN symbologies must be enabled." />
+     <help name="upc_enable_marginless_decode" lang="en" value="Decoding of marginless  UPC barcodes." />
+     <!-- Reader params -->
+     <help name="aim_mode" lang="en" value="Enable/disable scanner aim during scanning" />
+     <help name="beam_timer" lang="en" value="Time for which scanning session lasts before timing out. From 0 to 60000, Steps of 200. Eg: 0, 200, 400, 600…" />
+     <help name="Adaptive_Scanning" lang="en" value="Enable/disable Adaptive Scanning" />
+     <help name="Beam_Width" lang="en" value="Set Beam Width" />
+     <help name="power_mode" lang="en" value="Set scanner power mode" />
+     <help name="mpd_mode" lang="en" value="Defines finer reader by the DS457" />
+     <help name="reader_mode" lang="en" value="Defines how the SSI scanner triggeres" />
+     <help name="linear_security_level" lang="en" value="Set decoder aggressiveness for 1D barcodes" />
+     <help name="picklist" lang="en" value="Picklist mode" />
+     <help name="aim_type" lang="en" value="In the Continuous Read mode once the trigger is pulled the user can continue scanning barcodes without releasing the trigger as long as new reads are submitted as soon as the earlier read is satisfied. This mode is useful when the user wants to perform rapid scanning" />
+     <help name="aim_timer" lang="en" value="Sets the duration (in ms) for timed aim modes. From 0 to 60000, Steps of 100. Eg: 0, 100, 200, 300…" />
+     <help name="same_barcode_timeout" lang="en" value="This setting is used to prevent the scanner driver from decoding the same symbol within this time interval (applicable only when aim type is set to Continuous Read mode). Basically in the continuous mode the user can perform rapid scan and to prevent the user from decoding the same barcode twice user can set this value to an appropriate interval (in milliseconds). A value of 0 means no interval is required between two successive reads. From 0 to 5000, Steps of 500. Eg: 0, 500, 1000, 1500…" />
+     <help name="different_barcode_timeout" lang="en" value="This setting is used to prevent the scanner from decoding another symbol within this time interval (applicable only when aim type is set to Continuous Read mode). The user may want to prevent decoding too quickly and set an interval that the user can aim before decoding the next barcode. A value of 0 means no interval is required between two successive reads. From 0 to 5000, Steps of 500. Eg: 0, 500, 1000, 1500…" />
+     <help name="illumination_mode" lang="en" value="Enable/disable illumination depending on ambient light conditions" />
+	 <help name="keep_pairing_info_after_reboot" lang="en" value="Enable/disable automatic reconnection after scanner reboot. Applicable to DS3678 Bluetooth scanner only." />
+     <help name="lcd_mode" lang="en" value="Enable/disable LCD mode for Blockbuster imager devices only." />
+     <help name="low_power_timeout" lang="en" value="Timeout value for the scanner engine to enter Low Power. From 0 to 1000, Steps of 50. Eg: 0, 50, 100, 150…" />
+     <help name="delay_to_low_power_mode" lang="en" value="Time delay for scanner to enter low power mode" />
+     <help name="illumination_brightness" lang="en" value="Illumination Brightness of the Imager. Possible values are from 0 to 10 both inclusive." />
+     <help name="inverse_1d_mode" lang="en" value="Allow inverse 1D barcode to decode?" />
+     <help name="viewfinder_size" lang="en" value="View Finder window size in camera scanner as a percentage of display size. Possible values are from 0 to 100 both inclusive" />
+     <help name="viewfinder_posx" lang="en" value="View Finder window position in X axis as a percentage of the screen width. Possible values are from 0 to 100 both inclusive" />
+     <help name="viewfinder_posy" lang="en" value="View Finder window position in Y axis as a percentage of the screen height. Possible values are from 0 to 100 both inclusive" />
+     <help name="1d_marginless_decode_effort_level" lang="en" value="Sets the effort the decoder performs to decode marginless barcodes. Applies to any symbology with marginess  barcode decode enabled. Since higher marginless levels will increase the mis-decode risk and decoding time, it is strongly recommended the user only enable the symbologies which needs to choose higher marginless level, and leave all other symbologies at low default level 1." />
+     <help name="poor_quality_bcdecode_effort_level" lang="en" value="Trigger poor quality barcode decoding enhancement feature" />
+     <help name="charset_name" lang="en" value="Allows the user to convert the barcode data if different from default encoding type." />
+     <help name="viewfinder_mode" lang="en" value="Describes whether a viewfinder should be displayed and if a reticle drawn to aid with scanning" />
+     <help name="scanning_mode" lang="en" value="Sets the scan mode. This allows to select Single or UDI" />
+	 <!-- Scanner params -->
+     <help name="code_id_type" lang="en" value="A Code ID character identifies the code type of a scanned barcode. This is useful when the reader is decoding more than one code type" />
+     <help name="volume_slider_type" lang="en" value="Permits selection of the volume channel to be used when playing the Decode Audio Feedback" />
+     <help name="decode_audio_feedback_uri" lang="en" value="Selects an audio tone to sound upon a good decode." />
+     <help name="decode_haptic_feedback" lang="en" value="Enable/disable the mobile computer to vibrate upon a good decode" />
+     <help name="bt_disconnect_on_exit" lang="en" value="BT disconnect on exit" />
+     <help name="connection_idle_time" lang="en" value="This is the time (in seconds) when an external scanner is idle in a particular state (ScannerStates.IDLE to ScannerStates.WAITING) after which the connection between the terminal and the scanner is severed to conserve power. The valid range is 60 to 1800 with steps of 5. The default value is 600. This is currently applicable to Bluetooth scanners only.
+For Android L and above the valid range start from 0. When time is set to 0, BT scanner will remain connected with terminal." />
+     <help name="establish_connection_time" lang="en" value="Timout in seconds that enable method will block before returning if a bluetooth scanner connection is not established. Possible values are 30 to 60 inclusive" />
+     <!--help name="remote_decode_haptic_feedback" lang="en" value="Enable/disable the ring scanner to vibrate upon a good decode" /-->
+     <help name="remote_scanner_audio_feedback_mode" lang="en" value="Configure the Audio Feedback" />
+     <help name="remote_scanner_led_feedback_mode" lang="en" value="Configure the LED Feedback" />
+     <help name="display_bt_address_barcode" lang="en" value="If this value is set to true, the Bluetooth Pairing Utility Application will be opened when the enable method is called" />
+     <help name="good_decode_led_timer" lang="en" value="Time for which Good Decode LED Notification Runs" />
+     <help name="decoding_led_feedback" lang="en" value="Decoding LED Notification" />
+
+	 <!-- UDI params -->
+	 <help name="enable_udi_gs1" lang="en" value="Enable or disable the GS1 decoding of UDI. " />
+	 <help name="enable_udi_hibcc" lang="en" value="Enable or disable the HIBCC decoding of UDI. " />
+	 <help name="enable_udi_iccbba" lang="en" value="Enable or disable the ICCBBA decoding of UDI. " />
+	 
+     <list name="common_list_default" >
+         <item code="Default" text="Default" />
+         <item code="false" text="Disable" />
+         <item code="true" text="Enable" />
+     </list>
+
+     <list name="ScannerSelection" >
+          <item code="AUTO" text="Auto" />
+          <item code="INTERNAL_LASER1" text="Internal Laser 1" />
+          <item code="INTERNAL_IMAGER1" text="Internal Imager 1" />
+          <item code="INTERNAL_CAMERA1" text="Internal Camera 1" />
+          <item code="PLUGGABLE_LASER1" text="Pluggable Laser 1" />
+          <item code="BLUETOOTH_IMAGER1" text="Bluetooth Imager 1" />
+          <item code="BLUETOOTH_RS6000" text="RS6000 Bluetooth Imager" />
+	  <item code="PLUGGABLE_RS5000" text="RS5000 Pluggable Imager" />
+	  <item code="BLUETOOTH_DS3678" text="DS3678 Bluetooth Imager" />
+     </list>
+
+     <!-- Decoder params -->
+     <list name="decoder_upca_preamble" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Preamble None" />
+          <item code="1" text="Preamble Sys Char" />
+          <item code="2" text="Preamble Country and Sys Char" />
+     </list>
+     <list name="decoder_upce0_preamble" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Preamble None" />
+          <item code="1" text="Preamble Sys Char" />
+          <item code="2" text="Preamble Country and Sys Char" />
+     </list>
+     <list name="decoder_code128_isbt128_concat_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Concat Mode Never" />
+          <item code="1" text="Concat Mode Always" />
+          <item code="2" text="Concat Mode Auto" />
+     </list>
+     <list name="decoder_code128_security_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Security Level 0" />
+          <item code="1" text="Security Level 1" />
+          <item code="2" text="Security Level 2" />
+          <item code="3" text="Security Level 3" />
+     </list>
+     <list name="decoder_code39_security_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Security Level 0" />
+          <item code="1" text="Security Level 1" />
+          <item code="2" text="Security Level 2" />
+          <item code="3" text="Security Level 3" />
+     </list>
+     <list name="decoder_i2of5_check_digit" >
+          <item code="Default" text="Default" />
+          <item code="0" text="No Check Digit" />
+          <item code="1" text="USS Check Digit" />
+          <item code="2" text="OPCC Check Digit" />
+     </list>
+     <list name="decoder_i2of5_security_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Security Level 0" />
+          <item code="1" text="Security Level 1" />
+          <item code="2" text="Security Level 2" />
+          <item code="3" text="Security Level 3" />
+     </list>
+     <list name="decoder_gs1_lim_security_level" >
+          <item code="Default" text="Default" />
+          <item code="1" text="Security Level 1" />
+          <item code="2" text="Security Level 2" />
+          <item code="3" text="Security Level 3" />
+	  <item code="4" text="Security Level 4" />
+     </list>
+     <list name="decoder_composite_ab_ucc_link_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Link Flag Ignored" />
+          <item code="1" text="Always Linked" />
+          <item code="2" text="Auto Discriminate" />
+     </list>
+     <list name="decoder_msi_check_digit" >
+          <item code="Default" text="Default" />
+          <item code="0" text="One Check Digit" />
+          <item code="1" text="Two Check Digit" />
+     </list>
+     <list name="decoder_msi_check_digit_scheme" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Mod-11-10" />
+          <item code="1" text="Mod-10-10" />
+     </list>
+     <list name="decoder_code11_verify_check_digit" >
+          <item code="Default" text="Default" />
+          <item code="0" text="No Check Digit" />
+          <item code="1" text="1 Check Digit" />
+          <item code="2" text="2 Check Digits" />
+     </list>
+     <list name="decoder_hanxin_inverse" >
+         <item code="Default" text="Default" />
+         <item code="0" text="Disable" />
+         <item code="1" text="Enable" />
+         <item code="2" text="Auto" />
+     </list>
+     <list name="decoder_upce1_preamble" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Preamble None" />
+          <item code="1" text="Preamble Sys Char" />
+          <item code="2" text="Preamble Country and Sys Char" />
+     </list>
+
+     <!-- UPC/EAN parameters -->
+     <list name="upcean_security_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Level 0" />
+          <item code="1" text="Level 1" />
+          <item code="2" text="Level 2" />
+          <item code="3" text="Level 3" />
+     </list>
+     <list name="upcean_supplemental_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="No Supplementals" />
+          <item code="1" text="Supplemental Always" />
+          <item code="2" text="Supplemental Auto" />
+          <item code="3" text="Supplemental Smart" />
+          <item code="4" text="Supplemental 378-379" />
+          <item code="5" text="Supplemental 978-979" />
+          <item code="6" text="Supplemental 414-419-434-439" />
+          <item code="7" text="Supplemental 977" />
+     </list>
+     <list name="upcean_coupon_report" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Old Coupon Report Mode" />
+          <item code="1" text="New Coupon Report Mode" />
+          <item code="2" text="Both Coupon Report Modes" />
+     </list>
+     <list name="upcean_bookland_format" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Format ISBN-10" />
+          <item code="1" text="Format ISBN-13" />
+     </list>
+
+     <!-- Reader params -->
+     <list name="aim_mode" >
+          <item code="Default" text="Default" />
+          <item code="on" text="On" />
+          <item code="off" text="Off" />
+     </list>
+     <list name="Adaptive_Scanning" >
+          <item code="Default" text="Default" />
+          <item code="1" text="Disable" />
+          <item code="0" text="Enable" />
+     </list>
+     <list name="Beam_Width" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Narrow" />
+          <item code="1" text="Normal" />
+          <item code="2" text="Wide" />
+     </list>
+     <list name="power_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Low Power Mode" />
+          <item code="1" text="Optimized Power Mode" />
+          <item code="2" text="High Power Mode" />
+          <item code="3" text="Always On" />
+     </list>
+     <list name="mpd_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Disable Mobile Phone Display Mode" />
+          <item code="3" text="Enable Mobile Phone Display Mode" />
+     </list>
+     <list name="reader_mode" >
+          <item code="Default" text="Default" />
+          <item code="7" text="Presentation Mode" />
+          <item code="0" text="Triggered Mode" />
+     </list>
+     <list name="linear_security_level" >
+          <item code="Default" text="Default" />
+          <item code="1" text="Security Short Or Codabar" />
+          <item code="2" text="Security All Twice" />
+          <item code="3" text="Security Long And Short" />
+          <item code="4" text="Security All Thrice" />
+     </list>
+     <list name="picklist" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Disabled" />
+          <item code="1" text="Enabled" />
+     </list>
+     <list name="aim_type" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Trigger" />
+		  <item code="1" text="Timed Hold" />
+		  <item code="2" text="Timed Release" />
+		  <item code="3" text="Press And Release" />
+          <item code="5" text="Continuous Read" />
+     </list>
+     <list name="scanning_mode" >
+          <item code="Default" text="Default" />
+          <item code="1" text="Single" />
+		  <item code="2" text="UDI" />
+		  <!--<item code="4" text="Multi Barcode" />-->
+     </list>	 
+     <list name="illumination_mode" >
+          <item code="Default" text="Default" />
+          <item code="off" text="Off" />
+          <item code="torch" text="On" />
+     </list>
+	 <list name="keep_pairing_info_after_reboot" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Disabled" />
+          <item code="1" text="Enabled" />
+     </list>
+     <list name="lcd_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Disabled" />
+          <item code="3" text="Enabled" />
+     </list>
+     <list name="delay_to_low_power_mode" >
+          <item code="Default" text="Default" />
+          <item code="16" text="1 Second" />
+          <item code="29" text="30 Seconds" />
+          <item code="32" text="1 Minute" />
+          <item code="37" text="5 Minutes" />
+     </list>
+     <list name="inverse_1d_mode" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Disable" />
+          <item code="1" text="Enable" />
+          <item code="2" text="Auto" />
+     </list>
+     <list name="1d_marginless_decode_effort_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Level 0" />
+          <item code="1" text="Level 1" />
+          <item code="2" text="Level 2" />
+          <item code="3" text="Level 3" />
+     </list>
+     <list name="poor_quality_bcdecode_effort_level" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Level 0" />
+          <item code="1" text="Level 1" />
+          <item code="2" text="Level 2" />
+          <item code="3" text="Level 3" />
+     </list>
+     <list name="charset_name" >
+          <item code="Default" text="Default" />
+          <item code="ISO-8859-1" text="ISO-8859-1" />
+          <item code="Shift_JIS" text="Shift_JIS" />
+          <item code="UTF-8" text="UTF-8" />
+     </list>
+     <list name="viewfinder_mode" >
+          <item code="Default" text="Default" />
+          <item code="1" text="Viewfinder Enabled" />
+          <item code="2" text="Static Reticle" />
+     </list>
+
+     <!-- Scan params -->
+     <list name="code_id_type" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Code Id Type None" />
+          <item code="1" text="Code Id Type Aim" />
+          <item code="2" text="Code Id Type Symbol" />
+     </list>
+     <list name="volume_slider_type" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Ringer" />
+          <item code="1" text="Music and Media" />
+          <item code="2" text="Alarms" />
+          <item code="3" text="Notification" />
+     </list>
+     <!--list name="remote_decode_haptic_feedback" >
+         <item code="Default" text="Default" />
+         <item code="0" text="Disable" />
+         <item code="1" text="Enable" />
+     </list-->
+     <list name="remote_scanner_feedback_mode" >
+         <item code="Default" text="Default" />
+         <item code="0" text="Local" />
+         <item code="1" text="Remote" />
+         <item code="2" text="Both" />
+         <item code="3" text="Disable" />
+     </list>
+
+
+     <encode code="10" name="scanner_input_enabled" codesize="1" method="string" />
+     <encode code="11" name="ScannerSelection" codesize="1" method="index" datasize="1" />
+	 <encode code="1112" name="use_auto" codesize="1" method="string" />
+     <encode code="1111" name="trigger-wakeup" codesize="1" method="string" />
+     <!-- Decoders -->
+     <encode code="12" name="decoder_upca" codesize="1" method="string" />
+     <encode code="13" name="decoder_upce0" codesize="1" method="string" />
+     <encode code="14" name="decoder_ean13" codesize="1" method="string" />
+     <encode code="15" name="decoder_ean8" codesize="1" method="string" />
+     <encode code="16" name="decoder_code128" codesize="1" method="string" />
+     <encode code="17" name="decoder_code39" codesize="1" method="string" />
+     <encode code="18" name="decoder_i2of5" codesize="1" method="string" />
+     <encode code="19" name="decoder_gs1_databar" codesize="1" method="string" />
+     <encode code="20" name="decoder_gs1_databar_lim" codesize="1" method="string" />
+     <encode code="21" name="decoder_gs1_databar_exp" codesize="1" method="string" />
+     <encode code="22" name="decoder_datamatrix" codesize="1" method="string" />
+     <encode code="23" name="decoder_qrcode" codesize="1" method="string" />
+     <encode code="24" name="decoder_pdf417" codesize="1" method="string" />
+     <encode code="25" name="decoder_composite_ab" codesize="1" method="string" />
+     <encode code="26" name="decoder_composite_c" codesize="1" method="string" />
+     <encode code="27" name="decoder_microqr" codesize="1" method="string" />
+     <encode code="28" name="decoder_aztec" codesize="1" method="string" />
+     <encode code="29" name="decoder_maxicode" codesize="1" method="string" />
+     <encode code="30" name="decoder_micropdf" codesize="1" method="string" />
+     <encode code="31" name="decoder_uspostnet" codesize="1" method="string" />
+     <encode code="32" name="decoder_usplanet" codesize="1" method="string" />
+     <encode code="33" name="decoder_uk_postal" codesize="1" method="string" />
+     <encode code="34" name="decoder_japanese_postal" codesize="1" method="string" />
+     <encode code="35" name="decoder_australian_postal" codesize="1" method="string" />
+     <encode code="36" name="decoder_canadian_postal" codesize="1" method="string" />
+     <encode code="37" name="decoder_dutch_postal" codesize="1" method="string" />
+     <encode code="38" name="decoder_us4state" codesize="1" method="string" />
+     <encode code="39" name="decoder_us4state_fics" codesize="1" method="string" />
+     <encode code="40" name="decoder_codabar" codesize="1" method="string" />
+     <encode code="41" name="decoder_msi" codesize="1" method="string" />
+     <encode code="42" name="decoder_code93" codesize="1" method="string" />
+     <encode code="43" name="decoder_trioptic39" codesize="1" method="string" />
+     <encode code="44" name="decoder_d2of5" codesize="1" method="string" />
+     <encode code="45" name="decoder_chinese_2of5" codesize="1" method="string" />
+     <encode code="46" name="decoder_korean_3of5" codesize="1" method="string" />
+     <encode code="47" name="decoder_code11" codesize="1" method="string" />
+     <encode code="48" name="decoder_tlc39" codesize="1" method="string" />
+     <encode code="481" name="decoder_mailmark" codesize="1" method="string" />
+     <encode code="482" name="decoder_hanxin" codesize="1" method="string" />
+     <encode code="49" name="decoder_signature" codesize="1" method="string" />
+     <encode code="50" name="decoder_webcode" codesize="1" method="string" />
+     <encode code="51" name="decoder_matrix_2of5" codesize="1" method="string" />
+     <encode code="52" name="decoder_upce1" codesize="1" method="string" />
+     <!-- Decoder params -->
+     <encode code="66" name="decoder_upca_report_check_digit" codesize="1" method="string" />
+     <encode code="67" name="decoder_upca_preamble" codesize="1" method="string" />
+     <encode code="68" name="decoder_upce0_report_check_digit" codesize="1" method="string" />
+     <encode code="69" name="decoder_upce0_preamble" codesize="1" method="string" />
+     <encode code="70" name="decoder_upce0_convert_to_upca" codesize="1" method="string" />
+     <encode code="71" name="decoder_ean8_convert_to_ean13" codesize="1" method="string" />
+     <encode code="72" name="decoder_code128_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="73" name="decoder_code128_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="74" name="decoder_code128_redundancy" codesize="1" method="string" />
+     <encode code="75" name="decoder_code128_enable_plain" codesize="1" method="string" />
+     <encode code="76" name="decoder_code128_enable_ean128" codesize="1" method="string" />
+     <encode code="77" name="decoder_code128_enable_isbt128" codesize="1" method="string" />
+     <encode code="78" name="decoder_code128_isbt128_concat_mode" codesize="1" method="integer" datasize="1" />
+     <encode code="79" name="decoder_code128_check_isbt_table" codesize="1" method="string" />
+     <encode code="80" name="decoder_code128_security_level" codesize="1" method="integer" datasize="1" />
+     <encode code="801" name="code128_enable_marginless_decode" codesize="1" method="string" />
+     <encode code="802" name="code128_ignore_fnc4" codesize="1" method="string" />
+     <encode code="81" name="decoder_code39_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="82" name="decoder_code39_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="83" name="decoder_code39_verify_check_digit" codesize="1" method="string" />
+     <encode code="84" name="decoder_code39_report_check_digit" codesize="1" method="string" />
+     <encode code="85" name="decoder_code39_full_ascii" codesize="1" method="string" />
+     <encode code="86" name="decoder_code39_redundancy" codesize="1" method="string" />
+     <encode code="87" name="decoder_code39_convert_to_code32" codesize="1" method="string" />
+     <encode code="88" name="decoder_code39_report_code32_prefix" codesize="1" method="string" />
+     <encode code="89" name="decoder_code39_security_level" codesize="1" method="integer" datasize="1" />
+     <encode code="891" name="code39_enable_marginless_decode" codesize="1" method="string" />
+     <encode code="90" name="decoder_i2of5_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="91" name="decoder_i2of5_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="92" name="decoder_i2of5_redundancy" codesize="1" method="string" />
+     <encode code="93" name="decoder_i2of5_check_digit" codesize="1" method="integer" datasize="1" />
+     <encode code="94" name="decoder_i2of5_report_check_digit" codesize="1" method="string" />
+     <encode code="95" name="decoder_itf14_convert_to_ean13" codesize="1" method="string" />
+     <encode code="96" name="decoder_i2of5_security_level" codesize="1" method="string" />
+     <encode code="961" name="i20f5_enable_marginless_decode" codesize="1" method="string" />
+     <encode code="962" name="decoder_gs1_lim_security_level" codesize="1" method="string" />
+     <encode code="97" name="decoder_composite_ab_ucc_link_mode" codesize="1" method="integer" datasize="1" />
+     <encode code="100" name="decoder_uk_postal_report_check_digit" codesize="1" method="string" />
+     <encode code="101" name="decoder_codabar_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="102" name="decoder_codabar_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="103" name="decoder_codabar_redundancy" codesize="1" method="string" />
+     <encode code="104" name="decoder_codabar_clsi_editing" codesize="1" method="string" />
+     <encode code="105" name="decoder_codabar_notis_editing" codesize="1" method="string" />
+     <encode code="106" name="decoder_msi_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="107" name="decoder_msi_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="108" name="decoder_msi_redundancy" codesize="1" method="string" />
+     <encode code="109" name="decoder_msi_check_digit" codesize="1" method="integer" datasize="1" />
+     <encode code="110" name="decoder_msi_check_digit_scheme" codesize="1" method="integer" datasize="1" />
+     <encode code="111" name="decoder_msi_report_check_digit" codesize="1" method="string" />
+     <encode code="112" name="decoder_code93_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="113" name="decoder_code93_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="114" name="decoder_code93_redundancy" codesize="1" method="string" />
+     <encode code="115" name="decoder_trioptic39_redundancy" codesize="1" method="string" />
+     <encode code="116" name="decoder_d2of5_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="117" name="decoder_d2of5_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="118" name="decoder_d2of5_redundancy" codesize="1" method="string" />
+     <encode code="119" name="decoder_code11_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="120" name="decoder_code11_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="121" name="decoder_code11_redundancy" codesize="1" method="string" />
+     <encode code="122" name="decoder_code11_verify_check_digit" codesize="1" method="integer" datasize="1" />
+     <encode code="123" name="decoder_code11_report_check_digit" codesize="1" method="string" />
+     <encode code="1231" name="decoder_hanxin_inverse" codesize="1" method="string" />
+     <encode code="125" name="decoder_matrix_2of5_length1" codesize="1" method="integer" datasize="1" />
+     <encode code="126" name="decoder_matrix_2of5_length2" codesize="1" method="integer" datasize="1" />
+     <encode code="127" name="decoder_matrix_2of5_redundancy" codesize="1" method="string" />
+     <encode code="128" name="decoder_matrix_2of5_report_check_digit" codesize="1" method="string" />
+     <encode code="129" name="decoder_matrix_2of5_verify_check_digit" codesize="1" method="string" />
+     <encode code="130" name="decoder_upce1_report_check_digit" codesize="1" method="string" />
+     <encode code="131" name="decoder_upce1_preamble" codesize="1" method="integer" datasize="1" />
+     <encode code="132" name="decoder_upce1_convert_to_upca" codesize="1" method="string" />
+     <!-- UPC-EAN -->
+     <encode code="133" name="upcean_security_level" codesize="1" method="integer" datasize="1" />
+     <encode code="134" name="upcean_supplemental2" codesize="1" method="string"/>
+     <encode code="135" name="upcean_supplemental5" codesize="1" method="string" />
+     <encode code="136" name="upcean_supplemental_mode" codesize="1" method="integer" datasize="1" />
+     <encode code="138" name="upcean_retry_count" codesize="1" method="integer" datasize="1" />
+     <encode code="139" name="upcean_random_weight_check_digit" codesize="1" method="string"/>
+     <encode code="140" name="upcean_linear_decode" codesize="1" method="string" />
+     <encode code="141" name="upcean_bookland" codesize="1" method="string" />
+     <encode code="142" name="upcean_coupon" codesize="1" method="string" />
+     <encode code="143" name="upcean_coupon_report" codesize="1" method="integer" datasize="1"/>
+     <encode code="144" name="upcean_ean_zero_extend" codesize="1" method="string" />
+     <encode code="145" name="upcean_bookland_format" codesize="1" method="integer" datasize="1" />
+     <encode code="146" name="databar_to_upc_ean" codesize="1" method="string" />
+     <encode code="1460" name="upc_enable_marginless_decode" codesize="1" method="string" />
+     <!-- Reader params -->
+     <encode code="1470" name="aim_mode" codesize="1" method="string" />
+     <encode code="147" name="beam_timer" codesize="1" method="integer" datasize="1" />
+     <encode code="1471" name="Adaptive_Scanning" codesize="1" method="string" />
+     <encode code="1472" name="Beam_Width" codesize="1" method="string" />
+     <encode code="148" name="power_mode" codesize="1" method="string" />
+     <encode code="149" name="mpd_mode" codesize="1" method="string" />
+     <encode code="150" name="reader_mode" codesize="1" method="string" />
+     <encode code="151" name="linear_security_level" codesize="1" method="string" />
+     <encode code="152" name="picklist" codesize="1"  method="string" />
+     <encode code="1521" name="aim_type" codesize="1" method="string" />
+	 <encode code="15210" name="aim_timer" codesize="1" method="integer" datasize="1" />
+     <encode code="1522" name="same_barcode_timeout" codesize="1" method="integer" datasize="1" />
+     <encode code="1523" name="different_barcode_timeout" codesize="1" method="integer" datasize="1" />
+     <encode code="153" name="illumination_mode" codesize="1"  method="string" />
+	 <encode code="1531" name="keep_pairing_info_after_reboot" codesize="1"  method="string" />
+     <encode code="154" name="lcd_mode" codesize="1"  method="string" />
+     <encode code="155" name="low_power_timeout" codesize="1"  method="integer" datasize="1" />
+     <encode code="160" name="delay_to_low_power_mode" codesize="1" method="string" />
+     <encode code="157" name="illumination_brightness" codesize="1"  method="integer" datasize="1" />
+     <encode code="162" name="inverse_1d_mode" codesize="1" method="string"/>
+	 <encode code="1620" name="viewfinder_size" codesize="1"  method="integer" datasize="1" />
+	 <encode code="1621" name="viewfinder_posx" codesize="1"  method="integer" datasize="1" />
+	 <encode code="1622" name="viewfinder_posy" codesize="1"  method="integer" datasize="1" />
+     <encode code="163" name="1d_marginless_decode_effort_level" codesize="1" method="string"/>
+     <encode code="164" name="poor_quality_bcdecode_effort_level" codesize="1" method="string"/>
+	 <encode code="1640" name="charset_name" codesize="1" method="string"/>
+     <encode code="165" name="viewfinder_mode" codesize="1" method="string" />
+	 <encode code="175" name="scanning_mode" codesize="1" method="string" />
+     <!-- Scan params -->
+     <encode code="166" name="code_id_type" codesize="1"  method="string" />
+     <encode code="167" name="volume_slider_type" codesize="1" method="string" />
+     <encode code="168" name="decode_audio_feedback_uri" codesize="1" method="string" />
+     <encode code="169" name="decode_haptic_feedback" codesize="1" method="string" />
+     <encode code="1691" name="bt_disconnect_on_exit" codesize="1" method="string" />
+     <encode code="1692" name="connection_idle_time" codesize="1" method="integer" datasize="1" />
+     <encode code="1693" name="establish_connection_time" codesize="1" method="integer" datasize="1" />
+     <!--encode code="1695" name="remote_decode_haptic_feedback" codesize="1" method="string" /-->
+     <encode code="1696" name="remote_scanner_audio_feedback_mode" codesize="1" method="string" />
+     <encode code="1697" name="remote_scanner_led_feedback_mode" codesize="1" method="string" />
+     <encode code="1694" name="display_bt_address_barcode" codesize="1" method="string" />
+     <encode code="170" name="good_decode_led_timer" codesize="1" method="integer" datasize="1"/>
+     <encode code="171" name="decoding_led_feedback" codesize="1" method="string" />
+
+	 <!-- UDI params -->
+	 <encode code="172" name="enable_udi_gs1" codesize="1" method="string" />
+	 <encode code="173" name="enable_udi_hibcc" codesize="1" method="string" />
+	 <encode code="174" name="enable_udi_iccbba" codesize="1" method="string" />
+	 
+
+     <characteristic type="Barcode" doc="Barcode Scanner Input" >
+
+          <parm name="scanner_input_enabled"
+                datatype="Boolean"
+                promptref="scanner_input_enabled"
+                value="[.code]"
+                helpref="scanner_input_enabled"
+                listref="common_list_default"
+                encoderef="scanner_input_enabled"
+                doc="Supported selections are:"
+	/>
+
+          <parm name="ScannerSelection"
+                promptref="ScannerSelection"
+                value="[.code]"
+                helpref="ScannerSelection"
+                listref="ScannerSelection"
+                encoderef="ScannerSelection"
+                doc="Supported scanners are:"
+	/>
+	
+	<parm name="use_auto"
+                promptref="use_auto"
+                value="[.code]"
+                helpref="use_auto"
+                listref="common_list_default"
+                encoderef="use_auto"
+                doc="Supported selections are:"
+	/>
+
+	  <parm name="trigger-wakeup"
+	  	datatype="String"
+                promptref="trigger-wakeup"
+                value="[.code]"
+                helpref="trigger-wakeup"
+                listref="common_list_default"
+                encoderef="trigger-wakeup"
+                doc="Keep enabled on suspend:"
+	/>
+	
+          <characteristic type="Decoders" doc="Decoders" >
+               <parm name="decoder_upca"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_upca"
+                     helpref="decoder_upca"
+                     listref="common_list_default"
+                     encoderef="decoder_upca"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_upce0"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_upce0"
+                     helpref="decoder_upce0"
+                     listref="common_list_default"
+                     encoderef="decoder_upce0"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_ean13"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_ean13"
+                     helpref="decoder_ean13"
+                     listref="common_list_default"
+                     encoderef="decoder_ean13"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_ean8"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_ean8"
+                     helpref="decoder_ean8"
+                     listref="common_list_default"
+                     encoderef="decoder_ean8"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_code128"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_code128"
+                     helpref="decoder_code128"
+                     listref="common_list_default"
+                     encoderef="decoder_code128"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_code39"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_code39"
+                     helpref="decoder_code39"
+                     listref="common_list_default"
+                     encoderef="decoder_code39"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_i2of5"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_i2of5"
+                     helpref="decoder_i2of5"
+                     listref="common_list_default"
+                     encoderef="decoder_i2of5"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_gs1_databar"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_gs1_databar"
+                     helpref="decoder_gs1_databar"
+                     listref="common_list_default"
+                     encoderef="decoder_gs1_databar"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_gs1_databar_lim"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_gs1_databar_lim"
+                     helpref="decoder_gs1_databar_lim"
+                     listref="common_list_default"
+                     encoderef="decoder_gs1_databar_lim"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_gs1_databar_exp"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_gs1_databar_exp"
+                     helpref="decoder_gs1_databar_exp"
+                     listref="common_list_default"
+                     encoderef="decoder_gs1_databar_exp"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_datamatrix"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_datamatrix"
+                     helpref="decoder_datamatrix"
+                     listref="common_list_default"
+                     encoderef="decoder_datamatrix"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_qrcode"
+                     datatype="String"
+                     promptref="decoder_qrcode"
+                     helpref="decoder_qrcode"
+                     listref="common_list_default"
+                     encoderef="decoder_qrcode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_pdf417"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_pdf417"
+                     helpref="decoder_pdf417"
+                     listref="common_list_default"
+                     encoderef="decoder_pdf417"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_composite_ab"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_composite_ab"
+                     helpref="decoder_composite_ab"
+                     listref="common_list_default"
+                     encoderef="decoder_composite_ab"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_composite_c"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_composite_c"
+                     helpref="decoder_composite_c"
+                     listref="common_list_default"
+                     encoderef="decoder_composite_c"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_microqr"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_microqr"
+                     helpref="decoder_microqr"
+                     listref="common_list_default"
+                     encoderef="decoder_microqr"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_aztec"
+                     datatype="String"
+                     promptref="decoder_aztec"
+                     helpref="decoder_aztec"
+                     listref="common_list_default"
+                     encoderef="decoder_aztec"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_maxicode"
+                     datatype="String"
+                     promptref="decoder_maxicode"
+                     helpref="decoder_maxicode"
+                     listref="common_list_default"
+                     encoderef="decoder_maxicode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_micropdf"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_micropdf"
+                     helpref="decoder_micropdf"
+                     listref="common_list_default"
+                     encoderef="decoder_micropdf"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_uspostnet"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_uspostnet"
+                     helpref="decoder_uspostnet"
+                     listref="common_list_default"
+                     encoderef="decoder_uspostnet"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_usplanet"
+                     datatype="String"
+                     promptref="decoder_usplanet"
+                     helpref="decoder_usplanet"
+                     listref="common_list_default"
+                     encoderef="decoder_usplanet"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_uk_postal"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_uk_postal"
+                     helpref="decoder_uk_postal"
+                     listref="common_list_default"
+                     encoderef="decoder_uk_postal"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_japanese_postal"
+                     datatype="String"
+                     promptref="decoder_japanese_postal"
+                     helpref="decoder_japanese_postal"
+                     listref="common_list_default"
+                     encoderef="decoder_japanese_postal"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_australian_postal"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_australian_postal"
+                     helpref="decoder_australian_postal"
+                     listref="common_list_default"
+                     encoderef="decoder_australian_postal"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_canadian_postal"
+                     datatype="String"
+                     promptref="decoder_canadian_postal"
+                     helpref="decoder_canadian_postal"
+                     listref="common_list_default"
+                     encoderef="decoder_canadian_postal"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_dutch_postal"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_dutch_postal"
+                     helpref="decoder_dutch_postal"
+                     listref="common_list_default"
+                     encoderef="decoder_dutch_postal"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_us4state"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_us4state"
+                     helpref="decoder_us4state"
+                     listref="common_list_default"
+                     encoderef="decoder_us4state"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_us4state_fics"
+                     datatype="String"
+                     promptref="decoder_us4state_fics"
+                     helpref="decoder_us4state_fics"
+                     listref="common_list_default"
+                     encoderef="decoder_us4state_fics"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_codabar"
+                     datatype="String"
+                     promptref="decoder_codabar"
+                     helpref="decoder_codabar"
+                     listref="common_list_default"
+                     encoderef="decoder_codabar"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_msi"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_msi"
+                     helpref="decoder_msi"
+                     listref="common_list_default"
+                     encoderef="decoder_msi"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_code93"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_code93"
+                     helpref="decoder_code93"
+                     listref="common_list_default"
+                     encoderef="decoder_code93"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_trioptic39"
+                     datatype="String"
+                     promptref="decoder_trioptic39"
+                     helpref="decoder_trioptic39"
+                     listref="common_list_default"
+                     encoderef="decoder_trioptic39"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_d2of5"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_d2of5"
+                     helpref="decoder_d2of5"
+                     listref="common_list_default"
+                     encoderef="decoder_d2of5"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_chinese_2of5"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_chinese_2of5"
+                     helpref="decoder_chinese_2of5"
+                     listref="common_list_default"
+                     encoderef="decoder_chinese_2of5"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_korean_3of5"
+                     datatype="String"
+                     promptref="decoder_korean_3of5"
+                     helpref="decoder_korean_3of5"
+                     listref="common_list_default"
+                     encoderef="decoder_korean_3of5"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_code11"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_code11"
+                     helpref="decoder_code11"
+                     listref="common_list_default"
+                     encoderef="decoder_code11"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_tlc39"
+                     datatype="String"
+                     promptref="decoder_tlc39"
+                     helpref="decoder_tlc39"
+                     listref="common_list_default"
+                     encoderef="decoder_tlc39"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_mailmark"
+                     datatype="String"
+                     promptref="decoder_mailmark"
+                     helpref="decoder_mailmark"
+                     listref="common_list_default"
+                     encoderef="decoder_mailmark"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_hanxin"
+                     datatype="String"
+                     promptref="decoder_hanxin"
+                     helpref="decoder_hanxin"
+                     listref="common_list_default"
+                     encoderef="decoder_hanxin"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_signature"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_signature"
+                     helpref="decoder_signature"
+                     listref="common_list_default"
+                     encoderef="decoder_signature"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_webcode"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_webcode"
+                     helpref="decoder_webcode"
+                     listref="common_list_default"
+                     encoderef="decoder_webcode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_matrix_2of5"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_matrix_2of5"
+                     helpref="decoder_matrix_2of5"
+                     listref="common_list_default"
+                     encoderef="decoder_matrix_2of5"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decoder_upce1"
+                     datatype="String"
+                     value="[.code]"
+                     promptref="decoder_upce1"
+                     helpref="decoder_upce1"
+                     listref="common_list_default"
+                     encoderef="decoder_upce1"
+                     doc="Supported selections are:"
+		/>
+
+          </characteristic>
+
+          <characteristic type="DecoderParams" doc="Setup symbology specific parameters" >
+
+               <characteristic type="UPCA" doc="UPCA" >
+
+                    <parm name="decoder_upca_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_upca_report_check_digit"
+                          promptref="decoder_upca_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_upca_report_check_digit"
+                          doc="Supported selections are:"
+		/>
+
+                    <parm name="decoder_upca_preamble"
+                          datatype="String"
+                          promptref="decoder_upca_preamble"
+                          value="[.code]"
+                          helpref="decoder_upca_preamble"
+                          listref="decoder_upca_preamble"
+                          encoderef="decoder_upca_preamble"
+                          doc="Supported selections are:"
+		/>
+
+               </characteristic>
+
+               <characteristic type="UPCE0" doc="UPCE0" >
+
+                    <parm name="decoder_upce0_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_upce0_report_check_digit"
+                          promptref="decoder_upce0_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_upce0_report_check_digit"
+                          doc="Supported selections are:"
+		/>
+
+                    <parm name="decoder_upce0_preamble"
+                          datatype="String"
+                          promptref="decoder_upce0_preamble"
+                          value="[.code]"
+                          helpref="decoder_upce0_preamble"
+                          listref="decoder_upce0_preamble"
+                          encoderef="decoder_upce0_preamble"
+                          doc="Supported selections are:"
+		/>
+
+                    <parm name="decoder_upce0_convert_to_upca"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_upce0_convert_to_upca"
+                          promptref="decoder_upce0_convert_to_upca"
+                          encoderef="decoder_upce0_convert_to_upca"
+                          listref="common_list_default"
+                          doc="Supported selections are:"
+		/>
+
+               </characteristic>
+
+               <characteristic type="EAN8" doc="EAN8" >
+
+                    <parm name="decoder_ean8_convert_to_ean13"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_ean8_convert_to_ean13"
+                          promptref="decoder_ean8_convert_to_ean13"
+                          listref="common_list_default"
+                          encoderef="decoder_ean8_convert_to_ean13"
+                          doc="Supported selections are:"
+		/>
+               </characteristic>
+
+               <characteristic type="Code128" doc="Code128" >
+
+                    <parm name="decoder_code128_length1"
+                          datatype="Integer"
+                          default="[.text]='0'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code128_length1"
+                          helpref="decoder_code128_length1"
+                          identref="decoder_code128_length1"
+                          encoderef="decoder_code128_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_code128_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code128_length2"
+                          helpref="decoder_code128_length2"
+                          identref="decoder_code128_length2"
+                          encoderef="decoder_code128_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_code128_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code128_redundancy"
+                          promptref="decoder_code128_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_code128_redundancy"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_enable_plain"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code128_enable_plain"
+                          promptref="decoder_code128_enable_plain"
+                          encoderef="decoder_code128_enable_plain"
+                          listref="common_list_default"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_enable_ean128"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code128_enable_ean128"
+                          promptref="decoder_code128_enable_ean128"
+                          listref="common_list_default"
+                          encoderef="decoder_code128_enable_ean128"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_enable_isbt128"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code128_enable_isbt128"
+                          promptref="decoder_code128_enable_isbt128"
+                          listref="common_list_default"
+                          encoderef="decoder_code128_enable_isbt128"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_isbt128_concat_mode"
+                          datatype="String"
+                          promptref="decoder_code128_isbt128_concat_mode"
+                          value="[.code]"
+                          helpref="decoder_code128_isbt128_concat_mode"
+                          listref="decoder_code128_isbt128_concat_mode"
+                          encoderef="decoder_code128_isbt128_concat_mode"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_check_isbt_table"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code128_check_isbt_table"
+                          promptref="decoder_code128_check_isbt_table"
+                          listref="common_list_default"
+                          encoderef="decoder_code128_check_isbt_table"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_code128_security_level"
+                          datatype="String"
+                          promptref="decoder_code128_security_level"
+                          value="[.code]"
+                          helpref="decoder_code128_security_level"
+                          listref="decoder_code128_security_level"
+                          encoderef="decoder_code128_security_level"
+                          doc="Supported selections are:"
+		/>
+                 <parm name="code128_enable_marginless_decode"
+                          datatype="String"
+                          promptref="code128_enable_marginless_decode"
+                          value="[.code]"
+                          helpref="code128_enable_marginless_decode"
+                          listref="common_list_default"
+                          encoderef="code128_enable_marginless_decode"
+                          doc="Supported selections are:"
+		/>
+                 <parm name="code128_ignore_fnc4"
+                          datatype="String"
+                          promptref="code128_ignore_fnc4"
+                          value="[.code]"
+                          helpref="code128_ignore_fnc4"
+                          listref="common_list_default"
+                          encoderef="code128_ignore_fnc4"
+                          doc="Supported selections are:"
+		/>
+               </characteristic>
+
+               <characteristic type ="Code39" doc="Code39" >
+
+                    <parm name="decoder_code39_length1"
+                          datatype="Integer"
+                          default="[.text]='0'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code39_length1"
+                          helpref="decoder_code39_length1"
+                          identref="decoder_code39_length1"
+                          encoderef="decoder_code39_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code39_length2"
+                          helpref="decoder_code39_length2"
+                          identref="decoder_code39_length2"
+                          encoderef="decoder_code39_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_verify_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_verify_check_digit"
+                          listref="common_list_default"
+                          promptref="decoder_code39_verify_check_digit"
+                          encoderef="decoder_code39_verify_check_digit"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_report_check_digit"
+                          promptref="decoder_code39_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_code39_report_check_digit"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_full_ascii"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_full_ascii"
+                          promptref="decoder_code39_full_ascii"
+                          listref="common_list_default"
+                          encoderef="decoder_code39_full_ascii"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_redundancy"
+                          promptref="decoder_code39_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_code39_redundancy"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_convert_to_code32"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_convert_to_code32"
+                          promptref="decoder_code39_convert_to_code32"
+                          listref="common_list_default"
+                          encoderef="decoder_code39_convert_to_code32"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_report_code32_prefix"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code39_report_code32_prefix"
+                          promptref="decoder_code39_report_code32_prefix"
+                          listref="common_list_default"
+                          encoderef="decoder_code39_report_code32_prefix"
+                          doc=""
+		/>
+                    <parm name="decoder_code39_security_level"
+                          datatype="String"
+                          promptref="decoder_code39_security_level"
+                          value="[.code]"
+                          helpref="decoder_code39_security_level"
+                          listref="decoder_code39_security_level"
+                          encoderef="decoder_code39_security_level"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="code39_enable_marginless_decode"
+                          datatype="String"
+                          promptref="code39_enable_marginless_decode"
+                          value="[.code]"
+                          helpref="code39_enable_marginless_decode"
+                          listref="common_list_default"
+                          encoderef="code39_enable_marginless_decode"
+                          doc="Supported selections are:"
+		/>
+               </characteristic>
+
+               <characteristic type="Interleaved_2of5" doc="Interleaved 2of5" >
+
+                    <parm name="decoder_i2of5_length1"
+                          datatype="Integer"
+                          default="[.text]='14'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_i2of5_length1"
+                          helpref="decoder_i2of5_length1"
+                          identref="decoder_i2of5_length1"
+                          encoderef="decoder_i2of5_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_i2of5_length2"
+                          datatype="Integer"
+                          default="[.text]='10'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_i2of5_length2"
+                          helpref="decoder_i2of5_length2"
+                          identref="decoder_i2of5_length2"
+                          encoderef="decoder_i2of5_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_i2of5_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_i2of5_redundancy"
+                          promptref="decoder_i2of5_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_i2of5_redundancy"
+                          doc=""
+		/>
+                    <parm name="decoder_i2of5_check_digit"
+                          promptref="decoder_i2of5_check_digit"
+                          value="[.code]"
+                          helpref="decoder_i2of5_check_digit"
+                          listref="decoder_i2of5_check_digit"
+                          encoderef="decoder_i2of5_check_digit"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_i2of5_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_i2of5_report_check_digit"
+                          promptref="decoder_i2of5_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_i2of5_report_check_digit"
+                          doc=""
+		/>
+                    <parm name="decoder_itf14_convert_to_ean13"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_itf14_convert_to_ean13"
+                          promptref="decoder_itf14_convert_to_ean13"
+                          listref="common_list_default"
+                          encoderef="decoder_itf14_convert_to_ean13"
+                          doc=""
+		/>
+                    <parm name="decoder_i2of5_security_level"
+                          datatype="String"
+                          promptref="decoder_i2of5_security_level"
+                          value="[.code]"
+                          helpref="decoder_i2of5_security_level"
+                          listref="decoder_i2of5_security_level"
+                          encoderef="decoder_i2of5_security_level"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="i20f5_enable_marginless_decode"
+                          datatype="String"
+                          promptref="i20f5_enable_marginless_decode"
+                          value="[.code]"
+                          helpref="i20f5_enable_marginless_decode"
+                          listref="common_list_default"
+                          encoderef="i20f5_enable_marginless_decode"
+                          doc="Supported selections are:"
+		/>
+               </characteristic>
+
+               <characteristic type="GS1_Databar_Limited" doc="GS1 Data Bar Limited" >
+                    <parm name="decoder_gs1_lim_security_level"
+                          promptref="decoder_gs1_lim_security_level"
+                          value="[.code]"
+                          helpref="decoder_gs1_lim_security_level"
+                          listref="decoder_gs1_lim_security_level"
+                          encoderef="decoder_gs1_lim_security_level"
+                          doc="Supported selections are:"
+		/>
+               </characteristic>
+
+               <characteristic type="Composite_AB" doc="Composite AB" >
+                    <parm name="decoder_composite_ab_ucc_link_mode"
+                          promptref="decoder_composite_ab_ucc_link_mode"
+                          value="[.code]"
+                          helpref="decoder_composite_ab_ucc_link_mode"
+                          listref="decoder_composite_ab_ucc_link_mode"
+                          encoderef="decoder_composite_ab_ucc_link_mode"
+                          doc="Supported selections are:"
+			/>
+               </characteristic>
+
+               <characteristic type="US_Postnet" doc="US Postnet" >
+                    <parm name="decoder_uspostnet_report_check_digit"
+                          promptref="decoder_uspostnet_report_check_digit"
+                          value="[.code]"
+                          helpref="decoder_uspostnet_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_uspostnet_report_check_digit"
+                          doc="Supported selections are:"
+			/>
+               </characteristic>
+
+               <characteristic type="US_Planet" doc="US Planet" >
+                    <parm name="decoder_usplanet_report_check_digit"
+                          promptref="decoder_usplanet_report_check_digit"
+                          value="[.code]"
+                          helpref="decoder_usplanet_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_usplanet_report_check_digit"
+                          doc="Supported selections are:"
+			/>
+               </characteristic>
+
+               <characteristic type="UK_Postal" doc="UK Postal" >
+                    <parm name="decoder_uk_postal_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_uk_postal_report_check_digit"
+                          promptref="decoder_uk_postal_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_uk_postal_report_check_digit"
+                          doc=""
+			/>
+               </characteristic>
+
+               <characteristic type="Codabar" doc="Codabar" >
+
+                    <parm name="decoder_codabar_length1"
+                          datatype="Integer"
+                          default="[.text]='6'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_codabar_length1"
+                          helpref="decoder_codabar_length1"
+                          identref="decoder_codabar_length1"
+                          encoderef="decoder_codabar_length1"
+                          doc=""
+			/>
+                    <parm name="decoder_codabar_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_codabar_length2"
+                          helpref="decoder_codabar_length2"
+                          identref="decoder_codabar_length2"
+                          encoderef="decoder_codabar_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_codabar_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_codabar_redundancy"
+                          promptref="decoder_codabar_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_codabar_redundancy"
+                          doc=""
+		/>
+                    <parm name="decoder_codabar_clsi_editing"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_codabar_clsi_editing"
+                          promptref="decoder_codabar_clsi_editing"
+                          listref="common_list_default"
+                          encoderef="decoder_codabar_clsi_editing"
+                          doc=""
+		/>
+                    <parm name="decoder_codabar_notis_editing"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_codabar_notis_editing"
+                          promptref="decoder_codabar_notis_editing"
+                          listref="common_list_default"
+                          encoderef="decoder_codabar_notis_editing"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="MSI" doc="MSI" >
+
+                    <parm name="decoder_msi_length1"
+                          datatype="Integer"
+                          default="[.text]='4'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_msi_length1"
+                          helpref="decoder_msi_length1"
+                          identref="decoder_msi_length1"
+                          encoderef="decoder_msi_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_msi_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_msi_length2"
+                          helpref="decoder_msi_length2"
+                          identref="decoder_msi_length2"
+                          encoderef="decoder_msi_length2"
+                          doc=""
+		/>
+                    <parm  name="decoder_msi_redundancy"
+                          datatype="String"
+                          helpref="decoder_msi_redundancy"
+                          promptref="decoder_msi_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_msi_redundancy"
+                          doc=""
+		/>              
+                    <parm name="decoder_msi_check_digit"
+                          promptref="decoder_msi_check_digit"
+                          value="[.code]"
+                          helpref="decoder_msi_check_digit"
+                          listref="decoder_msi_check_digit"
+                          encoderef="decoder_msi_check_digit"
+                          doc="Supported selections are:"
+		/>         
+                    <parm name="decoder_msi_check_digit_scheme"
+                          promptref="decoder_msi_check_digit_scheme"
+                          value="[.code]"
+                          helpref="decoder_msi_check_digit_scheme"
+                          listref="decoder_msi_check_digit_scheme"
+                          encoderef="decoder_msi_check_digit_scheme"
+                          doc="Supported selections are:"
+		/>         
+                    <parm name="decoder_msi_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_msi_report_check_digit"
+                          promptref="decoder_msi_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_msi_report_check_digit"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Code93" doc="Code93" >
+
+                    <parm name="decoder_code93_length1"
+                          datatype="Integer"
+                          default="[.text]='0'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code93_length1"
+                          helpref="decoder_code93_length1"
+                          identref="decoder_code93_length1"
+                          encoderef="decoder_code93_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_code93_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code93_length2"
+                          helpref="decoder_code93_length2"
+                          identref="decoder_code93_length2"
+                          encoderef="decoder_code93_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_code93_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code93_redundancy"
+                          promptref="decoder_code93_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_code93_redundancy"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Trioptic_39" doc="Trioptic 39" >
+                    <parm name="decoder_trioptic39_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          promptref="decoder_trioptic39_redundancy"
+                          helpref="decoder_trioptic39_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_trioptic39_redundancy"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Discrete_2of5" doc="Discrete 2of5" >
+                    <parm name="decoder_d2of5_length1"
+                          datatype="Integer"
+                          default="[.text]='0'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_d2of5_length1"
+                          helpref="decoder_d2of5_length1"
+                          identref="decoder_d2of5_length1"
+                          encoderef="decoder_d2of5_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_d2of5_length2"
+                          datatype="Integer"
+                          default="[.text]='14'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_d2of5_length2"
+                          helpref="decoder_d2of5_length2"
+                          identref="decoder_d2of5_length2"
+                          encoderef="decoder_d2of5_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_d2of5_redundancy"
+                          datatype="String"
+                          helpref="decoder_d2of5_redundancy"
+                          promptref="decoder_d2of5_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_d2of5_redundancy"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Code11" doc="Code11" >
+
+                    <parm name="decoder_code11_length1"
+                          datatype="Integer"
+                          default="[.text]='4'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code11_length1"
+                          helpref="decoder_code11_length1"
+                          identref="decoder_code11_length1"
+                          encoderef="decoder_code11_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_code11_length2"
+                          datatype="Integer"
+                          default="[.text]='55'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_code11_length2"
+                          helpref="decoder_code11_length2"
+                          identref="decoder_code11_length2"
+                          encoderef="decoder_code11_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_code11_redundancy"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code11_redundancy"
+                          promptref="decoder_code11_redundancy"
+                          listref="common_list_default"
+                          encoderef="decoder_code11_redundancy"
+                          doc=""
+		/>
+                    <parm name="decoder_code11_verify_check_digit"
+                          promptref="decoder_code11_verify_check_digit"
+                          value="[.code]"
+                          helpref="decoder_code11_verify_check_digit"
+                          listref="decoder_code11_verify_check_digit"
+                          encoderef="decoder_code11_verify_check_digit"
+                          doc="Supported selections are:"
+		/>         
+                    <parm name="decoder_code11_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_code11_report_check_digit"
+                          promptref="decoder_code11_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_code11_report_check_digit"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Han_Xin" doc="HAN XIN" >
+                    <parm name="decoder_hanxin_inverse"
+                          datatype="String"
+                          value="[.code]"
+                          promptref="decoder_hanxin_inverse"
+                          helpref="decoder_hanxin_inverse"
+                          listref="decoder_hanxin_inverse"
+                          encoderef="decoder_hanxin_inverse"
+                          doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="Matrix_2of5" doc="Matrix 2of5" >
+
+                    <parm name="decoder_matrix_2of5_length1"
+                          datatype="Integer"
+                          default="[.text]='10'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_matrix_2of5_length1"
+                          helpref="decoder_matrix_2of5_length1"
+                          identref="decoder_matrix_2of5_length1"
+                          encoderef="decoder_matrix_2of5_length1"
+                          doc=""
+		/>
+                    <parm name="decoder_matrix_2of5_length2"
+                          datatype="Integer"
+                          default="[.text]='0'"
+                          mininteger="0"
+                          maxinteger="55"
+                          promptref="decoder_matrix_2of5_length2"
+                          helpref="decoder_matrix_2of5_length2"
+                          identref="decoder_matrix_2of5_length2"
+                          encoderef="decoder_matrix_2of5_length2"
+                          doc=""
+		/>
+                    <parm name="decoder_matrix_2of5_redundancy"
+                           datatype="String"
+                           value="[.code]"
+                           helpref="decoder_matrix_2of5_redundancy"
+                           promptref="decoder_matrix_2of5_redundancy"
+                           listref="common_list_default"
+                           encoderef="decoder_matrix_2of5_redundancy"
+                           doc=""
+		/>
+                    <parm name="decoder_matrix_2of5_report_check_digit"
+                           datatype="String"
+                           value="[.code]"
+                           helpref="decoder_matrix_2of5_report_check_digit"
+                           promptref="decoder_matrix_2of5_report_check_digit"
+                           listref="common_list_default"
+                           encoderef="decoder_matrix_2of5_report_check_digit"
+                           doc=""
+		/>
+                    <parm name="decoder_matrix_2of5_verify_check_digit"
+                           datatype="String"
+                           value="[.code]"
+                           helpref="decoder_matrix_2of5_verify_check_digit"
+                           promptref="decoder_matrix_2of5_verify_check_digit"
+                           listref="common_list_default"
+                           encoderef="decoder_matrix_2of5_verify_check_digit"
+                           doc=""
+		/>
+               </characteristic>
+
+               <characteristic type="UPCE1" doc="UPCE1" >
+
+                    <parm name="decoder_upce1_report_check_digit"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_upce1_report_check_digit"
+                          promptref="decoder_upce1_report_check_digit"
+                          listref="common_list_default"
+                          encoderef="decoder_upce1_report_check_digit"
+                          doc=""
+		/>
+                    <parm name="decoder_upce1_preamble"
+                          promptref="decoder_upce1_preamble"
+                          value="[.code]"
+                          helpref="decoder_upce1_preamble"
+                          listref="decoder_upce1_preamble"
+                          encoderef="decoder_upce1_preamble"
+                          doc="Supported selections are:"
+		/>
+                    <parm name="decoder_upce1_convert_to_upca"
+                          datatype="String"
+                          value="[.code]"
+                          helpref="decoder_upce1_convert_to_upca"
+                          promptref="decoder_upce1_convert_to_upca"
+                          listref="common_list_default"
+                          encoderef="decoder_upce1_convert_to_upca"
+                          doc=""
+		/>
+
+               </characteristic>
+
+          </characteristic>
+
+          <characteristic type="UpcEanParams" doc="UPC/EAN parameters" >
+
+               <parm name="upcean_security_level"
+                     promptref="upcean_security_level"
+                     value="[.code]"
+                     helpref="upcean_security_level"
+                     listref="upcean_security_level"
+                     encoderef="upcean_security_level"
+                     doc="Supported selections are:"
+		/>
+               <parm name="upcean_supplemental2"
+                     datatype="String"
+                     value="[.code]"
+                     helpref="upcean_supplemental2"
+                     promptref="upcean_supplemental2"
+                     listref="common_list_default"
+                     encoderef="upcean_supplemental2"
+                     doc=""
+		/>
+               <parm name="upcean_supplemental5"
+                     datatype="String"
+                     value="[.code]"
+                     helpref="upcean_supplemental5"
+                     promptref="upcean_supplemental5"
+                     listref="common_list_default"
+                     encoderef="upcean_supplemental5"
+                     doc=""
+		/>
+               <parm name="upcean_supplemental_mode"
+                     promptref="upcean_supplemental_mode"
+                     value="[.code]"
+                     helpref="upcean_supplemental_mode"
+                     listref="upcean_supplemental_mode"
+                     encoderef="upcean_supplemental_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="upcean_retry_count"
+                     datatype="Integer"
+                     default="[.text]='10'"
+                     mininteger="2"
+                     maxinteger="20"
+                     promptref="upcean_retry_count"
+                     helpref="upcean_retry_count"
+                     identref="upcean_retry_count"
+                     encoderef="upcean_retry_count"
+                     doc="Supported selections are:"
+		/>
+               <parm name="upcean_random_weight_check_digit"
+                     datatype="String"
+                     helpref="upcean_random_weight_check_digit"
+                     promptref="upcean_random_weight_check_digit"
+                     listref="common_list_default"
+                     encoderef="upcean_random_weight_check_digit"
+                     doc=""
+		/>
+               <parm name="upcean_linear_decode"
+                     datatype="String"
+                     helpref="upcean_linear_decode"
+                     promptref="upcean_linear_decode"
+                     listref="common_list_default"
+                     encoderef="upcean_linear_decode"
+                     doc=""
+		/>
+               <parm name="upcean_bookland"
+                     datatype="String"
+                     helpref="upcean_bookland"
+                     promptref="upcean_bookland"
+                     listref="common_list_default"
+                     encoderef="upcean_bookland"
+                     doc=""
+		/>
+               <parm name="upcean_coupon"
+                     datatype="String"
+                     helpref="upcean_coupon"
+                     promptref="upcean_coupon"
+                     listref="common_list_default"
+                     encoderef="upcean_coupon"
+                     doc=""
+		/>
+               <parm name="upcean_coupon_report"
+                     promptref="upcean_coupon_report"
+                     value="[.code]"
+                     helpref="upcean_coupon_report"
+                     listref="upcean_coupon_report"
+                     encoderef="upcean_coupon_report"
+                     doc="Supported selections are:"
+		/>
+               <parm name="upcean_ean_zero_extend"
+                     promptref="upcean_ean_zero_extend"
+                     value="[.code]"
+                     helpref="upcean_ean_zero_extend"
+                     listref="common_list_default"
+                     encoderef="upcean_ean_zero_extend"
+                     doc="Supported selections are:"
+		/>
+               <parm name="upcean_bookland_format"
+                     promptref="upcean_bookland_format"
+                     value="[.code]"
+                     helpref="upcean_bookland_format"
+                     listref="upcean_bookland_format"
+                     encoderef="upcean_bookland_format"
+                     doc="Supported selections are:"
+		/>
+               <parm name="databar_to_upc_ean"
+                     datatype="String"
+                     helpref="databar_to_upc_ean"
+                     promptref="databar_to_upc_ean"
+                     listref="common_list_default"
+                     encoderef="databar_to_upc_ean"
+                     doc=""
+		/>
+               <parm name="upc_enable_marginless_decode"
+                     datatype="String"
+                     helpref="upc_enable_marginless_decode"
+                     promptref="upc_enable_marginless_decode"
+                     listref="common_list_default"
+                     encoderef="upc_enable_marginless_decode"
+                     doc=""
+		/>
+
+          </characteristic>
+
+          <characteristic type="ReaderParams" doc="Reader parameters" >
+
+               <parm name="aim_mode"
+                     datatype="String"
+                     promptref="aim_mode"
+                     value="[.code]"
+                     helpref="aim_mode"
+                     listref="aim_mode"
+                     encoderef="aim_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="beam_timer"
+                     default="[.text]='5000'"
+                     datatype="Integer"
+                     mininteger="0"
+                     maxinteger="60000"
+                     promptref="beam_timer"
+                     helpref="beam_timer"
+                     identref="beam_timer"
+                     encoderef="beam_timer"
+                     doc=""
+		/>
+               <parm name="Adaptive_Scanning"
+                     datatype="String"
+                     promptref="Adaptive_Scanning"
+                     value="[.code]"
+                     helpref="Adaptive_Scanning"
+                     listref="Adaptive_Scanning"
+                     encoderef="Adaptive_Scanning"
+                     doc="Supported selections are:"
+		/>
+               <parm name="Beam_Width"
+                     datatype="String"
+                     promptref="Beam_Width"
+                     value="[.code]"
+                     helpref="Beam_Width"
+                     listref="Beam_Width"
+                     encoderef="Beam_Width"
+                     doc="Supported selections are:"
+		/>
+               <parm name="power_mode"
+                     datatype="String"
+                     promptref="power_mode"
+                     value="[.code]"
+                     helpref="power_mode"
+                     listref="power_mode"
+                     encoderef="power_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="mpd_mode"
+                     promptref="mpd_mode"
+                     value="[.code]"
+                     helpref="mpd_mode"
+                     listref="mpd_mode"
+                     encoderef="mpd_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="reader_mode"
+                     promptref="reader_mode"
+                     value="[.code]"
+                     helpref="reader_mode"
+                     listref="reader_mode"
+                     encoderef="reader_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="linear_security_level"
+                     promptref="linear_security_level"
+                     value="[.code]"
+                     helpref="linear_security_level"
+                     listref="linear_security_level"
+                     encoderef="linear_security_level"
+                     doc="Supported selections are:"
+		/>
+               <parm name="picklist"
+                     promptref="picklist"
+                     value="[.code]"
+                     helpref="picklist"
+                     listref="picklist"
+                     encoderef="picklist"
+                     doc="Supported selections are:"
+		/>
+               <parm name="aim_type"
+                     promptref="aim_type"
+                     value="[.code]"
+                     helpref="aim_type"
+                     listref="aim_type"
+                     encoderef="aim_type"
+                     doc="Supported selections are:"
+		/>
+               <parm name="aim_timer"
+                     default="[.text]='500'"
+                     datatype="Integer"
+                     promptref="aim_timer"
+                     helpref="aim_timer"
+                     mininteger="0"
+                     maxinteger="60000"
+                     encoderef="aim_timer"
+                     doc="Supported selections are:"
+		/>
+               <parm name="same_barcode_timeout"
+                     default="[.text]='500'"
+                     datatype="Integer"
+                     promptref="same_barcode_timeout"
+                     helpref="same_barcode_timeout"
+                     mininteger="0"
+                     maxinteger="5000"
+                     encoderef="same_barcode_timeout"
+                     doc="Supported selections are:"
+		/>
+               <parm name="different_barcode_timeout"
+                     default="[.text]='500'"
+                     datatype="Integer"
+                     promptref="different_barcode_timeout"
+                     helpref="different_barcode_timeout"
+                     mininteger="0"
+                     maxinteger="5000"
+                     encoderef="different_barcode_timeout"
+                     doc="Supported selections are:"
+		/>
+               <parm name="illumination_mode"
+                     promptref="illumination_mode"
+                     value="[.code]"
+                     helpref="illumination_mode"
+                     listref="illumination_mode"
+                     encoderef="illumination_mode"
+                     doc="Supported selections are:"
+		/>
+		
+		<parm name="keep_pairing_info_after_reboot"
+                     promptref="keep_pairing_info_after_reboot"
+                     value="[.code]"
+                     helpref="keep_pairing_info_after_reboot"
+                     listref="keep_pairing_info_after_reboot"
+                     encoderef="keep_pairing_info_after_reboot"
+                     doc="Supported selections are:"
+		/>
+               <parm name="lcd_mode"
+                     promptref="lcd_mode"
+                     value="[.code]"
+                     helpref="lcd_mode"
+                     listref="lcd_mode"
+                     encoderef="lcd_mode"
+                     doc="Supported selections are:"
+		/>
+		       <parm name="low_power_timeout"
+                     default="[.text]='250'"
+                     datatype="Integer"
+                     promptref="low_power_timeout"
+                     helpref="low_power_timeout"
+                     mininteger="0"
+                     maxinteger="1000"
+                     encoderef="low_power_timeout"
+                     doc="Supported selections are:"
+		/>
+               <parm name="delay_to_low_power_mode"
+                     promptref="delay_to_low_power_mode"
+                     value="[.code]"
+                     helpref="delay_to_low_power_mode"
+                     listref="delay_to_low_power_mode"
+                     encoderef="delay_to_low_power_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="illumination_brightness"
+                     default="[.text]='10'"
+                     datatype="Integer"
+                     mininteger="0"
+                     maxinteger="10"
+                     promptref="illumination_brightness"
+                     helpref="illumination_brightness"
+                     identref="illumination_brightness"
+                     encoderef="illumination_brightness"
+                     doc=""
+		/>
+               <parm name="inverse_1d_mode"
+                     promptref="inverse_1d_mode"
+                     value="[.code]"
+                     helpref="inverse_1d_mode"
+                     listref="inverse_1d_mode"
+                     encoderef="inverse_1d_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="viewfinder_size"
+                     default="[.text]='100'"
+                     datatype="Integer"
+                     mininteger="0"
+                     maxinteger="100"
+                     promptref="viewfinder_size"
+                     helpref="viewfinder_size"
+                     identref="viewfinder_size"
+                     encoderef="viewfinder_size"
+                     doc=""
+		/>
+               <parm name="viewfinder_posx"
+                     default="[.text]='0'"
+                     datatype="Integer"
+                     mininteger="0"
+                     maxinteger="100"
+                     promptref="viewfinder_posx"
+                     helpref="viewfinder_posx"
+                     identref="viewfinder_posx"
+                     encoderef="viewfinder_posx"
+                     doc=""
+		/>
+               <parm name="viewfinder_posy"
+                     default="[.text]='0'"
+                     datatype="Integer"
+                     mininteger="0"
+                     maxinteger="100"
+                     promptref="viewfinder_posy"
+                     helpref="viewfinder_posy"
+                     identref="viewfinder_posy"
+                     encoderef="viewfinder_posy"
+                     doc=""
+		/>
+               <parm name="1d_marginless_decode_effort_level"
+                     promptref="1d_marginless_decode_effort_level"
+                     value="[.code]"
+                     helpref="1d_marginless_decode_effort_level"
+                     listref="1d_marginless_decode_effort_level"
+                     encoderef="1d_marginless_decode_effort_level"
+                     doc="Supported selections are:"
+		/>
+               <parm name="poor_quality_bcdecode_effort_level"
+                     promptref="poor_quality_bcdecode_effort_level"
+                     value="[.code]"
+                     helpref="poor_quality_bcdecode_effort_level"
+                     listref="poor_quality_bcdecode_effort_level"
+                     encoderef="poor_quality_bcdecode_effort_level"
+                     doc="Supported selections are:"
+		/>
+               <parm name="charset_name"
+                     promptref="charset_name"
+                     value="[.code]"
+                     helpref="charset_name"
+                     listref="charset_name"
+                     encoderef="charset_name"
+                     doc="Supported selections are:"
+		/>
+               <parm name="viewfinder_mode"
+                     promptref="viewfinder_mode"
+                     value="[.code]"
+                     helpref="viewfinder_mode"
+                     listref="viewfinder_mode"
+                     encoderef="viewfinder_mode"
+                     doc="Supported selections are:"
+		/>
+
+		
+			 <parm name="scanning_mode"
+			 promptref="scanning_mode"
+			 value="[.code]"
+			 helpref="scanning_mode"
+			 listref="scanning_mode"
+			 encoderef="scanning_mode"
+			 doc="Supported selections are:"
+		/>
+		
+          </characteristic>
+
+          <characteristic type="ScanParams" doc="Scan parameters" >
+
+               <parm name="code_id_type"
+                     promptref="code_id_type"
+                     value="[.code]"
+                     helpref="code_id_type"
+                     listref="code_id_type"
+                     encoderef="code_id_type"
+                     doc="Supported selections are:"
+		/>
+               <parm name="volume_slider_type"
+                     promptref="volume_slider_type"
+                     value="[.code]"
+                     helpref="volume_slider_type"
+                     listref="volume_slider_type"
+                     encoderef="volume_slider_type"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decode_audio_feedback_uri"
+					 default="[.text]=/system/media/audio/notifications/optimized-beep.ogg"
+                     helpref="decode_audio_feedback_uri"
+                     promptref="decode_audio_feedback_uri"
+                     encoderef="decode_audio_feedback_uri"
+                     doc="Supported selections are:"
+		/>
+               <parm name="decode_haptic_feedback"
+                     datatype="String"
+                     helpref="decode_haptic_feedback"
+                     promptref="decode_haptic_feedback"
+                     listref="common_list_default"
+                     encoderef="decode_haptic_feedback"
+                     doc="Supported selections are:"
+		/>
+               <parm name="bt_disconnect_on_exit"
+                     datatype="String"
+                     helpref="bt_disconnect_on_exit"
+                     promptref="bt_disconnect_on_exit"
+                     listref="common_list_default"
+                     encoderef="bt_disconnect_on_exit"
+                     doc="Supported selections are:"
+		/>
+               <parm name="connection_idle_time"
+                     default="[.text]='600'"
+                     mininteger ="0"
+                     maxinteger ="1800"
+                     datatype="Integer"
+                     promptref="connection_idle_time"
+                     helpref="connection_idle_time"
+                     identref="connection_idle_time"
+                     encoderef="connection_idle_time"
+                     doc=""
+		/>
+               <parm name="establish_connection_time"
+                     default="[.text]='45'"
+                     mininteger ="30"
+                     maxinteger ="60"
+                     datatype="Integer"
+                     promptref="establish_connection_time"
+                     helpref="establish_connection_time"
+                     identref="establish_connection_time"
+                     encoderef="establish_connection_time"
+                     doc=""
+		/>
+               <!--parm name="remote_decode_haptic_feedback"
+                     datatype="String"
+                     helpref="remote_decode_haptic_feedback"
+                     promptref="remote_decode_haptic_feedback"
+                     listref="remote_decode_haptic_feedback"
+                     encoderef="remote_decode_haptic_feedback"
+                     doc="Supported selections are:"
+		/-->
+               <parm name="remote_scanner_audio_feedback_mode"
+                     datatype="String"
+                     helpref="remote_scanner_audio_feedback_mode"
+                     promptref="remote_scanner_audio_feedback_mode"
+                     listref="remote_scanner_feedback_mode"
+                     encoderef="remote_scanner_audio_feedback_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="remote_scanner_led_feedback_mode"
+                     datatype="String"
+                     helpref="remote_scanner_led_feedback_mode"
+                     promptref="remote_scanner_led_feedback_mode"
+                     listref="remote_scanner_feedback_mode"
+                     encoderef="remote_scanner_led_feedback_mode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="display_bt_address_barcode"
+                     datatype="String"
+                     helpref="display_bt_address_barcode"
+                     promptref="display_bt_address_barcode"
+                     listref="common_list_default"
+                     encoderef="display_bt_address_barcode"
+                     doc="Supported selections are:"
+		/>
+               <parm name="good_decode_led_timer"
+                     default="[.text]='75'"
+                     mininteger ="0"
+                     maxinteger ="1000"
+                     datatype="Integer"
+                     promptref="good_decode_led_timer"
+                     helpref="good_decode_led_timer"
+                     identref="good_decode_led_timer"
+                     encoderef="good_decode_led_timer"
+                     doc=""
+		/>
+               <parm name="decoding_led_feedback"
+                     datatype="String"
+                     helpref="decoding_led_feedback"
+                     promptref="decoding_led_feedback"
+                     listref="common_list_default"
+                     encoderef="decoding_led_feedback"
+                     doc="Supported selections are:"
+		/>
+            
+          </characteristic>
+		  
+		  <characteristic type="UDIParams" doc="UDI parameters" >
+
+			   <parm name="enable_udi_gs1"
+					 datatype="String"
+					 helpref="enable_udi_gs1"
+					 promptref="enable_udi_gs1"
+					 listref="common_list_default"
+					 encoderef="enable_udi_gs1"
+					 doc="Supported selections are:"
+				/>
+
+			   <parm name="enable_udi_hibcc"
+					 datatype="String"
+					 helpref="enable_udi_hibcc"
+					 promptref="enable_udi_hibcc"
+					 listref="common_list_default"
+					 encoderef="enable_udi_hibcc"
+					 doc="Supported selections are:"
+				/>
+				
+				
+				<parm name="enable_udi_iccbba"
+					 datatype="String"
+					 helpref="enable_udi_iccbba"
+					 promptref="enable_udi_iccbba"
+					 listref="common_list_default"
+					 encoderef="enable_udi_iccbba"
+					 doc="Supported selections are:"
+				/>
+
+		  </characteristic>
+
+     </characteristic>
+
+</wap-semanticsdoc>

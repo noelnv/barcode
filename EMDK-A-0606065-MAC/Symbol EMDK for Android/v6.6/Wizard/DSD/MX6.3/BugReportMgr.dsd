@@ -1,0 +1,303 @@
+ <wap-semanticsdoc version="6.3" revision="1">
+
+	<prompt name="BugReportProfile" lang="en" value="Custom/default handling of bug reports:" /> 
+	<prompt name="EnableBRInPwrMenu" lang="en" value="Enable Bug report in power menu" /> 
+	<prompt name="StorageEnable" lang="en" value="Enable Storage for bug report files" /> 
+	<prompt name="BugReportFilePath" lang="en" value="bugreport storage path:" /> 
+	<prompt name="EmailEnable" lang="en" value="Enable/Disable email:" /> 
+	<prompt name="EmailSendTo" lang="en" value="Send to:" />	
+	<prompt name="EmailSendersID" lang="en" value="Sender's email id:" /> 
+	<prompt name="EmailSendersPassword" lang="en" value="Sender's email password:" />	
+	<prompt name="CloudEnable" lang="en" value="Enable/Disable cloud storage:" /> 
+	<prompt name="SetDialogTimeout" lang="en" value="Set dialog timeout value:" /> 
+	<prompt name="DialogTimeout" lang="en" value="Auto time out for error description dialog:" /> 
+	<prompt name="EmailSMTPHost" lang="en" value="Outgoing email SMTP server:" />
+	<prompt name="EmailSMTPPort" lang="en" value="SMTP server port number:" />
+	<prompt name="DialogAction" lang="en" value="User Questionnaire:" />
+	<prompt name="Label" lang="en" value="Label" />
+	<prompt name="TextBox" lang="en" value="Text Box" />
+
+	<help name="BugReportProfile" lang="en" value="Specify whether to use default or custom handling of bug reports" />
+	<help name="EnableBRInPwrMenu" lang="en" value="Specify whether to enable Bug report option in power menu" /> 
+	<help name="StorageEnable" lang="en" value="Specify whether to enable Storage for bugreport" />
+	<help name="BugReportFilePath" lang="en" value="Specify path where bug report files should be stored" />
+	<help name="EmailEnable" lang="en" value="Specify whether the use of email will be allowed" />
+	<help name="EmailSendTo" lang="en" value="Specify destination email address" />
+	<help name="EmailSendersID" lang="en" value="Specify email account to send the email from" />
+	<help name="EmailSendersPassword" lang="en" value="Specify the password for sender's email account" />
+	<help name="CloudEnable" lang="en" value="Specify wheter bug reports should be stored in cloud storage" /> 
+	<help name="SetDialogTimeout" lang="en" value="Specify whether to set dialog timeout value" /> 
+	<help name="DialogTimeout" lang="en" value="Specify timeout (in ms) for error description dialog" /> 
+	<help name="EmailSMTPHost" lang="en" value="Specify SMTP server address" />
+	<help name="EmailSMTPPort" lang="en" value="Specify SMTP server port number" />
+	<help name="DialogAction" lang="en" value="Specify Questionnaire action" />
+	<help name="Label" lang="en" value="Specify content for the Label field" />
+	<help name="TextBox" lang="en" value="Specify hint text inside the editable text box" />
+
+	<list name ="BugReportProfile" > 
+		<item code="0" text="none" ui="Do nothing" /> 
+		<item code="1" text="old" ui="Use default handling of bug reports" /> 
+		<item code="2" text="new" ui="Use custom handling of bug reports"/> 
+	</list>
+	
+	<list name ="EnableBRInPwrMenu" > 
+		<item code="0" text="none" ui="Do nothing" /> 
+		<item code="1" text="True" ui="Enable Bug report in power menu"/>
+		<item code="2" text="False" ui="Disable Bug report in power menu"/>
+	</list>
+	<list name="StorageEnable">
+				<item code="0" text="none" ui="Do nothing"/>
+				<item code="1" text="False" ui="Disable storing bug reports in flash"/>
+				<item code="2" text="True" ui="Enable storing bug reports in flash"/>
+	</list>
+	<list name="EmailEnable">
+				<item code="0" text="none" ui="Do nothing"/>
+				<item code="1" text="False" ui="Disable sending bug reports via email"/>
+				<item code="2" text="True" ui="Send bug reports to an email address"/>
+	</list>
+	<list name="CloudEnable">
+				<item code="0" text="none" ui="Do nothing"/>
+				<item code="1" text="False" ui="Disable sending bug report to cloud storage"/>
+				<item code="2" text="True" ui="Store bug reports in cloud storage"/>
+	</list>
+	
+	<list name="DialogAction">
+				<item code="0" text="none" ui="Do nothing"/>
+				<item code="1" text="ClearDialog" ui="Clear (Reset) Questionnaire"/>
+				<item code="2" text="AddErrorNameTextBox" ui="Add Error Name Text Box"/>
+				<item code="3" text="AddLabel" ui="Add Label Field"/>
+				<item code="4" text="AddTextBox" ui="Add Text Box"/>
+				<item code="6" text="AddVoiceRecordButton" ui="Add Voice Record Button"/>
+				<item code="7" text="LayoutEnd" ui="Done with the questionnaire"/>
+
+	</list>
+	
+	<list name="SetDialogTimeout">
+			<item code="0" text="none" ui="Do nothing"/>
+			<item code="1" text="True" ui="Set dialog timeout value"/>
+		</list>
+		
+	<encode code="1" name="BugReportProfile" codesize="1" method="string"/>
+	<encode code="2" name="EnableBRInPwrMenu" codesize="1" method="string"/>
+	<encode code="3" name="DialogAction" codesize="1" method="string"/>
+	<encode code="4" name="Label" codesize="1" method="string"/>
+	<encode code="6" name="TextBox" codesize="1" method="string"/>
+	<encode code="7" name="FileNameTextBox" codesize="1" method="string"/>
+	<encode code="9" name="StorageEnable" codesize="1" method="string"/>
+	<encode code="10" name="BugReportFilePath" codesize="1" method="string"/>
+	<encode code="11" name="EmailEnable" codesize="1" method="string"/>
+	<encode code="12" name="EmailSendTo" codesize="1" method="string"/>
+	<encode code="13" name="EmailSendersID" codesize="1" method="string"/>
+	<encode code="14" name="EmailSendersPassword" codesize="1" method="string"/>
+	<encode code="15" name="EmailSMTPHost" codesize="1" method="string"/>
+	<encode code="16" name="EmailSMTPPort" codesize="1" method="string"/>
+	<encode code="17" name="CloudEnable" codesize="1" method="string"/>
+	<encode code="18" name="SetDialogTimeout" codesize="1" method="string"/>	
+	<encode code="19" name="DialogTimeout" codesize="1" method="string"/>
+
+    <characteristic  type="BugReportMgr" roles="Administrator,Developer"
+       friendlyname="Bug Report Manager" doc="Manage BugReport configuration">
+
+		<parm name="BugReportProfile"
+			promptref="BugReportProfile"
+			helpref="BugReportProfile"
+			listref="BugReportProfile"
+			encoderef="BugReportProfile"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+		/>
+
+		<parm name="EnableBRInPwrMenu"
+			promptref="EnableBRInPwrMenu"
+			helpref="EnableBRInPwrMenu"
+			listref="EnableBRInPwrMenu"
+			encoderef="EnableBRInPwrMenu"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+		/>
+
+		<characteristic type ="DialogDetails" doc="Details of dialog layout" >
+
+			<parm name="DialogAction"
+			promptref="DialogAction"
+			helpref="DialogAction"
+			listref="DialogAction"
+			encoderef="DialogAction"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+			/>
+			
+			<parm name="FileNameTextBox"	presentif="[DialogAction.code] in (2)"
+			datatype="string"
+			default="[.text]='Error name suffix'"
+			minsize="1"				
+			promptref="TextBox"
+			helpref="TextBox"
+			encoderef="FileNameTextBox"
+			doc="If specified, must have a length of"
+			/>		
+			
+			<parm name="Label"	presentif="[DialogAction.code] in (3)"
+			datatype="string"
+			default="[.text]='Sample label'"
+			minsize="1"				
+			promptref="Label"
+			helpref="Label"
+			encoderef="Label"
+			doc="If specified, must have a length of"
+			/>		
+			
+			<parm name="TextBox"	presentif="[DialogAction.code] in (4)"
+			datatype="string"
+			default="[.text]='Text box hint'"
+			minsize="1"				
+			promptref="TextBox"
+			helpref="TextBox"
+			encoderef="TextBox"
+			doc="If specified, must have a length of"
+			/>		
+			
+		</characteristic>	
+		
+		
+		<characteristic type ="StorageDetails" doc="Details of the storage path to be set" >
+
+			
+
+			<parm name="StorageEnable" presentif="[BugReportProfile.code] in (2)"
+			promptref="StorageEnable"
+			helpref="StorageEnable"
+			listref="StorageEnable"
+			encoderef="Storageenable"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+			/>
+
+			<parm name="BugReportFilePath" presentif="[Storageenable.code] in (2)" 
+			datatype="string"
+			default="[.text]='/storage/sdcard0/BugReports/'"
+			minsize="1"				
+			promptref="BugReportFilePath"
+			helpref="BugReportFilePath"
+			encoderef="BugReportFilePath"
+			doc="If specified, must have a length of"
+			/>
+
+		</characteristic>		
+
+		
+		<characteristic type ="EmailDetails" doc="Details of the email information to be set" >
+
+			
+
+			<parm name="EmailEnable"	presentif="[BugReportProfile.code] in (2)"
+			promptref="EmailEnable"
+			helpref="EmailEnable"
+			listref="EmailEnable"
+			encoderef="EmailEnable"
+			default="[.code]='0'"
+			value="[.text]"
+			doc="Supported options are:"
+			/>			
+
+			<parm name="EmailSendTo"	presentif="[EmailEnable.code] in (2)"
+			datatype="string"
+			default="[.text]='DestEmail@domain.com'"
+			minsize="1"				
+			promptref="EmailSendTo"
+			helpref="EmailSendTo"
+			encoderef="EmailSendTo"
+			doc="If specified, must have a length of"
+			/>		
+			
+			<parm name="EmailSendersID" presentif="[EmailEnable.code] in (2)"
+			datatype="string"
+			default="[.text]='Sender@gmail.com'"
+			minsize="1"				
+			promptref="EmailSendersID"
+			helpref="EmailSendersID"
+			encoderef="EmailSendersID"
+			doc="If specified, must have a length of"
+			/>
+			
+			<parm name="EmailSendersPassword" presentif="[EmailEnable.code] in (2)"
+			datatype="string"
+			default="[.text]='EmailSendersPassword'"
+			minsize="1"				
+			promptref="EmailSendersPassword"
+			helpref="EmailSendersPassword"
+			encoderef="EmailSendersPassword"
+			encrypt="1"
+			doc="If specified, must have a length of"
+			/>
+			
+			<parm name="EmailSMTPHost" presentif="[EmailEnable.code] in (2)"
+			datatype="string"
+			default="[.text]='smtp.gmail.com'"
+			minsize="1"				
+			promptref="EmailSMTPHost"
+			helpref="EmailSMTPHost"
+			encoderef="EmailSMTPHost"
+			doc="If specified, must have a length of"
+			/>
+			
+			<parm name="EmailSMTPPort" presentif="[EmailEnable.code] in (2)"
+			datatype="string"
+			default="[.text]='25'"
+			minsize="1"				
+			promptref="EmailSMTPPort"
+			helpref="EmailSMTPPort"
+			encoderef="EmailSMTPPort"
+			doc="If specified, must have a length of"
+			/>
+		
+		</characteristic>		
+
+
+		<characteristic type ="CloudDetails" doc="Details of cloud storage" >
+
+			
+
+			<parm name="CloudEnable" presentif="[BugReportProfile.code] in (2)"
+			promptref="CloudEnable"
+			helpref="CloudEnable"
+			listref="CloudEnable"
+			encoderef="CloudEnable"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+			/>
+
+		</characteristic>	
+		
+
+		
+		
+		<parm name="SetDialogTimeout" presentif="[BugReportProfile.code] in (2)"
+			promptref="SetDialogTimeout"
+			helpref="SetDialogTimeout"
+			listref="SetDialogTimeout"
+			encoderef="SetDialogTimeout"
+			value="[.text]"
+			default="[.code]='0'"
+			doc="Supported actions are:"
+			/>
+			
+		<parm name="DialogTimeout" presentif="[SetDialogTimeout.code] in (1)" 
+			datatype="string"
+			default="[.text]='60000'"
+			minsize="1"				
+			promptref="DialogTimeout"
+			helpref="DialogTimeout"
+			encoderef="DialogTimeout"
+			doc="If specified, must have a length of"
+			/>
+
+
+	</characteristic>
+
+</wap-semanticsdoc>

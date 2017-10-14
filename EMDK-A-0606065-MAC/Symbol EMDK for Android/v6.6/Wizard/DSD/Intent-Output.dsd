@@ -1,0 +1,198 @@
+<wap-semanticsdoc version="6.3" >
+
+     <prompt name="intent_output_enabled" lang="en" value="Enable:" />
+     <prompt name="intent_action" lang="en" value="Action:" />
+     <prompt name="intent_category" lang="en" value="Category:" />
+     <prompt name="intent_delivery" lang="en" value="Delivery:" />
+	 <prompt name="intent_flag_receiver_foreground" lang="en" value="Receiver foreground flag:" />
+     <!--prompt name="Advanceddataformatting" lang="en" value="Advanced data formatting:" /-->
+     <prompt name="bdf_enabled" lang="en" value="Enable:" />
+     <prompt name="bdf_prefix" lang="en" value="Prefix to data:" />
+     <prompt name="bdf_suffix" lang="en" value="Suffix to data:" />
+     <prompt name="bdf_send_data" lang="en" value="Send data:" />
+     <prompt name="bdf_send_hex" lang="en" value="Send as hex:" />
+     <prompt name="bdf_send_tab" lang="en" value="Send TAB key:" />
+     <prompt name="bdf_send_enter" lang="en" value="Send ENTER key:" />
+
+
+     <help name="intent_output_enabled" lang="en" value="Enables or disables Intent-Output plug-in." />
+     <help name="intent_action" lang="en" value="Enter intent action name" />
+     <help name="intent_category" lang="en" value="Enter intent category name" />
+     <help name="intent_delivery" lang="en" value="To select intent delivery method" />
+	 <help name="intent_flag_receiver_foreground" lang="en" value="To set flag in the Broadcast Intent. This flag is applicable only when Intent delivery is set to Broadcast Intent." />
+     <!--help name="Advanceddataformatting" lang="en" value="Advanced data formatting" /-->
+     <help name="bdf_enabled" lang="en" value="Enable/Disable Basic data formatting" />
+     <help name="bdf_prefix" lang="en" value="Prefix to data" />
+     <help name="bdf_suffix" lang="en" value="Suffix to data" />
+     <help name="bdf_send_data" lang="en" value="Send data" />
+     <help name="bdf_send_hex" lang="en" value="Send as hex" />
+     <help name="bdf_send_tab" lang="en" value="Send TAB key" />
+     <help name="bdf_send_enter" lang="en" value="Send ENTER key" />
+
+
+     <encode code="10" name="intent_output_enabled" codesize="1" method="string" />
+     <encode code="11" name="intent_action" codesize="1" method="string" />
+     <encode code="12" name="intent_category" codesize="1" method="string" />
+     <encode code="13" name="intent_delivery" codesize="1" method="string" />
+	 <encode code="131" name="intent_flag_receiver_foreground" codesize="1" method="string" />
+     <!--encode code="14" name="Advanceddataformatting" codesize="1" method="boolean" /-->
+     <encode code="15" name="bdf_enabled" codesize="1" method="string" />
+     <encode code="16" name="bdf_prefix" codesize="1" method="string" />
+     <encode code="17" name="bdf_suffix" codesize="1" method="string" />
+     <encode code="18" name="bdf_send_data" codesize="1" method="string" />
+     <encode code="19" name="bdf_send_hex" codesize="1" method="string" />
+     <encode code="20" name="bdf_send_tab" codesize="1" method="string" />
+     <encode code="21" name="bdf_send_enter" codesize="1" method="string" />
+
+	 <list name="common_list_default" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+	 
+     <list name="intent_output_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="intent_delivery" >
+          <item code="Default" text="Default" />
+          <item code="0" text="Send via startActivity" />
+          <item code="1" text="Send via startService" />
+          <item code="2" text="Broadcast Intent" />
+     </list>
+     <list name="bdf_enabled" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_data" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_hex" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_tab" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+     <list name="bdf_send_enter" >
+          <item code="Default" text="Default" />
+          <item code="false" text="Disable" />
+          <item code="true" text="Enable" />
+     </list>
+
+
+     <characteristic type="Intent" doc="Intent Output" >
+
+          <parm name="intent_output_enabled"
+                promptref="intent_output_enabled"
+                value="[.code]"
+                listref = "intent_output_enabled"
+                encoderef="intent_output_enabled"
+                doc="Supported selections are:"
+			/>
+          <parm name="intent_action"
+                datatype="String"
+                promptref="intent_action"
+                encoderef="intent_action"
+                doc="Intent action"
+			/>
+          <parm name="intent_category"
+                datatype="String"
+                promptref="intent_category"
+                encoderef="intent_category"
+                doc="Intent category"
+			/>
+          <parm name="intent_delivery"
+				datatype="String"
+                promptref="intent_delivery"
+                value="[.code]"
+                helpref="intent_delivery"
+                listref="intent_delivery"
+                encoderef="intent_delivery"
+                doc="Intent delivery"
+			/>
+					
+		  <parm name="intent_flag_receiver_foreground"						
+				datatype="String"
+                promptref="intent_flag_receiver_foreground"
+                value="[.code]"
+                helpref="intent_flag_receiver_foreground"
+                listref="common_list_default"
+                encoderef="intent_flag_receiver_foreground"
+                doc="Receiver foreground flag"
+			/>	
+          <!--parm name="Advanceddataformatting" 
+			datatype="Boolean"
+			promptref="Advanceddataformatting"
+			encoderef="Advanceddataformatting"
+			listref="Advanceddataformatting"
+			doc="Supported selections are:"
+			/-->
+
+          <characteristic type="BasicDataFormatting" doc="Basic data formatting" >
+
+               <parm name="bdf_enabled"
+                     promptref="bdf_enabled"
+                     value="[.code]"
+                     helpref="bdf_enabled"
+                     listref ="bdf_enabled"
+                     encoderef="bdf_enabled"
+                     doc="bdf_enabled"
+			/>
+               <parm name="bdf_prefix"
+                     datatype="String"
+                     promptref="bdf_prefix"
+                     helpref="bdf_prefix"
+                     encoderef="bdf_prefix"
+                     doc="Prefix to data"
+			/>
+               <parm name="bdf_suffix"
+                     datatype="String"
+                     promptref="bdf_suffix"
+                     helpref="bdf_suffix"
+                     encoderef="bdf_suffix"
+                     doc="Suffix to data"
+			/>
+               <parm name="bdf_send_data"
+                     promptref="bdf_send_data"
+                     value="[.code]"
+                     encoderef="bdf_send_data"
+                     listref ="bdf_send_data"
+                     helpref="bdf_send_data"
+                     doc="Send data"
+			/>
+               <parm name="bdf_send_hex"
+                     promptref="bdf_send_hex"
+                     value="[.code]"
+                     encoderef="bdf_send_hex"
+                     listref ="bdf_send_hex"
+                     helpref="bdf_send_hex"
+                     doc="Send as hex"
+			/>
+               <parm name="bdf_send_tab"
+                     promptref="bdf_send_tab"
+                     value="[.code]"
+                     encoderef="bdf_send_tab"
+                     listref = "bdf_send_tab"
+                     helpref="bdf_send_tab"
+                     doc="Send TAB key"
+			/>
+               <parm name="bdf_send_enter"
+                     promptref="bdf_send_enter"
+                     value="[.code]"
+                     encoderef="bdf_send_enter"
+                     listref ="bdf_send_enter"
+                     helpref="bdf_send_enter"
+                     doc="Send ENTER key"
+			/>
+          </characteristic>
+
+     </characteristic>
+</wap-semanticsdoc>

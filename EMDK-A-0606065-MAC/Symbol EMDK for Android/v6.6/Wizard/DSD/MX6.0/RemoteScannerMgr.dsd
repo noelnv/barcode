@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<wap-semanticsdoc version="5.2" revision="1">
+    <encode code="1" name="Action" method="integer" datasize="1" codesize="1" />
+    <encode code="2" name="SerialNumber" method="string" codesize="1"/>
+    <encode code="3" name="ConfigFile" method="string" codesize="1"/>
+    <encode code="4" name="DatFile" method="string" codesize="1"/>
+
+    <prompt name="Version" lang="en" value="Version:"/>
+    <prompt name="Action" lang="en" value="Action:"/>
+    <prompt name="ConfigFile" lang="en" value="123Scan Configuration File:"/>
+    <prompt name="DatFile" lang="en" value="Firmware File:"/>
+    <prompt name="SerialNumber" lang="en" value="Scanner Serial Number:"/>
+    <prompt name="QueryScannerIdentity" lang="en" value="Query Scanner Identity:"/>
+    <prompt name="QueryScannerDetails" lang="en" value="Query Scanner Details:"/>
+
+    <help name="Version" lang="en" value="Version of the CSP" />
+    <help name="Action" lang="en" value="Select the action to perform"/>
+    <help name="ConfigFile" lang="en" value="Enter the path and name of the 123Scan configuration file"/>
+    <help name="DatFile" lang="en" value="Enter the path and name of the file containing the firmware"/>
+    <help name="SerialNumber" lang="en" value="Enter the serial number of the scanner to manage or leave blank to manage the currently connected scanner"/>
+    <help name="QueryScannerIdentity" lang="en" value="Query identity of all connected scanners"/>
+    <help name="QueryScannerDetails" lang="en" value="Query scanners details"/>
+
+    <list name="Action">
+        <item code="0" text="Do Nothing"/>
+        <item code="1" text="Apply 123Scan configuration package"/>
+        <item code="2" text="Update Scanner Firmware"/>
+        <item code="3" text="Reset Scanner"/>
+        <item code="4" text="Page Scanner"/>
+        <item code="5" text="Disconnect Bluetooth Scanner"/>
+        <item code="6" text="Unpair Bluetooth Scanner"/>
+    </list>
+
+    <characteristic type="RemoteScannerMgr"  doc="Remote Scanner Management">
+        <parm name="Version" set="0" query="1" promptref="Version" helpref="Version" datatype="string"/>
+
+        <parm name="Action" promptref="Action" encoderef="Action" listref="Action" helpref="Action" doc="Supported Actions are:" default="0" skipif="[.code] in (0)"/>
+
+        <parm name="SerialNumber" query="0" promptref="SerialNumber" datatype="String" minsize="0" maxsize="16" helpref="SerialNumber" encoderef="SerialNumber" doc="String length must be:" presentif="[Action.code] not in (0)"/>
+
+        <characteristic type="ApplyConfigPackage" presentif="[Action.code]==1" doc="Apply Config Package">
+            <!--ConfigFile expects "/*.scncfg"-->
+            <parm name="ConfigFile" promptref="ConfigFile" presentif="[Action.code] in (1)" datatype="string" minsize="9" maxsize="255" helpref="ConfigFile" encoderef="ConfigFile" doc="String length must be:" />
+        </characteristic>
+
+        <characteristic type="UpdateScannerFirmware" presentif="[Action.code]==2" doc="Update Scanner Firmware" >
+            <!--DatFile expects "/*.dat"-->
+            <parm name="DatFile" promptref="DatFile" presentif="[Action.code] in (2)" datatype="string" minsize="6" maxsize="255" helpref="DatFile" encoderef="DatFile" doc="String length must be:"/>
+        </characteristic>
+
+        <!-- Identity Only Search -->
+        <characteristic type="QueryScannerIdentity" set="0" query="1" promptref="QueryScannerIdentity" helpref="QueryScannerIdentity">
+            <parm name="SerialNumber_QueryIdentity" promptref="SerialNumber" set="0" query="2" datatype="string" minsize="0" maxsize="16" helpref="SerialNumber" doc="String length must be:" skipif="[.text]==''"/>
+        </characteristic>
+
+        <characteristic type="QueryScannerDetails" set="0" query="1" promptref="QueryScannerDetails" helpref="QueryScannerDetails" queryindex="SerialNumber" >
+            <!--characteristic-query should return each connected scanner as follows-->
+            <parm name="SerialNumber_QueryDetails" set="0" query="2" datatype="String" doc="String length must be:"/>
+            <parm name="ModelNumber" set="0" query="2" datatype="string" doc="Model number of scanner"/>
+            <parm name="ManufactureDate" set="0" query="2" datatype="string" doc="Date Of Manufacture"/>
+            <parm name="ServiceDate" set="0" query="2" datatype="string" doc="Date of of service"/>
+            <parm name="FirmwareVersion" set="0" query="2" datatype="string" doc="Firmware Version"/>
+            <parm name="DeviceClass" set="0" query="2" datatype="string" doc="Device Class of Scanner"/>
+            <characteristic type="ScannerInfo" set="0" query="2">
+                <characteristic type="ScannerBluetoothInfo">
+                    <parm name="MACAddress" set="0" query="2" doc="Bluetooth MAC adress"/>
+                </characteristic>
+                <characteristic type="GiftedBatteryInfo">
+                    <parm name="BatteryInfo" set="0" query="2" datatype="integer" doc="Gifted Battery Info"/>
+                    <parm name="HealthStatus" set="0" query="2" datatype="integer" doc="Gifted Battery Health Status"/>
+                    <parm name="Level_percent" set="0" query="2" datatype="integer" doc="Gifted Battery Level"/>
+                    <parm name="Voltage_mV" set="0" query="2" datatype="integer" doc="Gifted Battery Voltage"/>
+                    <parm name="Temperature_degreeC" set="0" query="2" datatype="integer" doc="Gifted Battery Temperature"/>
+                    <parm name="Technology" set="0" query="2" datatype="String" doc="Gifted Battery Technology"/>
+                    <parm name="DecommissionThreshold_percent" set="0" query="2" datatype="String" doc="Gifted Battery Decommission Threshold"/>
+                    <parm name="PresentCapacity_mAh" set="0" query="2" datatype="integer" doc="Gifted Battery Present Capacity"/>
+                    <parm name="TimeToEmpty_min" set="0" query="2" datatype="integer" doc="Gifted Battery Time To Empty"/>
+                    <parm name="TimeUsed_sec" set="0" query="2" datatype="integer" doc="Gifted Battery Time Used"/>
+                    <parm name="TotalAccumulatedCharge_mAh" set="0" query="2" datatype="integer" doc="Gifted Battery Accumulated Charge"/>
+                    <parm name="DesignCapacity_mAh" set="0" query="2" datatype="string" doc="Gifted Battery Design Capacity"/>
+                    <parm name="ManufactureDate" set="0" query="2" datatype="string" doc="Gifted Battery Manufacture Date"/>
+                    <parm name="ModelNumber" set="0" query="2" datatype="string" doc="Gifted Battery Model Number"/>
+                    <parm name="GiftedBatterySerialNumber" set="0" query="2" datatype="integer" doc="Gifted Battery Serial Number"/>
+                    <parm name="Health_percent" set="0" query="2" datatype="integer" doc="Gifted Battery Health Percent"/>
+                    <parm name="TimeToFullCharge_min" set="0" query="2" datatype="integer" doc="Gifted Battery Time to Full Charge"/>
+                    <parm name="PresentCharge_mAh" set="0" query="2" datatype="integer" doc="Gifted Battery Present Charge"/>
+                </characteristic>
+            </characteristic>
+        </characteristic>
+    </characteristic>
+</wap-semanticsdoc>
+

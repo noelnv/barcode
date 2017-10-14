@@ -1,0 +1,112 @@
+<wap-semanticsdoc version="6.1" >
+
+
+    <prompt name="Bluetooth" lang="en" value="Enable/Disable Bluetooth:" />
+    <prompt name="BluetoothState" lang="en" value="Turn On/Off Bluetooth:" />
+    <prompt name="NFCState" lang="en" value="Turn On/Off NFC:" />
+    <prompt name="GPSState" lang="en" value="Turn On/Off GPS:" />
+    <prompt name="WWANState" lang="en" value="Turn On/Off WWAN:" />
+    <prompt name="GPSLocationMode" lang="en" value="GPS Location Mode"/>
+
+    <help name="Bluetooth" lang="en" value="Specify whether the use of Bluetooth will be allowed" />
+    <help name="BluetoothState" lang="en" value="Specify whether to Turn On/Off the Bluetooth" />
+    <help name="NFCState" lang="en" value="Specify whether to Turn On/Off the NFC" />
+    <help name="GPSState" lang="en" value="Specify whether to Turn On/Off the GPS" />
+    <help name="WWANState" lang="en" value="Specify whether to Turn On/Off the WWAN" />
+    <help name="GPSLocationMode" lang="en" value="Specify balance between accuracy and battery life"/>
+    
+    <list name ="EnableDisableUsage" >
+        <item code="0" text="Do not change" />
+        <item code="1" text="Enable" />
+        <item code="2" text="Disable" />
+    </list>
+
+    <list name ="StateOnOff" >
+        <item code="0" text="Do not change" />
+        <item code="1" text="Turn On" />
+        <item code="2" text="Turn Off" />
+    </list>
+    
+    <list name ="GPSLocationMode">
+		<item code="0" text="Do not change" />
+		<item code="1" text="High Accuracy" />
+		<item code="2" text="Battery Saving" />
+		<item code="3" text="Device Only" />
+    </list>
+
+    <encode code="1" name="Bluetooth" codesize="1" method="integer" datasize="1" />
+    <encode code="2" name="BluetoothState" codesize="1" method="integer" datasize="1" />
+    <encode code="3" name="NFCState" codesize="1" method="integer" datasize="1" />
+    <encode code="4" name="GPSState" codesize="1" method="integer" datasize="1" />
+    <encode code="5" name="WWANState" codesize="1" method="integer" datasize="1" />
+    <encode code="6" name="GPSLocationMode" codesize="1" method="integer" datasize="1" />
+    
+    <characteristic  type="WirelessMgr" doc="Manage Wireless configuration"
+    >
+
+        <parm name="Bluetooth"
+            promptref="Bluetooth"
+            value="[.code]"
+            helpref="Bluetooth"
+            listref="EnableDisableUsage"
+            encoderef="Bluetooth"
+            skipif="[.code]=='0'"
+            doc="Supported actions are:"
+        />
+
+        <parm name="BluetoothState"
+            promptref="BluetoothState"
+            value="[.code]"
+            helpref="BluetoothState"
+            listref="StateOnOff"
+            encoderef="BluetoothState"
+            skipif="[.code]=='0'"
+            doc="Supported actions are:"
+        />
+
+        <parm name="NFCState"
+            promptref="NFCState"
+            value="[.code]"
+            helpref="NFCState"
+            listref="StateOnOff"
+            encoderef="NFCState"
+            skipif="[.code]=='0'"
+            doc="Supported actions are:"
+        />
+
+        <parm name="GPSState"
+            promptref="GPSState"
+            value="[.code]"
+            helpref="GPSState"
+            listref="StateOnOff"
+            encoderef="GPSState"
+            skipif="[.code]=='0'"
+            doc="Supported actions are:"
+        />
+
+        <parm name="WWANState"
+            promptref="WWANState"
+            value="[.code]"
+            helpref="WWANState"
+            listref="StateOnOff"
+            encoderef="WWANState"
+            skipif="[.code]=='0'"
+            doc="Supported actions are:"
+        />
+        <parm name="GPSLocationMode"
+            datatype="Integer"
+            promptref="GPSLocationMode"
+            value="[.code]"
+            helpref="GPSLocationMode"
+            listref="GPSLocationMode"
+            encoderef="GPSLocationMode"
+            skipif="[.code] in (0)"
+            query="1"
+            set="1"
+            doc="Supported actions are:"
+        />
+
+    </characteristic>
+
+</wap-semanticsdoc>
+

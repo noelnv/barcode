@@ -1,0 +1,200 @@
+<wap-semanticsdoc version="6.3">
+<prompt name="Version" lang="en" value="Version:" />
+<prompt name="EthernetState" lang="en" value="Ethernet State:" />
+<prompt name="SetEthernetProxySettings" lang="en" value="Use Proxy:" /> 
+<prompt name="ProxyHostName" lang="en" value="Proxy Host Name:" />
+<prompt name="ProxyPort" lang="en" value="Proxy Port:" />
+<prompt name="BypassProxy" lang="en" value="Bypass Proxy:" />
+<prompt name="ConfigIpAddr" lang="en" value="Configure IP Address?" /> 
+<prompt name="UseDHCP" lang="en" value="Use DHCP?" /> 
+<prompt name="IpAddress" lang="en" value="Static IP Address:" /> 
+<prompt name="Gateway" lang="en" value="Gateway IP Address:" />  
+<prompt name="NetMask" lang="en" value="Subnet Mask:" /> 
+<prompt name="DNS1" lang="en" value="DNS Server 1 IP Address:" /> 
+<prompt name="DNS2" lang="en" value="DNS Server 2 IP Address:" />
+
+<help name="Version" lang="en" value="Version of the CSP" />
+<help name="EthernetState" lang="en" value="Select whether to enable or disable State of the Ethernet Component" />
+<help name="SetEthernetProxySettings" lang="en" value="Specify whether a Proxy will be used for the network" />
+<help name="ProxyHostName" lang="en" value="Provide the Host Name of the Proxy Server" />
+<help name="ProxyPort" lang="en" value="Provide the Port Number of the Proxy Server" />
+<help name="BypassProxy" lang="en" value="Provide addresses for which the Proxy Server should be bypassed" />
+<help name="ConfigIpAddr" lang="en" value="Specify whether IP Addressing will be configured" />
+<help name="UseDHCP" lang="en" value="Specify whether DHCP will be used to assign IP Addresses on the network" />
+<help name="IpAddress" lang="en" value="Provide the static IP Address to be assigned to the device on the network" />
+<help name="Gateway" lang="en" value="Provide the IP Address of the  Gateway to the network" />
+<help name="NetMask" lang="en" value="Provide the Subnet Mask to be used on the network" />
+<help name="DNS1" lang="en" value="Provide the IP Address of the first Gateway to the network" />
+<help name="DNS2" lang="en" value="Provide the IP Address of the second Gateway to the network" />
+
+<list name ="UsageList" >
+	<item code="0" text="Do not change" />
+	<item code="1" text="Turn On" />
+	<item code="2" text="Turn Off" />
+</list>
+
+<list name="UseProxyList" >
+	<item code="0" text="Do not change" />
+	<item code="1" text="None" />
+	<item code="2" text="Manual" />
+</list>
+
+<encode code="1" name="EthernetState" codesize="1" method="integer" datasize="1" />
+<encode code="2" name="SetEthernetProxySettings" codesize="1" method="boolean" />
+<encode code="3" name="ProxyHostName" codesize="1" method="string" />
+<encode code="4" name="ProxyPort" codesize="1" method="integer" datasize="2" />
+<encode code="5" name="BypassProxy" codesize="1" method="string" />
+<encode code="180" name="ConfigIpAddr" codesize="1" method="boolean" /> 
+<encode code="181" name="UseDHCP" codesize="1" method="boolean" /> 
+<encode code="182" name="IpAddress" codesize="1" method="ipv4" /> 
+<encode code="183" name="Gateway" codesize="1" method="ipv4" /> 
+<encode code="185" name="NetMask" codesize="1" method="ipv4" /> 
+<encode code="186" name="DNS1" codesize="1" method="ipv4" /> 
+<encode code="187" name="DNS2" codesize="1" method="ipv4" /> 
+
+<characteristic type="EthernetMgr" roles="Administrator"
+           friendlyname="Ethernet Manager"
+           doc="Manage Ethernet configuration">
+           <parm name="Version" 
+           datatype="String" 
+           promptref="Version" 
+           helpref="Version" 
+           query="1" 
+           set="0" 
+ />
+ 
+	<parm name="EthernetState" 
+		promptref="EthernetState" 
+		datatype="integer"
+		default="[.code]='0'"
+		helpref="EthernetState" 
+		encoderef="EthernetState" 
+		listref="UsageList" 
+		skipif="[.code] in (0)" 
+		query="3" 
+		doc="Supported actions are:" 
+	/>
+	<parm name="ConfigIpAddr"
+		  datatype="Boolean"
+		  default="[.code]='0'"
+		  promptref="ConfigIpAddr"
+		  helpref="ConfigIpAddr"
+		  encoderef="ConfigIpAddr"
+		  doc="Supported selections are:"
+	/>
+	<parm name="UseDHCP"
+		  presentif="[ConfigIpAddr.code] in (1)"
+		  indent="1"
+		  datatype="Boolean"
+		  default="[.code]='1'"
+		  promptref="UseDHCP"
+		  helpref="UseDHCP"
+		  encoderef="UseDHCP"
+		  doc="Supported selections are:"
+	/>
+	
+			<characteristic type="ip-details" doc="Static IP address details"
+				presentif="[ConfigIpAddr.code] in (1) and [UseDHCP.code] in (0)"
+				indent="2"
+			>
+
+				<parm name="IpAddress"
+					datatype="IPV4"
+					default="[.text]=''"
+					promptref="IpAddress"
+					helpref="IpAddress"
+					encoderef="IpAddress"
+					doc="Must be a valid IPV4 address, example: 191.168.0.1"
+				/>
+
+				<parm name="Gateway"
+					datatype="IPV4"
+					default="[.text]=''"
+					promptref="Gateway"
+					helpref="Gateway"
+					encoderef="Gateway"
+					doc="Must be a valid IPV4 address, example: 191.168.0.1"
+				/>
+				
+				<parm name="NetMask"
+					datatype="IPV4"
+					default="[.text]=''"
+					promptref="NetMask"
+					helpref="NetMask"
+					encoderef="NetMask"
+					doc="Must be a valid IPV4 subnet mask, example: 255.255.255.0"
+				/>
+
+				<parm name="DNS1"
+					datatype="IPV4"
+					default="[.text]=''"
+					promptref="DNS1"
+					helpref="DNS1"
+					encoderef="DNS1"
+					doc="Must be a valid IPV4 address, example: 191.168.0.1"
+				/>
+
+				<parm name="DNS2"
+					datatype="IPV4"
+					default="[.text]=''"
+					promptref="DNS2"
+					helpref="DNS2"
+					encoderef="DNS2"
+					skipif="[.text]==''"
+					doc="Must be a valid IPV4 address, example: 191.168.0.1"
+				/>
+
+			</characteristic>
+	<parm name="SetEthernetProxySettings"
+		datatype="Boolean"
+		default="[.code]='0'"
+		promptref="SetEthernetProxySettings"
+		helpref="SetEthernetProxySettings"
+		encoderef="SetEthernetProxySettings"
+		listref="UseProxyList"
+		set = "1"
+		doc="Supported selections are:"
+	/>
+
+	<characteristic type="proxy-details" presentif="[SetEthernetProxySettings.code] in (2)" doc="Proxy Server details">
+		<parm name="ProxyHostName" 
+                promptref="ProxyHostName"
+                datatype="String"
+                minsize ="1"
+                maxsize ="64"
+                helpref="ProxyHostName"
+                encoderef="ProxyHostName"
+                set = "1"
+                query = "1"
+                doc="String length must be:"
+		/>
+
+		<parm name="ProxyPort"
+                promptref="ProxyPort"
+                datatype="Integer"
+                helpref="ProxyPort"
+                encoderef="ProxyPort"
+                set = "1"
+                query = "1"
+		/>
+
+          <parm name="BypassProxy"
+                promptref="BypassProxy"
+                default="[.text]=''"
+                datatype="String"
+                minsize ="1"
+                maxsize ="256"
+                helpref="BypassProxy"
+                encoderef="BypassProxy"
+                skipif="[.text]==''"
+                set = "1"
+                query = "1"
+                doc="String length must be:"
+           />
+	</characteristic>
+
+	
+
+
+</characteristic>
+</wap-semanticsdoc>

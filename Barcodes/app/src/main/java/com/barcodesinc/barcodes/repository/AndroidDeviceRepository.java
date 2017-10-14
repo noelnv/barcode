@@ -82,7 +82,7 @@ public class AndroidDeviceRepository implements DeviceRepository {
 
     @Override
     public String getDBUrl() {
-        return prefs.getString(context.getString(R.string.pref_key_db_url), "10.0.2.2");
+        return prefs.getString(context.getString(R.string.pref_key_db_url), "barcode-externallo-14et13d848ezt-1350511149.us-east-1.elb.amazonaws.com");
     }
 
     @Override

@@ -1,0 +1,117 @@
+<wap-semanticsdoc version="6.0">
+<!-- AppGalleryMgr.DSD -->
+	
+	<prompt name="UseDefaultCreds" lang="en" value="Use default credentials:" />
+  <prompt name="SetCredentials" lang="en" value="Set credentials:" />
+  <prompt name="Username" lang="en" value="AppGallery Username:" />
+	<prompt name="Password" lang="en" value="AppGallery Password:" />
+	<prompt name="OrganizationKey" lang="en" value="AppGallery Organization Key:" />
+	<prompt name="Notifications" lang="en" value="Notifications:" /> 
+  <prompt name="AppGalleryClient" lang="en" value="Enable AppGallery client" />
+ 
+	<help name="UseDefaultCreds" lang="en" value="Select to reset the AppGallery client to its out-of-box state." />
+  <help name="SetCredentials" lang="en" value="Select to enter AppGallery member log-in credentials" />
+  <help name="Username" lang="en" value="Specify the username for the member." />
+	<help name="Password" lang="en" value="Specify the password for the member." />
+	<help name="OrganizationKey" lang="en" value="Specify the orginazation key from the member profile section in the AppGallery web-app." />
+	<help name="Notifications" lang="en" value="Select to enable push notifications for apps managed on the device via AppGallery." />
+  <help name="AppGalleryClient" lang="en" value="Select to enable the AppGallery client on the device." />
+
+  <list name ="State" >
+    <item code="0" text="Do not change" />
+    <item code="1" text="Turn On" />
+    <item code="2" text="Turn Off" />
+  </list>
+  
+	<encode code="11" name="UseDefaultCreds" codesize="1" method="boolean" />
+  <encode code="12" name="SetCredentials" codesize="1" method="boolean" />
+	<encode code="13" name="Username" codesize="1" method="string"/>
+	<encode code="14" name="Password" codesize="1" method="string"/>
+	<encode code="15" name="OrganizationKey" codesize="1" method="string"/>
+	<encode code="16" name="Notifications" codesize="1" method="Integer" datasize="1"/>	
+  <encode code="18" name="AppGalleryClient" codesize="1" method="boolean" />
+  
+
+	<characteristic  type="AppGalleryMgr" doc="configure AppGallery">
+
+		<parm name="AppGalleryClient"
+			promptref="AppGalleryClient"
+			datatype="boolean"
+			value="[.text]"
+			default="[.code]=1"
+			helpref="AppGalleryClient"
+			encoderef="AppGalleryClient"
+			doc="The supported values are:"
+		/>
+
+		<parm name="UseDefaultCreds"
+			presentif="[AppGalleryClient.code] in (1)"
+			promptref="UseDefaultCreds"
+			datatype="boolean"
+			value="[.text]"
+			default="[.code]=0"
+			helpref="UseDefaultCreds"
+			encoderef="UseDefaultCreds"
+			doc="The supported values are:"
+		/>
+
+    <parm name="SetCredentials"		
+      presentif="[UseDefaultCreds.code] in (0) and [AppGalleryClient.code] in (1)"
+			promptref="SetCredentials"
+			datatype="boolean"
+			value="[.text]"
+			default="[.code]=1"
+			helpref="SetCredentials"
+			encoderef="SetCredentials"
+			doc="The supported values are:"
+		/>
+
+		<parm name="Username"
+			presentif="[SetCredentials.code] in (1) and [UseDefaultCreds.code] in (0) and [AppGalleryClient.code] in (1)"
+			promptref="Username"
+			datatype="String"
+			value="[.text]"
+			helpref="Username"
+			encoderef="Username"
+			doc="Must have a string of length:"
+			minsize="1"
+		/>
+
+		<parm name="Password"
+			presentif="[SetCredentials.code] in (1) and [UseDefaultCreds.code] in (0) and [AppGalleryClient.code] in (1)"
+			promptref="Password"
+			datatype="String"
+			value="[.text]"
+			helpref="Password"
+			encrypt="1"
+			encoderef="Password"
+			doc="Must have a string of length:"
+			minsize="8"
+		/>
+
+		<parm name="OrganizationKey"
+			presentif="[SetCredentials.code] in (1) and [UseDefaultCreds.code] in (0) and [AppGalleryClient.code] in (1)"
+			promptref="OrganizationKey"
+      datatype="String"
+			value="[.text]"
+			helpref="OrganizationKey"
+			encrypt="1"
+			encoderef="OrganizationKey"
+			doc="Should be string which is obtained from admin's profile page in AppGallery server:"      
+		/>
+		<parm name="Notifications"     
+			presentif="[AppGalleryClient.code] in (1)" 
+			promptref="Notifications"
+			value="[.code]"
+			default = "[.code]=1"
+			helpref="Notifications"
+			listref="State"
+			encoderef="Notifications"
+			skipif="[.code]=='0'"
+			doc="The supported values are:"
+		/>
+
+	</characteristic>
+
+</wap-semanticsdoc>
+

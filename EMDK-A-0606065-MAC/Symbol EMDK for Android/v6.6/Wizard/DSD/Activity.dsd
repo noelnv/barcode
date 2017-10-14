@@ -1,0 +1,20 @@
+<wap-semanticsdoc version="0.1" >
+
+     <prompt name="ActivitySelection" lang="en" value="Activity for this profile:" />
+
+     <help name="ActivitySelection" lang="en" value="This plug-in will be activated for this activity." />
+
+     <encode code="10" name="ActivitySelection" codesize="1" method="string" />
+
+     <button name="ActivitySelection" lang="en" value="Activity Selection" />
+
+     <characteristic type="ActivitySelection" doc="Activity Selection" >
+          <parm name="ActivitySelection"
+                promptref="ActivitySelection"
+                buttonref="ActivitySelection"
+				helpref="ActivitySelection"
+                value="[.text]"
+                doc="Supported selections are:"
+		/>
+     </characteristic>
+</wap-semanticsdoc>

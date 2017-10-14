@@ -1,0 +1,32 @@
+<wap-semanticsdoc version="4.2" >
+<!-- WirelessMgr.DSD for V2 release -->
+
+	<prompt name="Bluetooth" lang="en" value="Bluetooth:" /> 
+		
+	<help name="Bluetooth" lang="en" value="Specify whether the use of Bluetooth will be allowed" />
+		
+	<list name ="Bluetooth" > 
+		<item code="0" text="Do not change" /> 
+		<item code="1" text="Enable" /> 
+		<item code="2" text="Disable" /> 
+	</list>
+
+	<encode code="1" name="Bluetooth" codesize="1" method="integer" datasize="1" /> 
+
+	<characteristic  type="WirelessMgr" doc="Manage Wireless configuration"
+	>
+
+		<parm name="Bluetooth"
+			promptref="Bluetooth"
+			value="[.code]"
+			helpref="Bluetooth"
+			listref="Bluetooth"
+			encoderef="Bluetooth"
+			skipif="[.code]=='0'"
+			doc="Supported actions are:"
+		/>
+
+	</characteristic>
+
+</wap-semanticsdoc>
+

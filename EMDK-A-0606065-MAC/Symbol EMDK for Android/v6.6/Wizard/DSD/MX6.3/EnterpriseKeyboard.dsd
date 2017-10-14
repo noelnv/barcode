@@ -1,0 +1,168 @@
+<wap-semanticsdoc version="6.1" revision="1">
+
+    <prompt name="Version" lang="en" value="Version:" />
+    <help name="Version" lang="en" value="Version of the CSP" />
+
+    <list name="State">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Turn on"/>
+        <item code="2" text="Turn off"/>
+    </list>
+
+    <prompt name="AutoCapitalization" lang="en" value="Auto capitalization:"/>
+    <help name="AutoCapitalization" lang="en" value="Capitalize the first word of each sentence"/>
+    <encode code="100" name="AutoCapitalization" codesize="1" method="string"/>
+
+    <prompt name="DoubleSpacePeriod" lang="en" value="Double-space period:"/>
+    <help name="DoubleSpacePeriod" lang="en" value="Double tap on spacebar inserts a period followed by a space"/>
+    <encode code="101" name="DoubleSpacePeriod" codesize="1" method="string"/>
+
+    <prompt name="VibrateOnKeypress" lang="en" value="Vibrate on keypress:"/>
+    <help name="VibrateOnKeypress" lang="en" value="Keys vibrate when pressed (if supported)"/>
+    <encode code="102" name="VibrateOnKeypress" codesize="1" method="string"/>
+
+    <prompt name="SoundOnKeypress" lang="en" value="Sound on keypress:"/>
+    <help name="SoundOnKeypress" lang="en" value="Keys make a sound when pressed"/>
+    <encode code="103" name="SoundOnKeypress" codesize="1" method="string"/>
+
+    <prompt name="PopupOnKeypress" lang="en" value="Popup on keypress:"/>
+    <help name="PopupOnKeypress" lang="en" value="Keys popup when pressed"/>
+    <encode code="104" name="PopupOnKeypress" codesize="1" method="string"/>
+
+    <prompt name="VoiceInputKey" lang="en" value="Voice input key:"/>
+    <help name="VoiceInputKey" lang="en" value="Show the voice input key (if supported)"/>
+    <encode code="105" name="VoiceInputKey" codesize="1" method="string"/>
+
+    <prompt name="ShowScanTab" lang="en" value="Show scan tab:"/>
+    <help name="ShowScanTab" lang="en" value="Show the scan tab"/>
+    <encode code="106" name="ShowScanTab" codesize="1" method="string"/>
+
+    <prompt name="Flick" lang="en" value="Flick for alternate characters:"/>
+    <help name="Flick" lang="en" value="Turn on or off flick for alternate characters"/>
+    <encode code="107" name="Flick" codesize="1" method="string"/>
+
+    <prompt name="BlockOffensiveWords" lang="en" value="Block offensive words:"/>
+    <help name="BlockOffensiveWords" lang="en" value="Do not suggest potentially offensive words"/>
+    <encode code="120" name="BlockOffensiveWords" codesize="1" method="string"/>
+
+    <prompt name="AutoCorrection" lang="en" value="Auto-correction:"/>
+    <help name="AutoCorrection" lang="en" value="Spacebar and punctuation automatically correct mistyped words"/>
+    <encode code="121" name="AutoCorrection" codesize="1" method="string"/>
+
+    <prompt name="ShowCorrectionSuggestions" lang="en" value="Show correction suggestions:"/>
+    <help name="ShowCorrectionSuggestions" lang="en" value="Display suggested words while typing"/>
+    <encode code="122" name="ShowCorrectionSuggestions" codesize="1" method="string"/>
+
+    <prompt name="PersonalizedSuggestions" lang="en" value="Personalized suggestions:"/>
+    <help name="PersonalizedSuggestions" lang="en" value="Learn from your communications and typed data to improve suggestions"/>
+    <encode code="123" name="PersonalizedSuggestions" codesize="1" method="string"/>
+
+    <prompt name="SuggestContactNames" lang="en" value="Suggest Contact names:"/>
+    <help name="SuggestContactNames" lang="en" value="Use names from Contacts for suggestions and corrections"/>
+    <encode code="124" name="SuggestContactNames" codesize="1" method="string"/>
+
+    <prompt name="NextWordSuggestions" lang="en" value="Next-word suggestions:"/>
+    <help name="NextWordSuggestions" lang="en" value="Use the previous word in making suggestions"/>
+    <encode code="125" name="NextWordSuggestions" codesize="1" method="string"/>
+
+    <prompt name="KeypressVibrationDurationMode" lang="en" value="Keypress vibration duration:"/>
+    <help name="KeypressVibrationDurationMode" lang="en" value="Leave unchanged, use default vibration time or specify a value (if supported)"/>
+    <encode code="141" name="KeypressVibrationDurationMode" codesize="1" method="string"/>
+    <list name="KeypressVibrationDurationMode">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Specify duration"/>
+        <item code="2" text="System default"/>
+    </list>
+    <prompt name="KeypressVibrationDuration" lang="en" value="Specify keypress vibration duration (ms):"/>
+    <help name="KeypressVibrationDuration" lang="en" value="Specify a vibration time in ms (if supported)"/>
+    <encode code="142" name="KeypressVibrationDuration" codesize="1" method="integer" datasize="2"/>
+
+    <prompt name="KeypressSoundVolumeMode" lang="en" value="Keypress sound volume:"/>
+    <help name="KeypressSoundVolumeMode" lang="en" value="Leave unchanged, use default volume or specify a value"/>
+    <encode code="143" name="KeypressSoundVolumeMode" codesize="1" method="string"/>
+    <list name="KeypressSoundVolumeMode">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Specify volume"/>
+        <item code="2" text="System default"/>
+    </list>
+    <prompt name="KeypressSoundVolume" lang="en" value="Specify keypress sound volume (%):"/>
+    <help name="KeypressSoundVolume" lang="en" value="Specify a volume in %"/>
+    <encode code="144" name="KeypressSoundVolume" codesize="1" method="integer" datasize="2"/>
+
+    <prompt name="KeyLongPressDelayMode" lang="en" value="Key long press delay:"/>
+    <help name="KeyLongPressDelayMode" lang="en" value="Leave unchanged or specify a value"/>
+    <encode code="145" name="KeyLongPressDelayMode" codesize="1" method="string"/>
+    <list name="KeyLongPressDelayMode">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Specify duration"/>
+    </list>
+    <prompt name="KeyLongPressDelay" lang="en" value="Key long press delay (ms):"/>
+    <help name="KeyLongPressDelay" lang="en" value="Specify a the long press delay in ms"/>
+    <encode code="146" name="KeyLongPressDelay" codesize="1" method="integer" datasize="2"/>
+
+    <prompt name="NumericLayoutMode" lang="en" value="Numeric layout mode"/>
+    <help name="NumericLayoutMode" lang="en" value="Select a numeric layout mode"/>
+    <encode code="147" name="NumericLayoutMode" codesize="1" method="string"/>
+    <list name="NumericLayoutMode">
+        <item code="0" text="Do not change"/>
+        <item code="1" text="Telephone mode"/>
+        <item code="2" text="Calculator mode"/>
+    </list>
+
+    <prompt name="RemapNumericP1" lang="en" value="Remap Numeric P1:"/>
+    <help name="RemapNumericP1" lang="en" value="Specify the remmapped key value for numeric Row 1, Col 1(Accepts 'character', \uXXXXXX, \EMOJI, empty=no change)"/>
+    <encode code="200" name="RemapNumericP1" codesize="1" method="string"/>
+
+    <prompt name="RemapNumericP2" lang="en" value="Remap Numeric P2:"/>
+    <help name="RemapNumericP2" lang="en" value="Specify the remmapped key value for numeric Row 2, Col 1(Accepts 'character', \uXXXXXX, \EMOJI, empty=no change)"/>
+    <encode code="201" name="RemapNumericP2" codesize="1" method="string"/>
+
+    <prompt name="RemapNumericP3" lang="en" value="Remap Numeric P3:"/>
+    <help name="RemapNumericP3" lang="en" value="Specify the remmapped key value for numeric Row 3, Col 1 (Accepts 'character', \uXXXXXX, \EMOJI, empty=no change)"/>
+    <encode code="202" name="RemapNumericP3" codesize="1" method="string"/>
+
+    <prompt name="RemapNumericP4" lang="en" value="Remap Numeric P4:"/>
+    <help name="RemapNumericP4" lang="en" value="Specify the remmapped key value for numeric Row 4, Col 1 (Accepts 'character', \uXXXXXX, \EMOJI, empty=no change)"/>
+    <encode code="203" name="RemapNumericP4" codesize="1" method="string"/>
+
+    <prompt name="RemapAlphaP1" lang="en" value="Remap Alpha P1:"/>
+    <help name="RemapAlphaP1" lang="en" value="Specify the remmapped key value for alpha Row 4, Col 1 (Accepts 'character', \uXXXXXX, \EMOJI, empty=no change)"/>
+    <encode code="204" name="RemapAlphaP1" codesize="1" method="string"/>
+
+    <characteristic type="EnterpriseKeyboard" doc="Configure Enterprise Keyboard preferences" >
+
+        <parm name="Version" set="0" query="1" promptref="Version" helpref="Version" datatype="string" />
+
+        <parm name="AutoCapitalization" query="1" promptref="AutoCapitalization" encoderef="AutoCapitalization" helpref="AutoCapitalization" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="DoubleSpacePeriod" query="1" promptref="DoubleSpacePeriod" encoderef="DoubleSpacePeriod" helpref="DoubleSpacePeriod" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="VibrateOnKeypress" query="1" promptref="VibrateOnKeypress" encoderef="VibrateOnKeypress" helpref="VibrateOnKeypress" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="SoundOnKeypress" query="1" promptref="SoundOnKeypress" encoderef="SoundOnKeypress" helpref="SoundOnKeypress" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="PopupOnKeypress" query="1" promptref="PopupOnKeypress" encoderef="PopupOnKeypress" helpref="PopupOnKeypress" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="VoiceInputKey" query="1" promptref="VoiceInputKey" encoderef="VoiceInputKey" helpref="VoiceInputKey" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="ShowScanTab" query="1" promptref="ShowScanTab" encoderef="ShowScanTab" helpref="ShowScanTab" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="Flick" query="1" promptref="Flick" encoderef="Flick" helpref="Flick" listref="State" datatype="string" skipif="[.code] in (0)"/>
+
+        <parm name="BlockOffensiveWords" query="1" promptref="BlockOffensiveWords" encoderef="BlockOffensiveWords" helpref="BlockOffensiveWords" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="AutoCorrection" query="1" promptref="AutoCorrection" encoderef="AutoCorrection" helpref="AutoCorrection" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="ShowCorrectionSuggestions" query="1" promptref="ShowCorrectionSuggestions" encoderef="ShowCorrectionSuggestions" helpref="ShowCorrectionSuggestions" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="PersonalizedSuggestions" query="1" promptref="PersonalizedSuggestions" encoderef="PersonalizedSuggestions" helpref="PersonalizedSuggestions" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="SuggestContactNames" query="1" promptref="SuggestContactNames" encoderef="SuggestContactNames" helpref="SuggestContactNames" listref="State" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="NextWordSuggestions" query="1" promptref="NextWordSuggestions" encoderef="NextWordSuggestions" helpref="NextWordSuggestions" listref="State" datatype="string" skipif="[.code] in (0)"/>
+
+        <parm name="KeypressVibrationDurationMode" query="1" promptref="KeypressVibrationDurationMode" encoderef="KeypressVibrationDurationMode" helpref="KeypressVibrationDurationMode" listref="KeypressVibrationDurationMode" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="KeypressVibrationDuration" query="1" promptref="KeypressVibrationDuration" encoderef="KeypressVibrationDuration" helpref="KeypressVibrationDuration" datatype="integer" mininteger="0" maxinteger="100" presentif="[KeypressVibrationDurationMode.code]=='1'"/>
+        <parm name="KeypressSoundVolumeMode" query="1" promptref="KeypressSoundVolumeMode" encoderef="KeypressSoundVolumeMode" helpref="KeypressSoundVolumeMode" listref="KeypressSoundVolumeMode" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="KeypressSoundVolume" query="1" promptref="KeypressSoundVolume" encoderef="KeypressSoundVolume" helpref="KeypressSoundVolume" datatype="integer" mininteger="0" maxinteger="100" presentif="[KeypressSoundVolumeMode.code]=='1'"/>
+        <parm name="KeyLongPressDelayMode" promptref="KeyLongPressDelayMode" encoderef="KeyLongPressDelayMode" helpref="KeyLongPressDelayMode" listref="KeyLongPressDelayMode" datatype="string" skipif="[.code] in (0)"/>
+        <parm name="KeyLongPressDelay" query="1" promptref="KeyLongPressDelay" encoderef="KeyLongPressDelay" helpref="KeyLongPressDelay" datatype="integer" mininteger="100" maxinteger="700" presentif="[KeyLongPressDelayMode.code]=='1'"/>
+        <parm name="NumericLayoutMode" query="1" promptref="NumericLayoutMode" encoderef="NumericLayoutMode" helpref="NumericLayoutMode" listref="NumericLayoutMode" datatype="string" skipif="[.code] in (0)"/>
+
+        <parm name="RemapNumericP1" query="1" promptref="RemapNumericP1" encoderef="RemapNumericP1" helpref="RemapNumericP1" datatype="string" minsize="0" maxsize="8" skipif="[.text]==''"/>
+        <parm name="RemapNumericP2" query="1" promptref="RemapNumericP2" encoderef="RemapNumericP2" helpref="RemapNumericP2" datatype="string" minsize="0" maxsize="8" skipif="[.text]==''"/>
+        <parm name="RemapNumericP3" query="1" promptref="RemapNumericP3" encoderef="RemapNumericP3" helpref="RemapNumericP3" datatype="string" minsize="0" maxsize="8" skipif="[.text]==''"/>
+        <parm name="RemapNumericP4" query="1" promptref="RemapNumericP4" encoderef="RemapNumericP4" helpref="RemapNumericP4" datatype="string" minsize="0" maxsize="8" skipif="[.text]==''"/>
+        <parm name="RemapAlphaP1" query="1" promptref="RemapAlphaP1" encoderef="RemapAlphaP1" helpref="RemapAlphaP1" datatype="string" minsize="0" maxsize="8" skipif="[.text]==''"/>
+
+    </characteristic>
+</wap-semanticsdoc>
+

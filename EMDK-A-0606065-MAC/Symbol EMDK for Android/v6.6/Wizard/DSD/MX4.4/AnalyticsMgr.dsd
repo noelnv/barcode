@@ -1,0 +1,197 @@
+<wap-semanticsdoc version="1.1">
+
+	<prompt name="AnalyticsAction" lang="en" value="Analytics Action:"/>
+	<prompt name="TransportMethod" lang="en" value="Transport Method"/>
+	<prompt name="GroupAction" lang="en" value="Group Action:"/>
+
+	<prompt name="WWANPerf" lang="en" value="WWAN Performance:"/>
+	<prompt name="WLANPerf" lang="en" value="WLAN Performance:"/>
+	<prompt name="SmartBattery" lang="en" value="Smart Battery Status:"/>
+	<prompt name="BatteryCPU" lang="en" value="Battery and CPU Status:"/>
+	<prompt name="SystemInfo" lang="en" value="System Information:"/>
+	<prompt name="GPSInfo" lang="en" value="GPS Information:"/>
+	<prompt name="CPUUsage" lang="en" value="CPU Usage:"/>
+
+	<prompt name="GroupLevel" lang="en" value="Collection Level:"/>
+	<prompt name="StdInterval" lang="en" value="Standard Interval:"/>
+	<prompt name="CustomInterval" lang="en" value="Custom Interval:"/>
+	<prompt name="GroupName" lang="en" value="Group Name:"/>
+	<prompt name="StdMetricName" lang="en" value="Standard Metric Name:"/>
+	<prompt name="CustomMetricName" lang="en" value="Custom Metric Name:"/>
+	<prompt name="MetricAction" lang="en" value="Metric Action:"/>
+	<prompt name="Condition" lang="en" value="Condition:"/>
+	<prompt name="Threshold" lang="en" value="Threshold Value:"/>
+
+	<help name="AnalyticsAction" lang="en" value="Select the Analytics action to be performed"/>
+	<help name="TransportMethod" lang="en" value="Select the Data Transport Method to be used"/>
+	<help name="GroupAction" lang="en" value="Select the Configuration Action to be performed"/>
+
+	<help name="WWANPerf" lang="en" value="Select the Level of Collection for the WWAN Performance Group"/>
+	<help name="WLANPerf" lang="en" value="Select the Level of Collection for the WLAN Performance Group"/>
+	<help name="SmartBattery" lang="en" value="Select the Level of Collection for the Smart Battery Status Group"/>
+	<help name="BatteryCPU" lang="en" value="Select the Level of Collection for the Battery and CPU Status Group:"/>
+	<help name="SystemInfo" lang="en" value="Select the Level of Collection for the System Information Group"/>
+	<help name="GPSInfo" lang="en" value="Select the Level of Collection for The GPS Information Group"/>
+	<help name="CPUUsage" lang="en" value="Select the Level of Collection for the CPU Usage Group"/>
+
+	<help name="GroupName" lang="en" value="Select the name of the Group to Configure"/>
+	<help name="StdInterval" lang="en" value="Select the Standard Interval for all Metrics in the Group"/>
+	<help name="CustomInterval" lang="en" value="Enter the Custom Interval (in minutes) for all Metrics in the Group"/>
+	<help name="StdMetricName" lang="en" value="Select the name of the Standard Metric to enable"/>
+	<help name="CustomMetricName" lang="en" value="Enter the name of the Custom Metric to enable"/>
+	<help name="MetricAction" lang="en" value="Select the Action to perform for the Metric"/>
+	<help name="Condition" lang="en" value="Select when to collect the StandardMetric"/>
+	<help name="Threshold" lang="en" value="Enter the Threshold Value for the Condition"/>
+
+	<list name="AnalyticsAction">
+		<item code="0" text="Do not change"/>
+		<item code="1" text="Enable"/>
+		<item code="2" text="Disable"/>
+	</list>
+	<list name="TransportMethod">
+		<item code="0" text="Do not change"/>
+		<item code="1" text="Select Cloud Transport"/>
+		<item code="2" text="Select File Transport"/>
+	</list>
+	<list name="GroupAction">
+		<item code="0" text="Do not change"/>
+		<item code="1" text="Configure Levels for Multiple Groups"/>
+	</list>
+	<list name="GroupLevel">
+		<item code="0" text="Do not change"/>
+		<item code="1" text="None"/>
+		<item code="2" text="Low"/>
+		<item code="3" text="Medium"/>
+		<item code="4" text="High"/>
+	</list>
+	<list name="StdInterval">
+		<item code="0" text="Do not change"/>
+		<item code="1" text="1 minute"/>
+		<item code="5" text="5 minutes"/>
+		<item code="10" text="10 minutes"/>
+		<item code="15" text="15 minutes"/>
+		<item code="30" text="30 minutes"/>
+		<item code="60" text="1 hour"/>
+		<item code="9999" text="Custom"/>
+	</list>
+	<list name="GroupName">
+		<item code="1" text="WWANPerf" ui="WWAN Performance"/>
+		<item code="2" text="WLANPerf" ui="WLAN Performance"/>
+		<item code="3" text="SmartBattery" ui="Smart Battery Status"/>
+		<item code="4" text="SystemInfo" ui="System Information"/>
+		<item code="5" text="GPSInfo" ui="GPS Information"/>
+		<item code="6" text="CPUUsage" ui="CPU Usage"/>
+	</list>
+	<list name="WWANPerfStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="WwanSignalQuality" ui="WWAN Signal Quality"/>
+		<item code="1" text="OutgoingCallAttempt" ui="Outgoing Call Attempts"/>
+		<item code="2" text="WwanRadioOnTime" ui="WWAN Radio On Time"/>
+		<item code="3" text="IncomingCallDuration" ui="Incoming Call Duration"/>
+		<item code="4" text="SuccessIncomingCall" ui="Successful Incoming Calls"/>
+		<item code="5" text="IncomingCallAttempt" ui="Incoming Call Attempts"/>
+		<item code="6" text="WwanErrorRate" ui="WWAN Error Rate"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="WLANPerfStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="WlanReceivePacketDelta" ui="WLAN Receive Packet Delta"/>
+		<item code="1" text="WlanSignalQuality" ui="WLAN Signal Quality"/>
+		<item code="2" text="WlanTransmitPacketDelta" ui="WLAN Transmit Package Delta"/>
+		<item code="3" text="WlanReceiveByteDelta" ui="WLAN Receive Byte Delta"/>
+		<item code="4" text="WlanTransmitByteDelta" ui="WLAN Transmit Byte Delta"/>
+		<item code="5" text="WlanRadioOnTime" ui="WLAN Radio On Time"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="SmartBatteryStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="BatteryLevelDelta" ui="Battery Level Delta"/>
+		<item code="1" text="BatteryLevel" ui="Battery Level"/>
+		<item code="2" text="AcChargeCount" ui="AC Charge Count"/>
+		<item code="3" text="DisplayOnTime" ui="Display On Time"/>
+		<item code="4" text="AcChargeTime" ui="AC Charge Time"/>
+		<item code="5" text="AcChargeStatus" ui="AC Charge Status"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="SystemInfoStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="AvailableStorageMemory" ui="Available (free) Storage Memory"/>
+		<item code="1" text="AvailablePhysicalMemory" ui="Available (free) Physical Memory"/>
+		<item code="2" text="MemoryLoad" ui="Memory Load (% used)"/>
+		<item code="3" text="TotalStorageMemory" ui="Total (installed) Storage Memory"/>
+		<item code="4" text="TotalPhysicalMemory" ui="Total (installed) Physical Memory"/>
+		<item code="5" text="TotalMemory" ui="Total (installed) Memory"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="GPSInfoStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="AltitudeWRTSeaLevel" ui="Current Altitude (in meters) from Sea Level"/>
+		<item code="1" text="DeviceState" ui="GPS Device State"/>
+		<item code="2" text="DeviceStateOnTimeDelta" ui="GPS On Time Delta"/>
+		<item code="3" text="Heading" ui="Current Course Heading (in degrees)"/>
+		<item code="4" text="GPSLocation" ui="Current Location (lat/long)"/>
+		<item code="5" text="PositionalDilutionOfPrecision" ui="Position Dilution of Precision"/>
+		<item code="6" text="SatellitesCount" ui="Current Satellite Count"/>
+		<item code="7" text="Speed" ui="Current Ground Speed (in knots)"/>
+		<item code="8" text="UTCTime" ui="Current GPS Time (in UTC)"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="CPUUsageStdMetricName">
+		<item code="99" text="" ui="Unused" />
+		<item code="0" text="ProcessCpuTimeDelta" ui="Process CPU Time Delta"/>
+		<item code="1" text="DeviceCpuTimeDelta" ui="Device CPU Time Delta"/>
+		<item code="999" text="Custom" ui="Custom Metric" />
+	</list>
+	<list name="MetricAction">
+		<item code="0" text="Disable" ui="Disable the Metric"/>
+		<item code="1" text="Enable" ui="Enable the Metric"/>
+	</list>
+	<list name="Condition">
+		<item code="0" text="" ui="Unconditional"/>
+		<item code="1" text="eq" ui="Equal to a Threshold Value"/>
+		<item code="2" text="lt" ui="Less Than a Threshold Value"/>
+		<item code="3" text="gt" ui="Greater Than a Threshold Value"/>
+		<item code="4" text="le" ui="Less Than Or Equal to a Threshold Value"/>
+		<item code="5" text="ge" ui="Greater Than Or Equal to a Threshold Value"/>
+	</list>
+
+	<encode code="1" name="AnalyticsAction" codesize="1" method="integer" datasize="1"/>
+	<encode code="2" name="TransportMethod" codesize="1" method="integer" datasize="1"/>
+	<encode code="3" name="GroupAction" codesize="1" method="integer" datasize="1"/>
+	<encode code="4" name="BatteryCPU" codesize="1" method="integer" datasize="1"/>
+	
+
+	<encode code="100" name="WWANPerf" codesize="1" method="integer" datasize="1"/>
+	<encode code="101" name="WLANPerf" codesize="1" method="integer" datasize="1"/>
+	<encode code="102" name="SmartBattery" codesize="1" method="integer" datasize="1"/>
+	<encode code="103" name="SystemInfo" codesize="1" method="integer" datasize="1"/>
+	<encode code="104" name="GPSInfo" codesize="1" method="integer" datasize="1"/>
+	<encode code="105" name="CPUUsage" codesize="1" method="integer" datasize="1"/>
+
+	<encode code="200" name="GroupName" codesize="1" method="string"/>
+	<encode code="201" name="StdInterval" codesize="1" method="integer" datasize="2"/>
+	<encode code="202" name="CustomInterval" codesize="1" method="integer" datasize="2"/>
+
+	
+
+	<characteristic type="AnalyticsMgr" doc="Configure Analytics data collection operations">
+
+		<parm name="AnalyticsAction" listref="AnalyticsAction" promptref="AnalyticsAction" helpref="AnalyticsAction" encoderef="AnalyticsAction" skipif="[.code] in (0)" doc="Supported actions are:"/>
+
+		<parm name="TransportMethod" listref="TransportMethod" promptref="TransportMethod" helpref="TransportMethod" encoderef="TransportMethod" skipif="[.code] in (0)" doc="Supported actions are:"/>
+
+		<parm name="GroupAction" listref="GroupAction" promptref="GroupAction" helpref="GroupAction" encoderef="GroupAction" skipif="[.code] in (0)" doc="Supported actions are:"/>
+
+		<characteristic type="GroupLevels" presentif="[GroupAction.code] in (1)" doc="Configure Levels for Multiple Groups">
+
+			<parm name="WWANPerf" listref="GroupLevel" promptref="WWANPerf" helpref="WWANPerf" encoderef="WWANPerf" skipif="[.code] in (0)"  doc="Supported levels are:"/>
+			<parm name="WLANPerf" listref="GroupLevel" promptref="WLANPerf" helpref="WLANPerf" encoderef="WLANPerf" skipif="[.code] in (0)"  doc="Supported levels are:"/>
+			<parm name="SmartBattery" listref="GroupLevel" promptref="BatteryCPU" helpref="BatteryCPU" encoderef="BatteryCPU" skipif="[.code] in (0)" doc="Supported levels are:"/>
+			<parm name="SystemInfo" listref="GroupLevel" promptref="SystemInfo" helpref="SystemInfo" encoderef="SystemInfo" skipif="[.code] in (0)"  doc="Supported levels are:"/>
+			<parm name="GPSInfo" listref="GroupLevel" promptref="GPSInfo" helpref="GPSInfo" encoderef="GPSInfo" skipif="[.code] in (0)" doc="Supported levels are:"/>
+			
+
+		</characteristic>
+	</characteristic>
+
+</wap-semanticsdoc>

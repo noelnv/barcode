@@ -1,0 +1,107 @@
+<wap-semanticsdoc version="6.2" >
+
+    <prompt name="DeviceType" lang="en" value="Device Type:" />
+    <prompt name="TouchAction" lang="en" value="Touch Mode:" />
+    <prompt name="Protector" lang="en" value="Screen Protector:" />
+
+    <help name="DeviceType" lang="en" value="Select the Device Type to Configure" />
+    <help name="TouchAction" lang="en" value="Select the Touch Mode to use" />
+    <help name="Protector" lang="en" value="Select whether a Screen Protector will be used" />
+
+    <list name="DeviceType" >
+        <item code="0" text="Any" ui="Any or All Devices" />
+        <item code="1" text="8960" ui="TC55, TC70, or TC75" />
+        <!--
+		<item code="2" text="8000" ui="TC8000" />
+		-->
+        <item code="3" text="8956" ui="TC51, TC56, TC70x, or TC75x" />
+    </list>
+
+    <list name="TouchActionAny" >
+        <item code="0" ui="Do not change" text="Do not change" />
+        <item code="1" ui="Stylus and Finger" text="Stylus and Finger" />
+        <item code="2" ui="Glove and Finger" text="Glove and Finger" />
+        <item code="3" ui="Finger Only" text="Finger" />
+        <item code="4" ui="Stylus, Glove and Finger" text="Stylus and Glove and Finger" />
+    </list>
+
+    <list name="TouchAction" >
+        <item code="0" ui="Do not change" text="Do not change" />
+        <item code="1" ui="Stylus and Finger" text="Stylus and Finger" />
+        <item code="2" ui="Glove and Finger" text="Glove and Finger" />
+    </list>
+
+    <list name="TouchAction8000" >
+        <item code="0" ui="Do not change" text="Do not change" />
+        <item code="5" ui="Finger Only" text="Finger" />
+        <item code="6" ui="Stylus, Glove and Finger" text="Stylus and Glove and Finger" />
+    </list>
+
+    <encode code="101" name="TouchAction" codesize="1" method="integer" datasize="1" />
+    <encode code="102" name="DeviceType" codesize="1" method="integer" datasize="1" />
+    <encode code="103" name="Protector" codesize="1" method="integer" datasize="1" />
+
+    <characteristic  type="TouchMgr" doc="Set Touch Mode" roles="Administrator,Developer"  friendlyname="Touch Manager">
+
+        <parm name="DeviceType"
+            promptref="DeviceType"
+            default="[.code]='1'"
+            value="[.code]"
+            helpref="DeviceType"
+            listref="DeviceType"
+            encoderef="DeviceType"
+            skipif="[.code] in (1)"
+            doc="Supported types are:"
+        />
+
+        <parm name="TouchActionAny"
+            presentif="[DeviceType.code] in (0)"
+            promptref="TouchAction"
+            default="[.code]='0'"
+            value="[.text]"
+            helpref="TouchAction"
+            listref="TouchActionAny"
+            encoderef="TouchAction"
+            skipif="[.code] in (0)"
+            doc="Supported actions are:"
+        />
+
+        <parm name="TouchAction"
+            presentif="[DeviceType.code] in (1,3)"
+            promptref="TouchAction"
+            default="[.code]='0'"
+            value="[.text]"
+            helpref="TouchAction"
+            listref="TouchAction"
+            encoderef="TouchAction"
+            skipif="[.code] in (0)"
+            doc="Supported actions are:"
+        />
+
+        <parm name="Protector"
+            presentif="[DeviceType.code] in (3)"
+            promptref="Protector"
+            default="[.code]='0'"
+            datatype="boolean"
+            value="[.text]"
+            helpref="Protector"
+            encoderef="Protector"
+            skipif="[.code] in (0)"
+            doc="Supported values are:"
+        />
+
+        <parm name="TouchAction8000"
+            presentif="[DeviceType.code] in (2)"
+            promptref="TouchAction"
+            default="[.code]='0'"
+            value="[.text]"
+            helpref="TouchAction"
+            listref="TouchAction8000"
+            encoderef="TouchAction"
+            skipif="[.code] in (0)"
+            doc="Supported actions are:"
+        />
+
+    </characteristic>
+
+</wap-semanticsdoc>

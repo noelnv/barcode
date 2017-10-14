@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wap-semanticsdoc revision="3" version="6.3">
+     <!-- NOTE: Can only add once: multiple="0" --><!-- Can add 'n' number of times: multiple="1" -->
+     <characteristic doc="Data Capture" type="DataCapture">
+          <characteristic doc="Activity Selection" emdk_category="DW" multiple="0" path="Activity.dsd" type="ActivitySelection"/>
+		  <characteristic doc="Data Capture Plus" emdk_category="DW" multiple="0" path="DWDcp.dsd" type="DWDcp"/>
+          <characteristic doc="Data Input" type="DataInput">
+               <characteristic doc="Barcode" emdk_category="DW" multiple="0" path="Barcode-Input.dsd" type="Barcode"/>
+               <characteristic doc="MSR" emdk_category="DW" multiple="0" path="MSR-Input.dsd" type="MSR"/>
+          </characteristic>
+          <characteristic doc="Data Delivery" type="DataDelivery">
+               <characteristic doc="Intent" emdk_category="DW" multiple="0" path="Intent-Output.dsd" type="Intent"/>
+               <characteristic doc="Keystroke" emdk_category="DW" multiple="0" path="Keystroke-Output.dsd" type="Keystroke"/>
+               <characteristic doc="IP" emdk_category="DW" multiple="0" path="IP-Output.dsd" type="IP"/>
+          </characteristic>
+     </characteristic>
+	 <characteristic doc="4.2" type="MX/4.2">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX4.2/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX4.2/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX4.2/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX4.2/Clock.dsd" type="Clock"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX4.2/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX4.2/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX4.2/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX4.2/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX4.2/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX4.2/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX4.2/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX4.2/XmlMgr.dsd" type="XmlMgr"/>
+	 </characteristic>
+     <characteristic doc="4.4" type="MX/4.4">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX4.4/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX4.4/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX4.4/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX4.4/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX4.4/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX4.4/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX4.4/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX4.4/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX4.4/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX4.4/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX4.4/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX4.4/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX4.4/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX4.4/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX4.4/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX4.4/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX4.4/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX4.4/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX4.4/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX4.4/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX4.4/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX4.4/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX4.4/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX4.4/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX4.4/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX4.4/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX4.4/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX4.4/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX4.4/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX4.4/XmlMgr.dsd" type="XmlMgr"/>
+     </characteristic>
+	 <characteristic doc="5.0" type="MX/5.0">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX5.0/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX5.0/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX5.0/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX5.0/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX5.0/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX5.0/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX5.0/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX5.0/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX5.0/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX5.0/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX5.0/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX5.0/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX5.0/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX5.0/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX5.0/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX5.0/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX5.0/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX5.0/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX5.0/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX5.0/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX5.0/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX5.0/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX5.0/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX5.0/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX5.0/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX5.0/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX5.0/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX5.0/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX5.0/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX5.0/XmlMgr.dsd" type="XmlMgr"/>
+     </characteristic>
+     <characteristic doc="5.1" type="MX/5.1">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX5.1/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX5.1/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX5.1/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX5.1/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX5.1/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX5.1/BluetoothMgr.dsd" type="BluetoothMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX5.1/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX5.1/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX5.1/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX5.1/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX5.1/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX5.1/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX5.1/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX5.1/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX5.1/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX5.1/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX5.1/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Host Manager" emdk_category="MX" multiple="1" path="MX5.1/HostsMgr.dsd" type="HostsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX5.1/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX5.1/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX5.1/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX5.1/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX5.1/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX5.1/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX5.1/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX5.1/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX5.1/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX5.1/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX5.1/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX5.1/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX5.1/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX5.1/XmlMgr.dsd" type="XmlMgr"/>
+     </characteristic>
+     <characteristic doc="5.2" type="MX/5.2">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX5.2/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX5.2/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX5.2/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX5.2/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX5.2/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX5.2/BluetoothMgr.dsd" type="BluetoothMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX5.2/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX5.2/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX5.2/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX5.2/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX5.2/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX5.2/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX5.2/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX5.2/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX5.2/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX5.2/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX5.2/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Host Manager" emdk_category="MX" multiple="1" path="MX5.2/HostsMgr.dsd" type="HostsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX5.2/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX5.2/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX5.2/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX5.2/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX5.2/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="Remote Scanner Manager" emdk_category="MX" multiple="1" path="MX5.2/RemoteScannerMgr.dsd" type="RemoteScannerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX5.2/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX5.2/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX5.2/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX5.2/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX5.2/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX5.2/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX5.2/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX5.2/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX5.2/XmlMgr.dsd" type="XmlMgr"/>
+     </characteristic>
+     <characteristic doc="6.0" type="MX/6.0">
+          <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX6.0/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX6.0/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX6.0/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX6.0/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX6.0/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX6.0/BluetoothMgr.dsd" type="BluetoothMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX6.0/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX6.0/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX6.0/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX6.0/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX6.0/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX6.0/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX6.0/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX6.0/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX6.0/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX6.0/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX6.0/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Host Manager" emdk_category="MX" multiple="1" path="MX6.0/HostsMgr.dsd" type="HostsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX6.0/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX6.0/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX6.0/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX6.0/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX6.0/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="Remote Scanner Manager" emdk_category="MX" multiple="1" path="MX6.0/RemoteScannerMgr.dsd" type="RemoteScannerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX6.0/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX6.0/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX6.0/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX6.0/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX6.0/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX6.0/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX6.0/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX6.0/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX6.0/XmlMgr.dsd" type="XmlMgr"/>
+     </characteristic>
+    
+
+<characteristic doc="6.1" type="MX/6.1">
+  <characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX6.1/AccessMgr.dsd" type="AccessMgr"/>
+          <characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX6.1/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+          <characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX6.1/AppMgr.dsd" type="AppMgr"/>
+          <characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX6.1/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+          <characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX6.1/BatteryMgr.dsd" type="BatteryMgr"/>
+          <characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX6.1/BluetoothMgr.dsd" type="BluetoothMgr"/>
+          <characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX6.1/BrowserMgr.dsd" type="BrowserMgr"/>
+          <characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX6.1/CameraMgr.dsd" type="CameraMgr"/>
+          <characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX6.1/CellularMgr.dsd" type="CellularMgr"/>
+          <characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX6.1/CertMgr.dsd" type="CertMgr"/>
+          <characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX6.1/Clock.dsd" type="Clock"/>
+          <characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX6.1/ComponentMgr.dsd" type="ComponentMgr"/>
+          <characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX6.1/DevAdmin.dsd" type="DevAdmin"/>
+          <characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX6.1/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+          <characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX6.1/DisplayMgr.dsd" type="DisplayMgr"/>
+          <characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX6.1/EncryptMgr.dsd" type="EncryptMgr"/>
+          <characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX6.1/GprsMgr.dsd" type="GprsMgr"/>
+          <characteristic doc="Host Manager" emdk_category="MX" multiple="1" path="MX6.1/HostsMgr.dsd" type="HostsMgr"/>
+          <characteristic doc="Intent" emdk_category="MX" multiple="1" path="MX6.1/Intent.dsd" type="Intent"/>
+          <characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX6.1/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+          <characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX6.1/PersistMgr.dsd" type="PersistMgr"/>
+          <characteristic doc="Power Key Manager" emdk_category="MX" multiple="1" path="MX6.1/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+          <characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX6.1/PowerMgr.dsd" type="PowerMgr"/>
+          <characteristic doc="Remote Scanner Manager" emdk_category="MX" multiple="1" path="MX6.1/RemoteScannerMgr.dsd" type="RemoteScannerMgr"/>
+          <characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX6.1/SdCardMgr.dsd" type="SdCardMgr"/>
+          <characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX6.1/SettingsMgr.dsd" type="SettingsMgr"/>
+          <characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX6.1/ThreatMgr.dsd" type="ThreatMgr"/>
+          <characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX6.1/TouchMgr.dsd" type="TouchMgr"/>
+          <characteristic doc="UI Manager" emdk_category="MX" multiple="1" path="MX6.1/UiMgr.dsd" type="UiMgr"/>
+          <characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX6.1/UsbMgr.dsd" type="UsbMgr"/>
+          <characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX6.1/Wi-Fi.dsd" type="Wi-Fi"/>
+          <characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX6.1/WirelessMgr.dsd" type="WirelessMgr"/>
+          <characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX6.1/XmlMgr.dsd" type="XmlMgr"/>
+</characteristic>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<characteristic doc="6.2" type="MX/6.2">
+<characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX6.2/AccessMgr.dsd" type="AccessMgr"/>
+<characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX6.2/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+<characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX6.2/AppMgr.dsd" type="AppMgr"/>
+<characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX6.2/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+<characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX6.2/BatteryMgr.dsd" type="BatteryMgr"/>
+<characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX6.2/BluetoothMgr.dsd" type="BluetoothMgr"/>
+<characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX6.2/BrowserMgr.dsd" type="BrowserMgr"/>
+<characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX6.2/CameraMgr.dsd" type="CameraMgr"/>
+<characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX6.2/CellularMgr.dsd" type="CellularMgr"/>
+<characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX6.2/CertMgr.dsd" type="CertMgr"/>
+<characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX6.2/Clock.dsd" type="Clock"/>
+<characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX6.2/ComponentMgr.dsd" type="ComponentMgr"/>
+<characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX6.2/DevAdmin.dsd" type="DevAdmin"/>
+<characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX6.2/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+<characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX6.2/DisplayMgr.dsd" type="DisplayMgr"/>
+<characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX6.2/EncryptMgr.dsd" type="EncryptMgr"/>
+<characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX6.2/GprsMgr.dsd" type="GprsMgr"/>
+<characteristic doc="Hosts Manager" emdk_category="MX" multiple="1" path="MX6.2/HostsMgr.dsd" type="HostsMgr"/>
+<characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX6.2/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+<characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX6.2/PersistMgr.dsd" type="PersistMgr"/>
+<characteristic doc="PowerKey Manager" emdk_category="MX" multiple="1" path="MX6.2/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+<characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX6.2/PowerMgr.dsd" type="PowerMgr"/>
+<characteristic doc="Remote Scanner Manager" emdk_category="MX" multiple="1" path="MX6.2/RemoteScannerMgr.dsd" type="RemoteScannerMgr"/>
+<characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX6.2/SdCardMgr.dsd" type="SdCardMgr"/>
+<characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX6.2/SettingsMgr.dsd" type="SettingsMgr"/>
+<characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX6.2/ThreatMgr.dsd" type="ThreatMgr"/>
+<characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX6.2/TouchMgr.dsd" type="TouchMgr"/>
+<characteristic doc="Ui Manager" emdk_category="MX" multiple="1" path="MX6.2/UiMgr.dsd" type="UiMgr"/>
+<characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX6.2/UsbMgr.dsd" type="UsbMgr"/>
+<characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX6.2/Wi-Fi.dsd" type="Wi-Fi"/>
+<characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX6.2/WirelessMgr.dsd" type="WirelessMgr"/>
+<characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX6.2/XmlMgr.dsd" type="XmlMgr"/>
+</characteristic>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<characteristic doc="6.3" type="MX/6.3">
+<characteristic doc="Access Manager" emdk_category="MX" multiple="1" path="MX6.3/AccessMgr.dsd" type="AccessMgr"/>
+<characteristic doc="Analytics Manager" emdk_category="MX" multiple="1" path="MX6.3/AnalyticsMgr.dsd" type="AnalyticsMgr"/>
+<characteristic doc="App Manager" emdk_category="MX" multiple="1" path="MX6.3/AppMgr.dsd" type="AppMgr"/>
+<characteristic doc="Audio Volume UI Manager" emdk_category="MX" multiple="1" path="MX6.3/AudioVolUIMgr.dsd" type="AudioVolUIMgr"/>
+<characteristic doc="Battery Manager" emdk_category="MX" multiple="1" path="MX6.3/BatteryMgr.dsd" type="BatteryMgr"/>
+<characteristic doc="Bluetooth Manager" emdk_category="MX" multiple="1" path="MX6.3/BluetoothMgr.dsd" type="BluetoothMgr"/>
+<characteristic doc="Browser Manager" emdk_category="MX" multiple="1" path="MX6.3/BrowserMgr.dsd" type="BrowserMgr"/>
+<characteristic doc="BugReport Manager" emdk_category="MX" multiple="1" path="MX6.3/BugReportMgr.dsd" type="BugReportMgr"/>
+<characteristic doc="Camera Manager" emdk_category="MX" multiple="1" path="MX6.3/CameraMgr.dsd" type="CameraMgr"/>
+<characteristic doc="Cellular Manager" emdk_category="MX" multiple="1" path="MX6.3/CellularMgr.dsd" type="CellularMgr"/>
+<characteristic doc="Certificate Manager" emdk_category="MX" multiple="1" path="MX6.3/CertMgr.dsd" type="CertMgr"/>
+<characteristic doc="Clock" emdk_category="MX" multiple="1" path="MX6.3/Clock.dsd" type="Clock"/>
+<characteristic doc="Component Manager" emdk_category="MX" multiple="1" path="MX6.3/ComponentMgr.dsd" type="ComponentMgr"/>
+<characteristic doc="Dev Admin" emdk_category="MX" multiple="1" path="MX6.3/DevAdmin.dsd" type="DevAdmin"/>
+<characteristic doc="DHCP Option Manager" emdk_category="MX" multiple="1" path="MX6.3/DhcpOptionMgr.dsd" type="DhcpOptionMgr"/>
+<characteristic doc="Display Manager" emdk_category="MX" multiple="1" path="MX6.3/DisplayMgr.dsd" type="DisplayMgr"/>
+<characteristic doc="Encrypt Manager" emdk_category="MX" multiple="1" path="MX6.3/EncryptMgr.dsd" type="EncryptMgr"/>
+<characteristic doc="GPRS Manager" emdk_category="MX" multiple="1" path="MX6.3/GprsMgr.dsd" type="GprsMgr"/>
+<characteristic doc="Hosts Manager" emdk_category="MX" multiple="1" path="MX6.3/HostsMgr.dsd" type="HostsMgr"/>
+<characteristic doc="Key Mapping Manager" emdk_category="MX" multiple="1" path="MX6.3/KeyMappingMgr.dsd" type="KeyMappingMgr"/>
+<characteristic doc="Persistence Manager" emdk_category="MX" multiple="1" path="MX6.3/PersistMgr.dsd" type="PersistMgr"/>
+<characteristic doc="PowerKey Manager" emdk_category="MX" multiple="1" path="MX6.3/PowerKeyMgr.dsd" type="PowerKeyMgr"/>
+<characteristic doc="Power Manager" emdk_category="MX" multiple="1" path="MX6.3/PowerMgr.dsd" type="PowerMgr"/>
+<characteristic doc="Remote Scanner Manager" emdk_category="MX" multiple="1" path="MX6.3/RemoteScannerMgr.dsd" type="RemoteScannerMgr"/>
+<characteristic doc="SD Card Manager" emdk_category="MX" multiple="1" path="MX6.3/SdCardMgr.dsd" type="SdCardMgr"/>
+<characteristic doc="Settings Manager" emdk_category="MX" multiple="1" path="MX6.3/SettingsMgr.dsd" type="SettingsMgr"/>
+<characteristic doc="Threat Manager" emdk_category="MX" multiple="1" path="MX6.3/ThreatMgr.dsd" type="ThreatMgr"/>
+<characteristic doc="Touch Manager" emdk_category="MX" multiple="1" path="MX6.3/TouchMgr.dsd" type="TouchMgr"/>
+<characteristic doc="Ui Manager" emdk_category="MX" multiple="1" path="MX6.3/UiMgr.dsd" type="UiMgr"/>
+<characteristic doc="USB Manager" emdk_category="MX" multiple="1" path="MX6.3/UsbMgr.dsd" type="UsbMgr"/>
+<characteristic doc="Wi-Fi" emdk_category="MX" multiple="1" path="MX6.3/Wi-Fi.dsd" type="Wi-Fi"/>
+<characteristic doc="Wireless Manager" emdk_category="MX" multiple="1" path="MX6.3/WirelessMgr.dsd" type="WirelessMgr"/>
+<characteristic doc="XML Manager" emdk_category="MX" multiple="1" path="MX6.3/XmlMgr.dsd" type="XmlMgr"/>
+</characteristic>
+
+
+
+
+
+
+<characteristic type="MX/7.0" doc="7.0">
+<characteristic emdk_category="MX" type="AccessMgr" doc="Access Manager" multiple="1" path="MX7.0/AccessMgr.dsd"/>
+<characteristic emdk_category="MX" type="AnalyticsMgr" doc="Analytics Manager" multiple="1" path="MX7.0/AnalyticsMgr.dsd"/>
+<characteristic emdk_category="MX" type="AppMgr" doc="App Manager" multiple="1" path="MX7.0/AppMgr.dsd"/>
+<characteristic emdk_category="MX" type="AudioVolUIMgr" doc="Audio Volume UI Manager" multiple="1" path="MX7.0/AudioVolUIMgr.dsd"/>
+<characteristic emdk_category="MX" type="BatteryMgr" doc="Battery Manager" multiple="1" path="MX7.0/BatteryMgr.dsd"/>
+<characteristic emdk_category="MX" type="BluetoothMgr" doc="Bluetooth Manager" multiple="1" path="MX7.0/BluetoothMgr.dsd"/>
+<characteristic emdk_category="MX" type="BrowserMgr" doc="Browser Manager" multiple="1" path="MX7.0/BrowserMgr.dsd"/>
+<characteristic emdk_category="MX" type="BugReportMgr" doc="BugReport Manager" multiple="1" path="MX7.0/BugReportMgr.dsd"/>
+<characteristic emdk_category="MX" type="CameraMgr" doc="Camera Manager" multiple="1" path="MX7.0/CameraMgr.dsd"/>
+<characteristic emdk_category="MX" type="CellularMgr" doc="Cellular Manager" multiple="1" path="MX7.0/CellularMgr.dsd"/>
+<characteristic emdk_category="MX" type="CertMgr" doc="Certificate Manager" multiple="1" path="MX7.0/CertMgr.dsd"/>
+<characteristic emdk_category="MX" type="Clock" doc="Clock" multiple="1" path="MX7.0/Clock.dsd"/>
+<characteristic emdk_category="MX" type="ComponentMgr" doc="Component Manager" multiple="1" path="MX7.0/ComponentMgr.dsd"/>
+<characteristic emdk_category="MX" type="DevAdmin" doc="Dev Admin" multiple="1" path="MX7.0/DevAdmin.dsd"/>
+<characteristic emdk_category="MX" type="DhcpOptionMgr" doc="DHCP Option Manager" multiple="1" path="MX7.0/DhcpOptionMgr.dsd"/>
+<characteristic emdk_category="MX" type="DisplayMgr" doc="Display Manager" multiple="1" path="MX7.0/DisplayMgr.dsd"/>
+<characteristic emdk_category="MX" type="EncryptMgr" doc="Encrypt Manager" multiple="1" path="MX7.0/EncryptMgr.dsd"/>
+<characteristic emdk_category="MX" type="GprsMgr" doc="GPRS Manager" multiple="1" path="MX7.0/GprsMgr.dsd"/>
+<characteristic emdk_category="MX" type="HostsMgr" doc="Hosts Manager" multiple="1" path="MX7.0/HostsMgr.dsd"/>
+<characteristic emdk_category="MX" type="KeyMappingMgr" doc="Key Mapping Manager" multiple="1" path="MX7.0/KeyMappingMgr.dsd"/>
+<characteristic emdk_category="MX" type="PersistMgr" doc="Persistence Manager" multiple="1" path="MX7.0/PersistMgr.dsd"/>
+<characteristic emdk_category="MX" type="PowerKeyMgr" doc="PowerKey Manager" multiple="1" path="MX7.0/PowerKeyMgr.dsd"/>
+<characteristic emdk_category="MX" type="PowerMgr" doc="Power Manager" multiple="1" path="MX7.0/PowerMgr.dsd"/>
+<characteristic emdk_category="MX" type="RemoteScannerMgr" doc="Remote Scanner Manager" multiple="1" path="MX7.0/RemoteScannerMgr.dsd"/>
+<characteristic emdk_category="MX" type="SdCardMgr" doc="SD Card Manager" multiple="1" path="MX7.0/SdCardMgr.dsd"/>
+<characteristic emdk_category="MX" type="SettingsMgr" doc="Settings Manager" multiple="1" path="MX7.0/SettingsMgr.dsd"/>
+<characteristic emdk_category="MX" type="ThreatMgr" doc="Threat Manager" multiple="1" path="MX7.0/ThreatMgr.dsd"/>
+<characteristic emdk_category="MX" type="TouchMgr" doc="Touch Manager" multiple="1" path="MX7.0/TouchMgr.dsd"/>
+<characteristic emdk_category="MX" type="UiMgr" doc="Ui Manager" multiple="1" path="MX7.0/UiMgr.dsd"/>
+<characteristic emdk_category="MX" type="UsbMgr" doc="USB Manager" multiple="1" path="MX7.0/UsbMgr.dsd"/>
+<characteristic emdk_category="MX" type="Wi-Fi" doc="Wi-Fi" multiple="1" path="MX7.0/Wi-Fi.dsd"/>
+<characteristic emdk_category="MX" type="WirelessMgr" doc="Wireless Manager" multiple="1" path="MX7.0/WirelessMgr.dsd"/>
+<characteristic emdk_category="MX" type="XmlMgr" doc="XML Manager" multiple="1" path="MX7.0/XmlMgr.dsd"/>
+</characteristic>
+</wap-semanticsdoc>
